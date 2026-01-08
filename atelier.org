@@ -1,0 +1,335 @@
+# -*- eval: (require 'ox-ipynb); -*-
+#+TITLE: Atelier Analyse de Réseaux
+#+DATE: 26 Janvier 2024
+#+AUTHOR: Arthur Amalvy
+#+BIBLIOGRAPHY: ./biblio.bib
+
+Comment utiliser ce notebook ?
+
+1. /(optionnel mais recommandé)/ Créer un environement Python et
+   l'activer:
+   1. ~python -m venv .venv~
+   2. ~source .venv/bin/activate~
+2. Installer renard et jupyter notebook : ~pip install renard-pipeline[cpu] jupyter~
+   1. Si vous possédez une carte graphique, celle-ci peut être
+      utiliser pour accélérer les calculs. Renard supporte cuda 12.8
+      (cartes Nvidia), rocm 6.3 et rocm 6.4 (cartes AMD) en modifiant
+      la commande d'installation, voir [[https://compnet.github.io/Renard/installation.html][la documentation]].
+3. Se placer dans le dossier du notebook et lancer jupyer : ~jupyter notebook~
+
+
+* Extraction de réseaux de personnages : présentation rapide
+
+** Réseaux de personnages
+
+[[./lorenzaccio_presence.pdf][Réseau extrait de "Lorenzaccio" d'Alfred de Musset]] [cite:@Amalvy2024-lorenzaccio]
+
+Les réseaux de personnages sont des réseaux où chaque noeud est un
+personnage et chaque lien représente la relation entre deux
+personnages. Ces réseaux sont utiles pour un certain nombre
+d'applications :
+
+- Ils permettent de visualiser d'un coup d'oeil les relations entre
+  les personnages d'une oeuvre littéraire
+- Ils peuvent être utilisés comme un outil d'analyse littéraire
+- Ils permettent d'encoder un texte long en utilisant un objet
+  mathématique, le graphe. Ce graphe peut même être converti en
+  vecteur, ce qui permet de l'utiliser en entrée d'algorithmes
+  d'apprentissage pour résoudre des tâches en aval (classification,
+  recommandation...).
+
+
+*** Types d'interactions
+
+Il est possible d'extraire différents types d'interactions entre
+personnages :
+
+- Co-occurrences : mentions rapprochées de deux personnages dans le texte
+- Actions directes : un personnage effectue une action dirigée vers un
+  autre personnage (attaque, geste amical...)
+- Conversation :
+  - Un personnage parle à un autre personnage
+  - Un personnage mentionne un autre personnage
+
+
+Ces interactions permettent de construire différents types de graphes.
+
+[[./co-occurrence_mention_conversation.pdf][Différents réseaux extraits de "Lorenzaccio" d'Alfred de Musset]]
+
+
+*** Graphes dynamiques
+
+Un /graphe statique/ représente une oeuvre entière à lui tout seul. Un
+/graphe dynamique/ est composé d'une série de graphes ordonnés
+temporellement. Chaque graphe représente une partie de l'oeuvre, par
+exemple un chapitre. Il est également possible d'extraire un graphe
+dynamique /cumulatif/ : dans ce cas, chaque graphe incorpore non
+seulement les personnages et interactions de son unité narrative, mais
+également ceux des unités narratives précédentes.
+
+[[./dynamic_graph.svg]]
+
+*** Pour aller plus loin
+
+- L'étude de Labatut et Bost (2019) [cite:@Labatut2019]
+
+** Extraction de réseaux : l'utilisation de Renard
+
+[[./network_extraction_process.png]]
+
+Extraire un réseau de personnages automatiquement nécéssite de
+résoudre plusieurs tâches de traitement du langage naturel
+successives : tokénisation, reconnaissance d'entités nommées,
+unification de personnages...
+
+Renard [cite:@Amalvy2024-renard] est une librairie Python qui permet
+de créer des pipelines personnalisées qui résolvent toutes ces tâches
+sur des romans afin d'extraire un réseau facilement. Voici un exemple
+de pipeline :
+
+#+begin_src ipython
+Pipeline(
+    [
+        NLTKTokenizer(),                                                  # Tokénisation
+        NLTKNamedEntityRecognizer(),                                      # Reconnaissance d'entités nommées
+        GraphRulesCharacterUnifier(),                                     # Unification de personnages
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, "sentences")) # Extraction d'un graphe de co-occurrences
+    ]
+)
+#+end_src
+
+/Astuce : si la formulation en Python ci-dessus est très flexible,
+elle peut être difficile à manier pour un néophyte. Une [[https://huggingface.co/spaces/compnet-renard/renard-demo][interface en
+ligne]] existe, mais elle est pour l'instant plus limitée. Il est
+possible d'installer l'interface sur son propre ordinateur avec ~pip
+install renard-pipeline[ui]~. On peut alors la lancer dans son
+navigateur avec ~python -m renard.ui~./
+
+*** Tokénisation
+
+La tokénisation est la tâche de découpage d'un texte en unités
+discrètes qu'on appelle /tokens/. Un /token/ peut correspondre à un
+mot ou à une ponctuation, mais différents tokéniseurs peuvent avoir
+des niveaux de découpage différents. Il s'agit souvent d'une des
+premières tâches à appliquer lors du traitement d'un texte.
+
+#+begin_example
+"Madame Vauquer, née de Conflans"
+
+=> ["Madame", "Vauquer", ",", "née", "de", "Conflans"]
+#+end_example
+
+*** Reconnaissance d'entités nommées
+
+Dans notre cas, la tâche de reconnaissance d'entités nommées consiste
+en la détection dans un texte de noms propres désignant des entités
+ainsi que de leur type. Par exemple, dans le texte suivant :
+
+#+begin_example
+"Madame Vauquer, née de Conflans, est une vieille femme qui, depuis quarante ans, tient à Paris une pension bourgeoise établie rue Neuve-Sainte-Geneviève, entre le quartier latin et le faubourg Saint-Marceau."
+
+=> Madame Vauquer, Conflans, Paris, rue Neuve-Sainte-Geneviève, quartier latin, faubourg Saint-Marceau
+#+end_example
+
+Plusieurs entités nommées sont ici détectés. On distingue dans cet
+exemple deux types d'entités : des /personnes/ et des /lieux/. Il
+existe également d'autres types d'entités nommées (organisations,
+objets culturels...), mais dans le cadre des réseaux de personnages on
+ne s'intéresse en général qu'aux =Personnes=
+
+*** Unification de personnages
+
+Une fois les entités détectées, il faut associer chaque mention d'une
+entité à un personnage unique. Par exemple, en considérant les
+mentions suivantes :
+
+#+begin_example
+Eugène de Rastignac, Eugène, père Goriot, Rastignac, monsieur Goriot, Jean-Joachim Goriot
+#+end_example
+
+On s'attend à grouper les alias des personnages comme suit :
+
+#+begin_example
+{Eugène de Rastignac, Eugène, Rastignac}
+{père Goriot, monsieur Goriot, Jean-Joachim Goriot}
+#+end_example
+
+*** Construction du graphe
+
+Dans le cas d'un graphe de co-occurrences, on souhaite savoir lorsque
+deux personnages apparaissent /proches/ dans le texte, le degré de
+cette proximité étant un paramètre. Si on définit une co-occurrence
+entre deux personnages comme leur apparition dans le texte à une
+distance d'une phrase maximum, l'exemple ci-dessous comporte une
+interaction entre =Rastignac= et =madame de Restaud= :
+
+#+begin_example
+"Rastignac s'habilla fort élégamment, et alla, vers trois heures de l'après-midi, chez madame de Restaud"
+#+end_example
+
+Pour extraire un graphe de co-occurrence, il s'agit donc de compter le
+nombre de co-occurrences dans le texte complet. Deux personnages
+auront un lien dans le graphe si ils ont au moins une co-occurrence,
+et le poids de ce lien peut-être défini comme étant le nombre de
+co-occurrences entre ces deux personnages.
+
+* Prise en main interactive
+
+** Première extraction
+
+*** Création du pipeline
+
+Pour utiliser Renard, il faut d'abord /définir un pipeline/:
+
+#+begin_src ipython
+from renard.pipeline import Pipeline
+from renard.pipeline.tokenization import NLTKTokenizer
+from renard.pipeline.ner import BertNamedEntityRecognizer
+from renard.pipeline.character_unification import GraphRulesCharacterUnifier
+from renard.pipeline.graph_extraction import CoOccurrencesGraphExtractor
+
+pipeline = Pipeline(
+    [
+        NLTKTokenizer(),
+        BertNamedEntityRecognizer(),
+        GraphRulesCharacterUnifier(),
+        # une co-occurrences est comptée si deux personnages
+        # apparaissent avec une distance inférieure ou égale à 3
+        # phrases.
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, "sentences"))
+    ],
+    lang="fra" # configure le pipeline pour le français (le défaut étant l'anglais)
+)
+#+end_src
+
+*** Extraction et affichage du graphe
+
+Après définition, on peut ensuite charger le texte puis exécuter le
+pipeline. Le premier lancement peut être un peu lent, car Renard doit
+télécharger des modèles pré-entrainés !
+
+#+begin_src ipython
+# chargement du texte
+with open("./le_père_goriot.txt") as f:
+    text = f.read()
+# exécution du pipeline
+out = pipeline(text)
+# affichage du graphe
+out.plot_graph()
+#+end_src
+
+Renard permet certes d'afficher le graphe extrait, mais ce n'est pas
+la meilleure manière de faire une visualisation ou d'explorer le
+graphe interactivement ! Le logiciel [[https://gephi.org/][Gephi]] est plus indiqué pour ce
+genre de cas d'usages. Renard permet d'exporter un graphe au format
+Gephi avec la fonction ~export_graph_to_gexf~ :
+
+#+begin_src ipython
+out.export_graph_to_gexf("./le_père_goriot.gexf")
+#+end_src
+
+Le graphe extrait est un graphe ~NetworkX~ accessible via l'attribut
+~character_network~, ce qui permet des opérations sur celui-ci :
+
+#+begin_src ipython
+print(out.character_network)
+print(out.character_network.nodes)
+#+end_src
+
+Voir [[https://networkx.org/documentation/stable/tutorial.html][la documentation de NetworkX]] pour plus de détails sur l'usage.
+
+** Ajustement des paramètres
+
+Renard permet d'ajuster plusieurs paramètres du pipeline d'extraction,
+ce qui peut être utile pour améliorer la qualité du graphe extrait.
+
+Dans le graphe précédent, il est possible que certains noeuds ne
+soient pas des personnages : il s'agit d'erreurs de détection du
+pipeline. C'est par exemple le cas du noeud "Cor-nichon". Une seule
+erreur dans la reconnaissance d'entités nommées peut causer
+l'extraction de l'un de ces noeuds ! Afin de réduire le problème, il
+est possible d'exclure les personnages qui apparaissent peu de fois
+dans l'oeuvre, en supposant qu'il s'agit de bruit :
+
+#+begin_src ipython
+pipeline = Pipeline(
+    [
+        NLTKTokenizer(),
+        BertNamedEntityRecognizer(),
+        # le paramètre "min_appearances" permet de définir le nombre
+        # minimal d'apparitions d'un personnage dans le texte. Si un
+        # personnage apparait moins de fois, il sera filtré !
+        GraphRulesCharacterUnifier(min_appearances=10),
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, "sentences"))
+    ],
+    lang="fra"
+)
+
+out = pipeline(text)
+out.plot_graph()
+#+end_src
+
+Les paramètres des étapes sont consultables dans la [[https://compnet.github.io/Renard/reference.html][référence de
+Renard]].
+
+Avec moins de personnages, on peut observer ici que le père Goriot est
+séparé en deux noeuds : "père Goriot" et "monsieur Goriot" !
+
+*** Exploration plus efficiente des paramètres
+
+Si on suit l'exemple ci-dessus, modifier le paramètre
+~min_appearances~ demande de relancer le pipeline en entier. Mais cela
+peut être coûteux en temps de calcul ! La fonction ~rerun_from~ permet
+de relancer le pipeline à partir d'une certaine étape, sans relancer
+le calcul des étapes précédentes :
+
+#+begin_src ipython
+# 1. On modifie le paramètre "min_appearances" de l'étape
+# "GraphRulesCharacterUnifier"
+pipeline.steps[2].min_appearances = 5
+
+# 2. On relance le pipeline depuis cette étape en utilisant la sortie
+# précédente pour les étapes précédentes
+out = pipeline.rerun_from(out, GraphRulesCharacterUnifier)
+out.plot_graph()
+#+end_src
+
+** Réseaux dynamiques
+
+Voici un exemple permettant d'extraire un graphe dynamique. Celui-ci
+est représenté par une liste de graphes, ici un par chapitre.
+
+#+begin_src ipython
+# définition du pipeline
+pipeline = Pipeline(
+    [
+        NLTKTokenizer(),
+        BertNamedEntityRecognizer(),
+        GraphRulesCharacterUnifier(),
+        CoOccurrencesGraphExtractor(
+            co_occurrences_dist=(3, "sentences"),
+            # Le paramètre "dynamic=True" est passé.
+            dynamic=True,
+            # Chaque bloc du graphe dynamique contiendra 50
+            # interactions
+            dynamic_window=50,
+            # On ajoute également les lieux (LOCations) au graphe
+            # extrait
+            additional_ner_classes=["LOC"]
+        )
+    ],
+    lang="fra"
+)
+
+# éxécution du pipeline
+out = pipeline(text)
+# export Gephi en .gexf
+out.export_graph_to_gexf("./le_père_goriot_dynamique.gexf")
+# affichage (ne marche pas toujours sur un notebook... 
+out.plot_graph()
+#+end_src
+
+
+* Références
+
+#+PRINT_BIBLIOGRAPHY: 

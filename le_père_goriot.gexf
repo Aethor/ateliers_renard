@@ -1,0 +1,2396 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-01-06">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="entity_type" type="string" />
+    </attributes>
+    <nodes>
+      <node id="madame Vauquer" label="madame Vauquer">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Anastasie" label="Anastasie">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jaggernat" label="Jaggernat">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="père Goriot" label="père Goriot">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Voltaire" label="Voltaire">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Georges" label="Georges">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pichegru" label="Pichegru">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Sylvie" label="Sylvie">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Poiret" label="Poiret">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Vautrin" label="Vautrin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle Michonneau" label="mademoiselle Michonneau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Eugène" label="Eugène">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Christophe" label="Christophe">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Dieu" label="Dieu">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Juvénal" label="Juvénal">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Goriot" label="monsieur Goriot">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Madame de l'Ambermesnil" label="Madame de l'Ambermesnil">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="colonel comte Picquoiseau" label="colonel comte Picquoiseau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Réaumur" label="Réaumur">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame de Marcillac" label="madame de Marcillac">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame la vicomtesse de Beauséant" label="madame la vicomtesse de Beauséant">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Rastignac" label="Rastignac">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame de Beauséant" label="madame de Beauséant">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquis de Ronquerolles" label="marquis de Ronquerolles">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="_Cheval" label="_Cheval">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame Anastasie de Restaud" label="madame Anastasie de Restaud">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Maulincour" label="Maulincour">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ronquerolles" label="Ronquerolles">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Maxime" label="Maxime">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Adjuda-Pinto" label="Adjuda-Pinto">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Vandenesse" label="Vandenesse">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="lady Brandon" label="lady Brandon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="duchesse de Langeais" label="duchesse de Langeais">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="comtesse de Kergarouët" label="comtesse de Kergarouët">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame de Sérizy" label="madame de Sérizy">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="comtesse Ferraud" label="comtesse Ferraud">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame de Lanty" label="madame de Lanty">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquise d'Aiglemont" label="marquise d'Aiglemont">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame Firmiani" label="madame Firmiani">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquise de Listomère" label="marquise de Listomère">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquise d'Espard" label="marquise d'Espard">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="duchesse de Maufrigneuse" label="duchesse de Maufrigneuse">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Grandlieu" label="Grandlieu">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquis de Montriveau" label="marquis de Montriveau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame de Restaud" label="madame de Restaud">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="saint Joseph" label="saint Joseph">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Auguste" label="Auguste">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur" label="monsieur">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame la" label="madame la">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Lascar" label="Lascar">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Taillefer" label="monsieur Taillefer">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Telet" label="Telet">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Bianchon" label="Bianchon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mademoiselle Michonneau" label="Mademoiselle Michonneau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Gall" label="Gall">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Judas" label="Judas">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Gâôriotte" label="Gâôriotte">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cor-nichon" label="Cor-nichon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cor-beau" label="Cor-beau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cor-nac" label="Cor-nac">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle Victorine" label="mademoiselle Victorine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Talleyrand" label="Talleyrand">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Maurice" label="Maurice">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="qu'Eugène" label="qu'Eugène">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="d'Eugène" label="d'Eugène">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="d'Anastasie" label="d'Anastasie">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Monsieur de Restaud" label="Monsieur de Restaud">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="comte de Restaud" label="comte de Restaud">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Marcillac" label="Marcillac">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="maréchal de Clarimbault" label="maréchal de Clarimbault">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Restaud" label="Restaud">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquis d'Adjuda-Pinto" label="marquis d'Adjuda-Pinto">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquis d'Adjuda" label="marquis d'Adjuda">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Eugène de Rastignac" label="monsieur Eugène de Rastignac">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Virgile" label="Virgile">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="les Rochefide" label="les Rochefide">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Claire de Bourgogne" label="Claire de Bourgogne">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jacques Collin" label="Jacques Collin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur de Rochefide" label="monsieur de Rochefide">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Madame la vicomtesse" label="Madame la vicomtesse">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle de Rochefide" label="mademoiselle de Rochefide">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Antoinette" label="Antoinette">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="général Montriveau" label="général Montriveau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Sérizy" label="Sérizy">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Clara" label="Clara">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Rochefide" label="Rochefide">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Berthe" label="Berthe">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle Anastasie" label="mademoiselle Anastasie">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Lamartine" label="Lamartine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Foriot" label="Foriot">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Moriot" label="Moriot">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Loriot" label="Loriot">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Miguel" label="Miguel">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame Delphine de Nucingen" label="madame Delphine de Nucingen">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame de Nucingen" label="madame de Nucingen">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Benjamin" label="Benjamin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Marmot" label="Marmot">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Nucingen" label="Nucingen">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Muret" label="monsieur Muret">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Agathe" label="Agathe">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Grimbert" label="monsieur Grimbert">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Le" label="Le">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="don Henri" label="don Henri">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Méridional" label="Méridional">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Murat" label="Murat">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquis de Rastignacorama" label="marquis de Rastignacorama">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Rastignacorama" label="Rastignacorama">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Benvenuto Cellini" label="Benvenuto Cellini">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Beauséant" label="Beauséant">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Villèle" label="Villèle">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Manuel" label="Manuel">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="sainte Catherine" label="sainte Catherine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Napoléon" label="Napoléon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Aubry" label="Aubry">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Quatre-Millions" label="monsieur Quatre-Millions">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Adolphe" label="Adolphe">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Alfred" label="Alfred">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mademoiselle Victorine" label="Mademoiselle Victorine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="La Fayette" label="La Fayette">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jésus-Christ" label="Jésus-Christ">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Thérèse" label="Thérèse">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Constance" label="Constance">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Nasie" label="Nasie">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Satan" label="Satan">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Rampe" label="Rampe">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Louis XIV" label="Louis XIV">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="duc d'Escars" label="duc d'Escars">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur de Chateaubriand" label="monsieur de Chateaubriand">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="princesse Galathionne" label="princesse Galathionne">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Madame de Nucingen" label="Madame de Nucingen">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur de Nucingen" label="monsieur de Nucingen">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Chérubin" label="Chérubin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Marsay" label="Marsay">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Alceste" label="Alceste">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Molière" label="Molière">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jenny Deans" label="Jenny Deans">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Walter Scott" label="Walter Scott">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame Delphine" label="madame Delphine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur de Marsay" label="monsieur de Marsay">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="grand-Turc" label="grand-Turc">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="fille Delphine" label="fille Delphine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Rossini" label="Rossini">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Rousseau" label="Rousseau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Alexandre" label="Alexandre">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pellegrini" label="Pellegrini">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="dames du Petit-Château" label="dames du Petit-Château">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Kocquériko" label="Kocquériko">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="grand-Mogol" label="grand-Mogol">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="grrrrrrand-duc de Bade" label="grrrrrrand-duc de Bade">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame la baronne de Nucingen" label="madame la baronne de Nucingen">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Derville" label="monsieur Derville">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mirabeau" label="Mirabeau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="M. de Turenne" label="M. de Turenne">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pierre" label="Pierre">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jaffier" label="Jaffier">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Gondureau" label="Gondureau">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Monseigneur" label="Monseigneur">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Trompe-la-Mort" label="Trompe-la-Mort">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Collin" label="Collin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="M. le préfet" label="M. le préfet">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cogniard" label="Cogniard">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="comte de Sainte-Hélène" label="comte de Sainte-Hélène">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Finaude" label="Finaude">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cuvier" label="Cuvier">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="dame Morin" label="dame Morin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Fanchette" label="Fanchette">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Breguet" label="Breguet">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="M. Taillefer" label="M. Taillefer">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Richard" label="Richard">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Laffitte" label="Laffitte">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Chinois" label="Chinois">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Quien" label="Quien">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="colonel comte Franchessini" label="colonel comte Franchessini">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Couture" label="monsieur Couture">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Bernardin de Saint-Pierre" label="Bernardin de Saint-Pierre">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mamman Vauquerre" label="mamman Vauquerre">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Bonaparte" label="Bonaparte">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Monsieur Frédéric" label="Monsieur Frédéric">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Grimprel" label="monsieur Grimprel">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Baba" label="Baba">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur Tissot" label="monsieur Tissot">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="grande" label="grande">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ma" label="Ma">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Fil-de-Soie" label="Fil-de-Soie">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Michonnette" label="Michonnette">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ninon" label="Ninon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pompadour" label="Pompadour">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jean-Jacques" label="Jean-Jacques">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Monsieur soutient Collin" label="Monsieur soutient Collin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Flicoteaux" label="Flicoteaux">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Buneaud" label="Buneaud">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Dunois" label="Dunois">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Delphinette" label="Delphinette">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ninette" label="Ninette">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Dedel" label="Dedel">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Crésus" label="Crésus">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Fifine" label="Fifine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Marius" label="Marius">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="lord Byron" label="lord Byron">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Tasse" label="Tasse">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mistigris" label="Mistigris">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle de La Vallière" label="mademoiselle de La Vallière">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="duc de Vermandois" label="duc de Vermandois">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="qu'Anastasie" label="qu'Anastasie">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ernest" label="Ernest">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="comtesse de Restaurama" label="comtesse de Restaurama">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Monsieur Eugène" label="Monsieur Eugène">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Victoire" label="Victoire">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mosé" label="Mosé">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Tantale" label="Tantale">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mademoiselle" label="Mademoiselle">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="docteur Gall" label="docteur Gall">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Charles" label="Charles">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monsieur et" label="monsieur et">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="madame Vauquer" target="Anastasie" id="0" weight="11" />
+      <edge source="madame Vauquer" target="Voltaire" id="1" weight="2" />
+      <edge source="madame Vauquer" target="Georges" id="2" weight="4" />
+      <edge source="madame Vauquer" target="Pichegru" id="3" weight="4" />
+      <edge source="madame Vauquer" target="père Goriot" id="4" weight="255" />
+      <edge source="madame Vauquer" target="Poiret" id="5" weight="60" />
+      <edge source="madame Vauquer" target="Vautrin" id="6" weight="161" />
+      <edge source="madame Vauquer" target="mademoiselle Michonneau" id="7" weight="54" />
+      <edge source="madame Vauquer" target="Eugène" id="8" weight="116" />
+      <edge source="madame Vauquer" target="Christophe" id="9" weight="44" />
+      <edge source="madame Vauquer" target="Sylvie" id="10" weight="87" />
+      <edge source="madame Vauquer" target="Dieu" id="11" weight="38" />
+      <edge source="madame Vauquer" target="monsieur Goriot" id="12" weight="34" />
+      <edge source="madame Vauquer" target="Madame de l'Ambermesnil" id="13" weight="13" />
+      <edge source="madame Vauquer" target="colonel comte Picquoiseau" id="14" weight="4" />
+      <edge source="madame Vauquer" target="Réaumur" id="15" weight="1" />
+      <edge source="madame Vauquer" target="Rastignac" id="16" weight="49" />
+      <edge source="madame Vauquer" target="madame de Beauséant" id="17" weight="4" />
+      <edge source="madame Vauquer" target="madame la vicomtesse de Beauséant" id="18" weight="3" />
+      <edge source="madame Vauquer" target="madame de Restaud" id="19" weight="4" />
+      <edge source="madame Vauquer" target="madame la" id="20" weight="1" />
+      <edge source="madame Vauquer" target="Lascar" id="21" weight="4" />
+      <edge source="madame Vauquer" target="monsieur Taillefer" id="22" weight="12" />
+      <edge source="madame Vauquer" target="Telet" id="23" weight="1" />
+      <edge source="madame Vauquer" target="Bianchon" id="24" weight="34" />
+      <edge source="madame Vauquer" target="Gâôriotte" id="25" weight="2" />
+      <edge source="madame Vauquer" target="mademoiselle Victorine" id="26" weight="14" />
+      <edge source="madame Vauquer" target="comte de Restaud" id="27" weight="1" />
+      <edge source="madame Vauquer" target="Nucingen" id="28" weight="1" />
+      <edge source="madame Vauquer" target="monsieur Muret" id="29" weight="1" />
+      <edge source="madame Vauquer" target="duchesse de Langeais" id="30" weight="1" />
+      <edge source="madame Vauquer" target="monsieur Eugène de Rastignac" id="31" weight="3" />
+      <edge source="madame Vauquer" target="Mademoiselle Michonneau" id="32" weight="8" />
+      <edge source="madame Vauquer" target="Le" id="33" weight="1" />
+      <edge source="madame Vauquer" target="marquis de Rastignacorama" id="34" weight="1" />
+      <edge source="madame Vauquer" target="Rastignacorama" id="35" weight="1" />
+      <edge source="madame Vauquer" target="Beauséant" id="36" weight="1" />
+      <edge source="madame Vauquer" target="d'Eugène" id="37" weight="11" />
+      <edge source="madame Vauquer" target="madame de Nucingen" id="38" weight="8" />
+      <edge source="madame Vauquer" target="Rossini" id="39" weight="1" />
+      <edge source="madame Vauquer" target="Kocquériko" id="40" weight="1" />
+      <edge source="madame Vauquer" target="madame la baronne de Nucingen" id="41" weight="3" />
+      <edge source="madame Vauquer" target="Mirabeau" id="42" weight="1" />
+      <edge source="madame Vauquer" target="Laffitte" id="43" weight="2" />
+      <edge source="madame Vauquer" target="Chinois" id="44" weight="3" />
+      <edge source="madame Vauquer" target="Quien" id="45" weight="1" />
+      <edge source="madame Vauquer" target="colonel comte Franchessini" id="46" weight="3" />
+      <edge source="madame Vauquer" target="monsieur de Chateaubriand" id="47" weight="2" />
+      <edge source="madame Vauquer" target="monsieur Couture" id="48" weight="2" />
+      <edge source="madame Vauquer" target="Bernardin de Saint-Pierre" id="49" weight="2" />
+      <edge source="madame Vauquer" target="Monsieur Frédéric" id="50" weight="1" />
+      <edge source="madame Vauquer" target="Jacques Collin" id="51" weight="6" />
+      <edge source="madame Vauquer" target="Baba" id="52" weight="3" />
+      <edge source="madame Vauquer" target="Collin" id="53" weight="3" />
+      <edge source="madame Vauquer" target="Judas" id="54" weight="2" />
+      <edge source="madame Vauquer" target="Flicoteaux" id="55" weight="2" />
+      <edge source="madame Vauquer" target="Buneaud" id="56" weight="4" />
+      <edge source="madame Vauquer" target="Dunois" id="57" weight="2" />
+      <edge source="madame Vauquer" target="Virgile" id="58" weight="1" />
+      <edge source="madame Vauquer" target="Marius" id="59" weight="2" />
+      <edge source="madame Vauquer" target="lord Byron" id="60" weight="2" />
+      <edge source="madame Vauquer" target="Tasse" id="61" weight="2" />
+      <edge source="madame Vauquer" target="Louis XIV" id="62" weight="2" />
+      <edge source="madame Vauquer" target="Madame de Nucingen" id="63" weight="1" />
+      <edge source="madame Vauquer" target="qu'Eugène" id="64" weight="1" />
+      <edge source="madame Vauquer" target="Thérèse" id="65" weight="1" />
+      <edge source="Anastasie" target="Dieu" id="66" weight="6" />
+      <edge source="Anastasie" target="père Goriot" id="67" weight="54" />
+      <edge source="Anastasie" target="madame de Marcillac" id="68" weight="1" />
+      <edge source="Anastasie" target="Eugène" id="69" weight="134" />
+      <edge source="Anastasie" target="marquis de Ronquerolles" id="70" weight="1" />
+      <edge source="Anastasie" target="_Cheval" id="71" weight="1" />
+      <edge source="Anastasie" target="Rastignac" id="72" weight="37" />
+      <edge source="Anastasie" target="madame Anastasie de Restaud" id="73" weight="1" />
+      <edge source="Anastasie" target="madame de Beauséant" id="74" weight="36" />
+      <edge source="Anastasie" target="Maulincour" id="75" weight="4" />
+      <edge source="Anastasie" target="Ronquerolles" id="76" weight="4" />
+      <edge source="Anastasie" target="Maxime" id="77" weight="48" />
+      <edge source="Anastasie" target="Adjuda-Pinto" id="78" weight="4" />
+      <edge source="Anastasie" target="Vandenesse" id="79" weight="4" />
+      <edge source="Anastasie" target="lady Brandon" id="80" weight="4" />
+      <edge source="Anastasie" target="duchesse de Langeais" id="81" weight="20" />
+      <edge source="Anastasie" target="comtesse de Kergarouët" id="82" weight="4" />
+      <edge source="Anastasie" target="madame de Sérizy" id="83" weight="4" />
+      <edge source="Anastasie" target="comtesse Ferraud" id="84" weight="4" />
+      <edge source="Anastasie" target="madame de Lanty" id="85" weight="4" />
+      <edge source="Anastasie" target="marquise d'Aiglemont" id="86" weight="4" />
+      <edge source="Anastasie" target="madame Firmiani" id="87" weight="4" />
+      <edge source="Anastasie" target="marquise de Listomère" id="88" weight="4" />
+      <edge source="Anastasie" target="marquise d'Espard" id="89" weight="4" />
+      <edge source="Anastasie" target="duchesse de Maufrigneuse" id="90" weight="4" />
+      <edge source="Anastasie" target="Grandlieu" id="91" weight="4" />
+      <edge source="Anastasie" target="marquis de Montriveau" id="92" weight="5" />
+      <edge source="Anastasie" target="madame de Restaud" id="93" weight="29" />
+      <edge source="Anastasie" target="saint Joseph" id="94" weight="2" />
+      <edge source="Anastasie" target="Christophe" id="95" weight="12" />
+      <edge source="Anastasie" target="monsieur Goriot" id="96" weight="4" />
+      <edge source="Anastasie" target="Vautrin" id="97" weight="16" />
+      <edge source="Anastasie" target="madame la" id="98" weight="1" />
+      <edge source="Anastasie" target="mademoiselle Michonneau" id="99" weight="2" />
+      <edge source="Anastasie" target="Talleyrand" id="100" weight="1" />
+      <edge source="Anastasie" target="qu'Eugène" id="101" weight="2" />
+      <edge source="Anastasie" target="d'Eugène" id="102" weight="6" />
+      <edge source="Anastasie" target="Maurice" id="103" weight="3" />
+      <edge source="Anastasie" target="marquis d'Adjuda-Pinto" id="104" weight="13" />
+      <edge source="Anastasie" target="marquis d'Adjuda" id="105" weight="12" />
+      <edge source="Anastasie" target="les Rochefide" id="106" weight="1" />
+      <edge source="Anastasie" target="Claire de Bourgogne" id="107" weight="1" />
+      <edge source="Anastasie" target="Jacques Collin" id="108" weight="1" />
+      <edge source="Anastasie" target="monsieur de Rochefide" id="109" weight="2" />
+      <edge source="Anastasie" target="Madame la vicomtesse" id="110" weight="1" />
+      <edge source="Anastasie" target="Antoinette" id="111" weight="1" />
+      <edge source="Anastasie" target="monsieur Eugène de Rastignac" id="112" weight="1" />
+      <edge source="Anastasie" target="général Montriveau" id="113" weight="1" />
+      <edge source="Anastasie" target="Sérizy" id="114" weight="1" />
+      <edge source="Anastasie" target="comte de Restaud" id="115" weight="5" />
+      <edge source="Anastasie" target="Loriot" id="116" weight="1" />
+      <edge source="Anastasie" target="Miguel" id="117" weight="4" />
+      <edge source="Anastasie" target="Restaud" id="118" weight="4" />
+      <edge source="Anastasie" target="madame Delphine de Nucingen" id="119" weight="4" />
+      <edge source="Anastasie" target="madame de Nucingen" id="120" weight="22" />
+      <edge source="Anastasie" target="Benjamin" id="121" weight="4" />
+      <edge source="Anastasie" target="Marmot" id="122" weight="1" />
+      <edge source="Anastasie" target="Nucingen" id="123" weight="1" />
+      <edge source="Anastasie" target="Agathe" id="124" weight="2" />
+      <edge source="Anastasie" target="don Henri" id="125" weight="2" />
+      <edge source="Anastasie" target="Louis XIV" id="126" weight="1" />
+      <edge source="Anastasie" target="duc d'Escars" id="127" weight="1" />
+      <edge source="Anastasie" target="monsieur de Chateaubriand" id="128" weight="1" />
+      <edge source="Anastasie" target="princesse Galathionne" id="129" weight="2" />
+      <edge source="Anastasie" target="Madame de Nucingen" id="130" weight="4" />
+      <edge source="Anastasie" target="d'Anastasie" id="131" weight="1" />
+      <edge source="Anastasie" target="madame Delphine" id="132" weight="1" />
+      <edge source="Anastasie" target="Sylvie" id="133" weight="5" />
+      <edge source="Anastasie" target="Bianchon" id="134" weight="6" />
+      <edge source="Anastasie" target="grande" id="135" weight="1" />
+      <edge source="Anastasie" target="Beauséant" id="136" weight="2" />
+      <edge source="Anastasie" target="Nasie" id="137" weight="2" />
+      <edge source="Anastasie" target="Thérèse" id="138" weight="1" />
+      <edge source="Anastasie" target="Clara" id="139" weight="2" />
+      <edge source="Anastasie" target="qu'Anastasie" id="140" weight="1" />
+      <edge source="Anastasie" target="monsieur et" id="141" weight="2" />
+      <edge source="Jaggernat" target="père Goriot" id="142" weight="1" />
+      <edge source="père Goriot" target="Poiret" id="143" weight="54" />
+      <edge source="père Goriot" target="Vautrin" id="144" weight="214" />
+      <edge source="père Goriot" target="mademoiselle Michonneau" id="145" weight="43" />
+      <edge source="père Goriot" target="Eugène" id="146" weight="387" />
+      <edge source="père Goriot" target="Christophe" id="147" weight="49" />
+      <edge source="père Goriot" target="Sylvie" id="148" weight="74" />
+      <edge source="père Goriot" target="Dieu" id="149" weight="56" />
+      <edge source="père Goriot" target="Juvénal" id="150" weight="3" />
+      <edge source="père Goriot" target="monsieur Goriot" id="151" weight="30" />
+      <edge source="père Goriot" target="Madame de l'Ambermesnil" id="152" weight="6" />
+      <edge source="père Goriot" target="colonel comte Picquoiseau" id="153" weight="1" />
+      <edge source="père Goriot" target="Réaumur" id="154" weight="3" />
+      <edge source="père Goriot" target="madame de Restaud" id="155" weight="22" />
+      <edge source="père Goriot" target="saint Joseph" id="156" weight="2" />
+      <edge source="père Goriot" target="Rastignac" id="157" weight="140" />
+      <edge source="père Goriot" target="Auguste" id="158" weight="3" />
+      <edge source="père Goriot" target="monsieur" id="159" weight="2" />
+      <edge source="père Goriot" target="madame la" id="160" weight="2" />
+      <edge source="père Goriot" target="Lascar" id="161" weight="1" />
+      <edge source="père Goriot" target="monsieur Taillefer" id="162" weight="7" />
+      <edge source="père Goriot" target="madame la vicomtesse de Beauséant" id="163" weight="4" />
+      <edge source="père Goriot" target="Telet" id="164" weight="1" />
+      <edge source="père Goriot" target="madame de Beauséant" id="165" weight="16" />
+      <edge source="père Goriot" target="Bianchon" id="166" weight="67" />
+      <edge source="père Goriot" target="Gâôriotte" id="167" weight="2" />
+      <edge source="père Goriot" target="Cor-nichon" id="168" weight="1" />
+      <edge source="père Goriot" target="Cor-beau" id="169" weight="1" />
+      <edge source="père Goriot" target="Cor-nac" id="170" weight="1" />
+      <edge source="père Goriot" target="mademoiselle Victorine" id="171" weight="10" />
+      <edge source="père Goriot" target="Maurice" id="172" weight="14" />
+      <edge source="père Goriot" target="Maxime" id="173" weight="19" />
+      <edge source="père Goriot" target="comte de Restaud" id="174" weight="7" />
+      <edge source="père Goriot" target="Marcillac" id="175" weight="3" />
+      <edge source="père Goriot" target="madame de Marcillac" id="176" weight="1" />
+      <edge source="père Goriot" target="maréchal de Clarimbault" id="177" weight="3" />
+      <edge source="père Goriot" target="marquis d'Adjuda-Pinto" id="178" weight="2" />
+      <edge source="père Goriot" target="marquis d'Adjuda" id="179" weight="4" />
+      <edge source="père Goriot" target="Clara" id="180" weight="2" />
+      <edge source="père Goriot" target="Foriot" id="181" weight="2" />
+      <edge source="père Goriot" target="Moriot" id="182" weight="2" />
+      <edge source="père Goriot" target="Loriot" id="183" weight="2" />
+      <edge source="père Goriot" target="Restaud" id="184" weight="2" />
+      <edge source="père Goriot" target="madame Delphine de Nucingen" id="185" weight="2" />
+      <edge source="père Goriot" target="madame de Nucingen" id="186" weight="47" />
+      <edge source="père Goriot" target="Marmot" id="187" weight="1" />
+      <edge source="père Goriot" target="duchesse de Langeais" id="188" weight="5" />
+      <edge source="père Goriot" target="Nucingen" id="189" weight="7" />
+      <edge source="père Goriot" target="monsieur Muret" id="190" weight="2" />
+      <edge source="père Goriot" target="Le" id="191" weight="5" />
+      <edge source="père Goriot" target="don Henri" id="192" weight="4" />
+      <edge source="père Goriot" target="Thérèse" id="193" weight="7" />
+      <edge source="père Goriot" target="Constance" id="194" weight="1" />
+      <edge source="père Goriot" target="d'Eugène" id="195" weight="18" />
+      <edge source="père Goriot" target="Alceste" id="196" weight="1" />
+      <edge source="père Goriot" target="Molière" id="197" weight="1" />
+      <edge source="père Goriot" target="Jenny Deans" id="198" weight="1" />
+      <edge source="père Goriot" target="Walter Scott" id="199" weight="1" />
+      <edge source="père Goriot" target="madame Delphine" id="200" weight="3" />
+      <edge source="père Goriot" target="princesse Galathionne" id="201" weight="1" />
+      <edge source="père Goriot" target="grand-Turc" id="202" weight="2" />
+      <edge source="père Goriot" target="fille Delphine" id="203" weight="3" />
+      <edge source="père Goriot" target="Madame de Nucingen" id="204" weight="12" />
+      <edge source="père Goriot" target="Rossini" id="205" weight="3" />
+      <edge source="père Goriot" target="Mademoiselle Michonneau" id="206" weight="2" />
+      <edge source="père Goriot" target="Pellegrini" id="207" weight="1" />
+      <edge source="père Goriot" target="dames du Petit-Château" id="208" weight="1" />
+      <edge source="père Goriot" target="duchesse de Maufrigneuse" id="209" weight="1" />
+      <edge source="père Goriot" target="madame la baronne de Nucingen" id="210" weight="1" />
+      <edge source="père Goriot" target="qu'Eugène" id="211" weight="3" />
+      <edge source="père Goriot" target="Pierre" id="212" weight="1" />
+      <edge source="père Goriot" target="Jaffier" id="213" weight="1" />
+      <edge source="père Goriot" target="dame Morin" id="214" weight="2" />
+      <edge source="père Goriot" target="Fanchette" id="215" weight="3" />
+      <edge source="père Goriot" target="Breguet" id="216" weight="2" />
+      <edge source="père Goriot" target="M. Taillefer" id="217" weight="2" />
+      <edge source="père Goriot" target="Richard" id="218" weight="3" />
+      <edge source="père Goriot" target="Laffitte" id="219" weight="1" />
+      <edge source="père Goriot" target="Chinois" id="220" weight="3" />
+      <edge source="père Goriot" target="colonel comte Franchessini" id="221" weight="5" />
+      <edge source="père Goriot" target="monsieur de Chateaubriand" id="222" weight="3" />
+      <edge source="père Goriot" target="Jacques Collin" id="223" weight="5" />
+      <edge source="père Goriot" target="Collin" id="224" weight="2" />
+      <edge source="père Goriot" target="Gondureau" id="225" weight="2" />
+      <edge source="père Goriot" target="monsieur Grimprel" id="226" weight="1" />
+      <edge source="père Goriot" target="monsieur Tissot" id="227" weight="2" />
+      <edge source="père Goriot" target="Dunois" id="228" weight="1" />
+      <edge source="père Goriot" target="Virgile" id="229" weight="1" />
+      <edge source="père Goriot" target="Delphinette" id="230" weight="1" />
+      <edge source="père Goriot" target="Crésus" id="231" weight="2" />
+      <edge source="père Goriot" target="Fifine" id="232" weight="3" />
+      <edge source="père Goriot" target="Marius" id="233" weight="1" />
+      <edge source="père Goriot" target="lord Byron" id="234" weight="1" />
+      <edge source="père Goriot" target="Tasse" id="235" weight="1" />
+      <edge source="père Goriot" target="Buneaud" id="236" weight="1" />
+      <edge source="père Goriot" target="Mistigris" id="237" weight="1" />
+      <edge source="père Goriot" target="monsieur Derville" id="238" weight="1" />
+      <edge source="père Goriot" target="Nasie" id="239" weight="16" />
+      <edge source="père Goriot" target="Ernest" id="240" weight="1" />
+      <edge source="père Goriot" target="monsieur de Marsay" id="241" weight="2" />
+      <edge source="père Goriot" target="Dedel" id="242" weight="1" />
+      <edge source="père Goriot" target="comtesse de Restaurama" id="243" weight="2" />
+      <edge source="père Goriot" target="Monsieur Eugène" id="244" weight="1" />
+      <edge source="père Goriot" target="monsieur de Nucingen" id="245" weight="1" />
+      <edge source="Georges" target="Pichegru" id="246" weight="4" />
+      <edge source="Sylvie" target="mademoiselle Michonneau" id="247" weight="19" />
+      <edge source="Sylvie" target="Eugène" id="248" weight="66" />
+      <edge source="Sylvie" target="Christophe" id="249" weight="40" />
+      <edge source="Sylvie" target="monsieur Goriot" id="250" weight="20" />
+      <edge source="Sylvie" target="Vautrin" id="251" weight="55" />
+      <edge source="Sylvie" target="Poiret" id="252" weight="12" />
+      <edge source="Sylvie" target="Lascar" id="253" weight="1" />
+      <edge source="Sylvie" target="monsieur Taillefer" id="254" weight="2" />
+      <edge source="Sylvie" target="Dieu" id="255" weight="11" />
+      <edge source="Sylvie" target="Le" id="256" weight="1" />
+      <edge source="Sylvie" target="marquis de Rastignacorama" id="257" weight="1" />
+      <edge source="Sylvie" target="Rastignac" id="258" weight="36" />
+      <edge source="Sylvie" target="Rastignacorama" id="259" weight="1" />
+      <edge source="Sylvie" target="mademoiselle Victorine" id="260" weight="3" />
+      <edge source="Sylvie" target="Maxime" id="261" weight="1" />
+      <edge source="Sylvie" target="madame de Nucingen" id="262" weight="6" />
+      <edge source="Sylvie" target="maréchal de Clarimbault" id="263" weight="1" />
+      <edge source="Sylvie" target="Bianchon" id="264" weight="24" />
+      <edge source="Sylvie" target="madame la baronne de Nucingen" id="265" weight="1" />
+      <edge source="Sylvie" target="Fanchette" id="266" weight="1" />
+      <edge source="Sylvie" target="d'Eugène" id="267" weight="6" />
+      <edge source="Sylvie" target="Jacques Collin" id="268" weight="4" />
+      <edge source="Sylvie" target="Collin" id="269" weight="2" />
+      <edge source="Sylvie" target="monsieur Grimprel" id="270" weight="2" />
+      <edge source="Sylvie" target="Marius" id="271" weight="3" />
+      <edge source="Sylvie" target="lord Byron" id="272" weight="3" />
+      <edge source="Sylvie" target="Tasse" id="273" weight="3" />
+      <edge source="Sylvie" target="Louis XIV" id="274" weight="2" />
+      <edge source="Sylvie" target="Buneaud" id="275" weight="1" />
+      <edge source="Sylvie" target="Mistigris" id="276" weight="1" />
+      <edge source="Sylvie" target="Madame de Nucingen" id="277" weight="1" />
+      <edge source="Sylvie" target="monsieur Derville" id="278" weight="1" />
+      <edge source="Sylvie" target="madame de Beauséant" id="279" weight="1" />
+      <edge source="Sylvie" target="madame de Restaud" id="280" weight="4" />
+      <edge source="Sylvie" target="Monsieur Eugène" id="281" weight="1" />
+      <edge source="Sylvie" target="Nasie" id="282" weight="1" />
+      <edge source="Sylvie" target="qu'Eugène" id="283" weight="2" />
+      <edge source="Sylvie" target="Fifine" id="284" weight="1" />
+      <edge source="Sylvie" target="Thérèse" id="285" weight="3" />
+      <edge source="Sylvie" target="comte de Restaud" id="286" weight="1" />
+      <edge source="Sylvie" target="monsieur et" id="287" weight="2" />
+      <edge source="Poiret" target="Vautrin" id="288" weight="76" />
+      <edge source="Poiret" target="mademoiselle Michonneau" id="289" weight="76" />
+      <edge source="Poiret" target="Eugène" id="290" weight="24" />
+      <edge source="Poiret" target="Réaumur" id="291" weight="2" />
+      <edge source="Poiret" target="Christophe" id="292" weight="6" />
+      <edge source="Poiret" target="Dieu" id="293" weight="3" />
+      <edge source="Poiret" target="madame la vicomtesse de Beauséant" id="294" weight="2" />
+      <edge source="Poiret" target="Telet" id="295" weight="2" />
+      <edge source="Poiret" target="madame de Restaud" id="296" weight="2" />
+      <edge source="Poiret" target="Bianchon" id="297" weight="20" />
+      <edge source="Poiret" target="Rastignac" id="298" weight="13" />
+      <edge source="Poiret" target="monsieur Eugène de Rastignac" id="299" weight="1" />
+      <edge source="Poiret" target="Mademoiselle Michonneau" id="300" weight="22" />
+      <edge source="Poiret" target="Le" id="301" weight="2" />
+      <edge source="Poiret" target="marquis de Rastignacorama" id="302" weight="2" />
+      <edge source="Poiret" target="Rastignacorama" id="303" weight="1" />
+      <edge source="Poiret" target="mademoiselle Victorine" id="304" weight="5" />
+      <edge source="Poiret" target="Napoléon" id="305" weight="1" />
+      <edge source="Poiret" target="madame de Nucingen" id="306" weight="3" />
+      <edge source="Poiret" target="Pierre" id="307" weight="1" />
+      <edge source="Poiret" target="Jaffier" id="308" weight="1" />
+      <edge source="Poiret" target="Gondureau" id="309" weight="17" />
+      <edge source="Poiret" target="Jacques Collin" id="310" weight="2" />
+      <edge source="Poiret" target="Monseigneur" id="311" weight="1" />
+      <edge source="Poiret" target="Trompe-la-Mort" id="312" weight="1" />
+      <edge source="Poiret" target="Collin" id="313" weight="3" />
+      <edge source="Poiret" target="M. le préfet" id="314" weight="1" />
+      <edge source="Poiret" target="Cogniard" id="315" weight="1" />
+      <edge source="Poiret" target="comte de Sainte-Hélène" id="316" weight="2" />
+      <edge source="Poiret" target="Finaude" id="317" weight="1" />
+      <edge source="Poiret" target="Cuvier" id="318" weight="1" />
+      <edge source="Poiret" target="dame Morin" id="319" weight="6" />
+      <edge source="Poiret" target="d'Eugène" id="320" weight="1" />
+      <edge source="Poiret" target="Madame de l'Ambermesnil" id="321" weight="2" />
+      <edge source="Poiret" target="monsieur Goriot" id="322" weight="2" />
+      <edge source="Poiret" target="Baba" id="323" weight="3" />
+      <edge source="Poiret" target="Monsieur soutient Collin" id="324" weight="1" />
+      <edge source="Poiret" target="Buneaud" id="325" weight="4" />
+      <edge source="Poiret" target="Dunois" id="326" weight="6" />
+      <edge source="Poiret" target="Virgile" id="327" weight="6" />
+      <edge source="Vautrin" target="mademoiselle Michonneau" id="328" weight="70" />
+      <edge source="Vautrin" target="Eugène" id="329" weight="152" />
+      <edge source="Vautrin" target="Juvénal" id="330" weight="2" />
+      <edge source="Vautrin" target="monsieur Goriot" id="331" weight="5" />
+      <edge source="Vautrin" target="Christophe" id="332" weight="41" />
+      <edge source="Vautrin" target="madame de Restaud" id="333" weight="9" />
+      <edge source="Vautrin" target="madame la" id="334" weight="1" />
+      <edge source="Vautrin" target="Lascar" id="335" weight="1" />
+      <edge source="Vautrin" target="monsieur Taillefer" id="336" weight="4" />
+      <edge source="Vautrin" target="Dieu" id="337" weight="17" />
+      <edge source="Vautrin" target="madame la vicomtesse de Beauséant" id="338" weight="3" />
+      <edge source="Vautrin" target="Telet" id="339" weight="2" />
+      <edge source="Vautrin" target="madame de Beauséant" id="340" weight="9" />
+      <edge source="Vautrin" target="Bianchon" id="341" weight="46" />
+      <edge source="Vautrin" target="Rastignac" id="342" weight="106" />
+      <edge source="Vautrin" target="Mademoiselle Michonneau" id="343" weight="10" />
+      <edge source="Vautrin" target="Gall" id="344" weight="2" />
+      <edge source="Vautrin" target="Judas" id="345" weight="3" />
+      <edge source="Vautrin" target="Gâôriotte" id="346" weight="1" />
+      <edge source="Vautrin" target="Cor-beau" id="347" weight="1" />
+      <edge source="Vautrin" target="Cor-nac" id="348" weight="1" />
+      <edge source="Vautrin" target="mademoiselle Victorine" id="349" weight="8" />
+      <edge source="Vautrin" target="Maurice" id="350" weight="2" />
+      <edge source="Vautrin" target="Marmot" id="351" weight="2" />
+      <edge source="Vautrin" target="monsieur Eugène de Rastignac" id="352" weight="1" />
+      <edge source="Vautrin" target="Murat" id="353" weight="1" />
+      <edge source="Vautrin" target="Le" id="354" weight="7" />
+      <edge source="Vautrin" target="marquis de Rastignacorama" id="355" weight="6" />
+      <edge source="Vautrin" target="Rastignacorama" id="356" weight="5" />
+      <edge source="Vautrin" target="Jésus-Christ" id="357" weight="2" />
+      <edge source="Vautrin" target="madame de Nucingen" id="358" weight="18" />
+      <edge source="Vautrin" target="Satan" id="359" weight="1" />
+      <edge source="Vautrin" target="d'Eugène" id="360" weight="9" />
+      <edge source="Vautrin" target="Alceste" id="361" weight="1" />
+      <edge source="Vautrin" target="Molière" id="362" weight="1" />
+      <edge source="Vautrin" target="Jenny Deans" id="363" weight="1" />
+      <edge source="Vautrin" target="Walter Scott" id="364" weight="1" />
+      <edge source="Vautrin" target="madame Delphine" id="365" weight="1" />
+      <edge source="Vautrin" target="fille Delphine" id="366" weight="1" />
+      <edge source="Vautrin" target="Madame de Nucingen" id="367" weight="2" />
+      <edge source="Vautrin" target="M. de Turenne" id="368" weight="1" />
+      <edge source="Vautrin" target="Maxime" id="369" weight="4" />
+      <edge source="Vautrin" target="marquis d'Adjuda" id="370" weight="3" />
+      <edge source="Vautrin" target="Gondureau" id="371" weight="4" />
+      <edge source="Vautrin" target="Jacques Collin" id="372" weight="6" />
+      <edge source="Vautrin" target="M. le préfet" id="373" weight="2" />
+      <edge source="Vautrin" target="Cogniard" id="374" weight="2" />
+      <edge source="Vautrin" target="comte de Sainte-Hélène" id="375" weight="4" />
+      <edge source="Vautrin" target="dame Morin" id="376" weight="1" />
+      <edge source="Vautrin" target="Fanchette" id="377" weight="3" />
+      <edge source="Vautrin" target="Breguet" id="378" weight="1" />
+      <edge source="Vautrin" target="Richard" id="379" weight="1" />
+      <edge source="Vautrin" target="Laffitte" id="380" weight="1" />
+      <edge source="Vautrin" target="Chinois" id="381" weight="1" />
+      <edge source="Vautrin" target="Quien" id="382" weight="1" />
+      <edge source="Vautrin" target="colonel comte Franchessini" id="383" weight="1" />
+      <edge source="Vautrin" target="monsieur de Chateaubriand" id="384" weight="2" />
+      <edge source="Vautrin" target="monsieur Couture" id="385" weight="3" />
+      <edge source="Vautrin" target="Bernardin de Saint-Pierre" id="386" weight="2" />
+      <edge source="Vautrin" target="mamman Vauquerre" id="387" weight="1" />
+      <edge source="Vautrin" target="Collin" id="388" weight="6" />
+      <edge source="Vautrin" target="Madame de l'Ambermesnil" id="389" weight="1" />
+      <edge source="Vautrin" target="Monsieur Frédéric" id="390" weight="2" />
+      <edge source="Vautrin" target="monsieur Grimprel" id="391" weight="2" />
+      <edge source="Vautrin" target="Baba" id="392" weight="3" />
+      <edge source="Vautrin" target="Flicoteaux" id="393" weight="1" />
+      <edge source="Vautrin" target="Nasie" id="394" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Eugène" id="395" weight="25" />
+      <edge source="mademoiselle Michonneau" target="Christophe" id="396" weight="9" />
+      <edge source="mademoiselle Michonneau" target="Dieu" id="397" weight="2" />
+      <edge source="mademoiselle Michonneau" target="madame de Beauséant" id="398" weight="1" />
+      <edge source="mademoiselle Michonneau" target="monsieur Taillefer" id="399" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Bianchon" id="400" weight="21" />
+      <edge source="mademoiselle Michonneau" target="Mademoiselle Michonneau" id="401" weight="8" />
+      <edge source="mademoiselle Michonneau" target="Gall" id="402" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Judas" id="403" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Le" id="404" weight="1" />
+      <edge source="mademoiselle Michonneau" target="marquis de Rastignacorama" id="405" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Rastignac" id="406" weight="13" />
+      <edge source="mademoiselle Michonneau" target="Rastignacorama" id="407" weight="1" />
+      <edge source="mademoiselle Michonneau" target="mademoiselle Victorine" id="408" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Kocquériko" id="409" weight="1" />
+      <edge source="mademoiselle Michonneau" target="madame de Nucingen" id="410" weight="2" />
+      <edge source="mademoiselle Michonneau" target="Gondureau" id="411" weight="11" />
+      <edge source="mademoiselle Michonneau" target="Jacques Collin" id="412" weight="5" />
+      <edge source="mademoiselle Michonneau" target="Trompe-la-Mort" id="413" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Collin" id="414" weight="9" />
+      <edge source="mademoiselle Michonneau" target="M. le préfet" id="415" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Cogniard" id="416" weight="1" />
+      <edge source="mademoiselle Michonneau" target="comte de Sainte-Hélène" id="417" weight="2" />
+      <edge source="mademoiselle Michonneau" target="Finaude" id="418" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Cuvier" id="419" weight="1" />
+      <edge source="mademoiselle Michonneau" target="dame Morin" id="420" weight="3" />
+      <edge source="mademoiselle Michonneau" target="d'Eugène" id="421" weight="2" />
+      <edge source="mademoiselle Michonneau" target="Madame de l'Ambermesnil" id="422" weight="2" />
+      <edge source="mademoiselle Michonneau" target="monsieur Grimprel" id="423" weight="1" />
+      <edge source="mademoiselle Michonneau" target="monsieur Goriot" id="424" weight="2" />
+      <edge source="mademoiselle Michonneau" target="Baba" id="425" weight="4" />
+      <edge source="mademoiselle Michonneau" target="Flicoteaux" id="426" weight="1" />
+      <edge source="mademoiselle Michonneau" target="Buneaud" id="427" weight="7" />
+      <edge source="mademoiselle Michonneau" target="Dunois" id="428" weight="2" />
+      <edge source="mademoiselle Michonneau" target="Virgile" id="429" weight="2" />
+      <edge source="mademoiselle Michonneau" target="Louis XIV" id="430" weight="1" />
+      <edge source="Eugène" target="Christophe" id="431" weight="54" />
+      <edge source="Eugène" target="Dieu" id="432" weight="60" />
+      <edge source="Eugène" target="Madame de l'Ambermesnil" id="433" weight="3" />
+      <edge source="Eugène" target="colonel comte Picquoiseau" id="434" weight="1" />
+      <edge source="Eugène" target="Réaumur" id="435" weight="1" />
+      <edge source="Eugène" target="madame de Marcillac" id="436" weight="7" />
+      <edge source="Eugène" target="madame la vicomtesse de Beauséant" id="437" weight="19" />
+      <edge source="Eugène" target="Rastignac" id="438" weight="251" />
+      <edge source="Eugène" target="madame de Beauséant" id="439" weight="102" />
+      <edge source="Eugène" target="marquis de Ronquerolles" id="440" weight="1" />
+      <edge source="Eugène" target="_Cheval" id="441" weight="1" />
+      <edge source="Eugène" target="madame Anastasie de Restaud" id="442" weight="1" />
+      <edge source="Eugène" target="Maulincour" id="443" weight="1" />
+      <edge source="Eugène" target="Ronquerolles" id="444" weight="1" />
+      <edge source="Eugène" target="Maxime" id="445" weight="111" />
+      <edge source="Eugène" target="Adjuda-Pinto" id="446" weight="1" />
+      <edge source="Eugène" target="Vandenesse" id="447" weight="1" />
+      <edge source="Eugène" target="lady Brandon" id="448" weight="1" />
+      <edge source="Eugène" target="duchesse de Langeais" id="449" weight="22" />
+      <edge source="Eugène" target="comtesse de Kergarouët" id="450" weight="1" />
+      <edge source="Eugène" target="madame de Sérizy" id="451" weight="1" />
+      <edge source="Eugène" target="comtesse Ferraud" id="452" weight="1" />
+      <edge source="Eugène" target="madame de Lanty" id="453" weight="1" />
+      <edge source="Eugène" target="marquise d'Aiglemont" id="454" weight="1" />
+      <edge source="Eugène" target="madame Firmiani" id="455" weight="1" />
+      <edge source="Eugène" target="marquise de Listomère" id="456" weight="1" />
+      <edge source="Eugène" target="marquise d'Espard" id="457" weight="1" />
+      <edge source="Eugène" target="duchesse de Maufrigneuse" id="458" weight="2" />
+      <edge source="Eugène" target="Grandlieu" id="459" weight="1" />
+      <edge source="Eugène" target="marquis de Montriveau" id="460" weight="2" />
+      <edge source="Eugène" target="madame de Restaud" id="461" weight="71" />
+      <edge source="Eugène" target="saint Joseph" id="462" weight="2" />
+      <edge source="Eugène" target="Auguste" id="463" weight="3" />
+      <edge source="Eugène" target="monsieur" id="464" weight="2" />
+      <edge source="Eugène" target="Telet" id="465" weight="1" />
+      <edge source="Eugène" target="Bianchon" id="466" weight="106" />
+      <edge source="Eugène" target="Mademoiselle Michonneau" id="467" weight="7" />
+      <edge source="Eugène" target="Gall" id="468" weight="2" />
+      <edge source="Eugène" target="Judas" id="469" weight="3" />
+      <edge source="Eugène" target="Gâôriotte" id="470" weight="1" />
+      <edge source="Eugène" target="mademoiselle Victorine" id="471" weight="9" />
+      <edge source="Eugène" target="Talleyrand" id="472" weight="1" />
+      <edge source="Eugène" target="Maurice" id="473" weight="9" />
+      <edge source="Eugène" target="qu'Eugène" id="474" weight="9" />
+      <edge source="Eugène" target="d'Eugène" id="475" weight="19" />
+      <edge source="Eugène" target="d'Anastasie" id="476" weight="5" />
+      <edge source="Eugène" target="Monsieur de Restaud" id="477" weight="7" />
+      <edge source="Eugène" target="comte de Restaud" id="478" weight="21" />
+      <edge source="Eugène" target="Marcillac" id="479" weight="15" />
+      <edge source="Eugène" target="maréchal de Clarimbault" id="480" weight="5" />
+      <edge source="Eugène" target="monsieur Goriot" id="481" weight="14" />
+      <edge source="Eugène" target="marquis d'Adjuda-Pinto" id="482" weight="7" />
+      <edge source="Eugène" target="monsieur Eugène de Rastignac" id="483" weight="3" />
+      <edge source="Eugène" target="Virgile" id="484" weight="2" />
+      <edge source="Eugène" target="marquis d'Adjuda" id="485" weight="31" />
+      <edge source="Eugène" target="les Rochefide" id="486" weight="2" />
+      <edge source="Eugène" target="Claire de Bourgogne" id="487" weight="2" />
+      <edge source="Eugène" target="Jacques Collin" id="488" weight="6" />
+      <edge source="Eugène" target="monsieur de Rochefide" id="489" weight="3" />
+      <edge source="Eugène" target="Madame la vicomtesse" id="490" weight="1" />
+      <edge source="Eugène" target="mademoiselle de Rochefide" id="491" weight="3" />
+      <edge source="Eugène" target="Antoinette" id="492" weight="3" />
+      <edge source="Eugène" target="général Montriveau" id="493" weight="1" />
+      <edge source="Eugène" target="Sérizy" id="494" weight="1" />
+      <edge source="Eugène" target="Clara" id="495" weight="1" />
+      <edge source="Eugène" target="Restaud" id="496" weight="1" />
+      <edge source="Eugène" target="mademoiselle Anastasie" id="497" weight="1" />
+      <edge source="Eugène" target="Loriot" id="498" weight="1" />
+      <edge source="Eugène" target="Nucingen" id="499" weight="8" />
+      <edge source="Eugène" target="monsieur Muret" id="500" weight="1" />
+      <edge source="Eugène" target="Agathe" id="501" weight="3" />
+      <edge source="Eugène" target="Méridional" id="502" weight="1" />
+      <edge source="Eugène" target="Murat" id="503" weight="2" />
+      <edge source="Eugène" target="Le" id="504" weight="3" />
+      <edge source="Eugène" target="marquis de Rastignacorama" id="505" weight="1" />
+      <edge source="Eugène" target="Rastignacorama" id="506" weight="1" />
+      <edge source="Eugène" target="Villèle" id="507" weight="1" />
+      <edge source="Eugène" target="Manuel" id="508" weight="1" />
+      <edge source="Eugène" target="sainte Catherine" id="509" weight="1" />
+      <edge source="Eugène" target="Adolphe" id="510" weight="4" />
+      <edge source="Eugène" target="Alfred" id="511" weight="4" />
+      <edge source="Eugène" target="Mademoiselle Victorine" id="512" weight="1" />
+      <edge source="Eugène" target="Jésus-Christ" id="513" weight="1" />
+      <edge source="Eugène" target="madame de Nucingen" id="514" weight="113" />
+      <edge source="Eugène" target="Thérèse" id="515" weight="30" />
+      <edge source="Eugène" target="Constance" id="516" weight="3" />
+      <edge source="Eugène" target="Satan" id="517" weight="2" />
+      <edge source="Eugène" target="Rampe" id="518" weight="1" />
+      <edge source="Eugène" target="Louis XIV" id="519" weight="1" />
+      <edge source="Eugène" target="duc d'Escars" id="520" weight="1" />
+      <edge source="Eugène" target="monsieur de Chateaubriand" id="521" weight="2" />
+      <edge source="Eugène" target="Madame de Nucingen" id="522" weight="24" />
+      <edge source="Eugène" target="Marsay" id="523" weight="3" />
+      <edge source="Eugène" target="princesse Galathionne" id="524" weight="4" />
+      <edge source="Eugène" target="monsieur de Marsay" id="525" weight="7" />
+      <edge source="Eugène" target="madame Delphine" id="526" weight="1" />
+      <edge source="Eugène" target="grand-Turc" id="527" weight="3" />
+      <edge source="Eugène" target="fille Delphine" id="528" weight="4" />
+      <edge source="Eugène" target="Rossini" id="529" weight="2" />
+      <edge source="Eugène" target="Pellegrini" id="530" weight="3" />
+      <edge source="Eugène" target="dames du Petit-Château" id="531" weight="1" />
+      <edge source="Eugène" target="madame la baronne de Nucingen" id="532" weight="6" />
+      <edge source="Eugène" target="monsieur de Nucingen" id="533" weight="4" />
+      <edge source="Eugène" target="Napoléon" id="534" weight="1" />
+      <edge source="Eugène" target="Beauséant" id="535" weight="6" />
+      <edge source="Eugène" target="dame Morin" id="536" weight="5" />
+      <edge source="Eugène" target="Fanchette" id="537" weight="2" />
+      <edge source="Eugène" target="Breguet" id="538" weight="2" />
+      <edge source="Eugène" target="Richard" id="539" weight="1" />
+      <edge source="Eugène" target="colonel comte Franchessini" id="540" weight="1" />
+      <edge source="Eugène" target="monsieur Couture" id="541" weight="2" />
+      <edge source="Eugène" target="Bernardin de Saint-Pierre" id="542" weight="2" />
+      <edge source="Eugène" target="Collin" id="543" weight="2" />
+      <edge source="Eugène" target="Gondureau" id="544" weight="1" />
+      <edge source="Eugène" target="monsieur Taillefer" id="545" weight="3" />
+      <edge source="Eugène" target="Monsieur Frédéric" id="546" weight="2" />
+      <edge source="Eugène" target="monsieur Grimprel" id="547" weight="1" />
+      <edge source="Eugène" target="grande" id="548" weight="1" />
+      <edge source="Eugène" target="Monsieur soutient Collin" id="549" weight="1" />
+      <edge source="Eugène" target="Delphinette" id="550" weight="2" />
+      <edge source="Eugène" target="Crésus" id="551" weight="4" />
+      <edge source="Eugène" target="Marius" id="552" weight="2" />
+      <edge source="Eugène" target="lord Byron" id="553" weight="2" />
+      <edge source="Eugène" target="Tasse" id="554" weight="2" />
+      <edge source="Eugène" target="Buneaud" id="555" weight="1" />
+      <edge source="Eugène" target="Mistigris" id="556" weight="1" />
+      <edge source="Eugène" target="Fifine" id="557" weight="3" />
+      <edge source="Eugène" target="monsieur Derville" id="558" weight="2" />
+      <edge source="Eugène" target="Nasie" id="559" weight="34" />
+      <edge source="Eugène" target="Dedel" id="560" weight="2" />
+      <edge source="Eugène" target="Rochefide" id="561" weight="1" />
+      <edge source="Eugène" target="comtesse de Restaurama" id="562" weight="3" />
+      <edge source="Eugène" target="Monsieur Eugène" id="563" weight="2" />
+      <edge source="Eugène" target="Tantale" id="564" weight="3" />
+      <edge source="Eugène" target="Juvénal" id="565" weight="2" />
+      <edge source="Eugène" target="qu'Anastasie" id="566" weight="3" />
+      <edge source="Eugène" target="Charles" id="567" weight="1" />
+      <edge source="Eugène" target="monsieur et" id="568" weight="8" />
+      <edge source="Christophe" target="madame de Beauséant" id="569" weight="2" />
+      <edge source="Christophe" target="Rastignac" id="570" weight="38" />
+      <edge source="Christophe" target="madame la vicomtesse de Beauséant" id="571" weight="3" />
+      <edge source="Christophe" target="madame de Marcillac" id="572" weight="3" />
+      <edge source="Christophe" target="madame de Restaud" id="573" weight="5" />
+      <edge source="Christophe" target="monsieur Goriot" id="574" weight="6" />
+      <edge source="Christophe" target="madame la" id="575" weight="4" />
+      <edge source="Christophe" target="Lascar" id="576" weight="1" />
+      <edge source="Christophe" target="mademoiselle Victorine" id="577" weight="2" />
+      <edge source="Christophe" target="Laffitte" id="578" weight="3" />
+      <edge source="Christophe" target="Chinois" id="579" weight="6" />
+      <edge source="Christophe" target="d'Eugène" id="580" weight="4" />
+      <edge source="Christophe" target="Gondureau" id="581" weight="1" />
+      <edge source="Christophe" target="Madame de l'Ambermesnil" id="582" weight="1" />
+      <edge source="Christophe" target="madame de Nucingen" id="583" weight="3" />
+      <edge source="Christophe" target="Bianchon" id="584" weight="9" />
+      <edge source="Christophe" target="monsieur Grimprel" id="585" weight="2" />
+      <edge source="Christophe" target="Marius" id="586" weight="1" />
+      <edge source="Christophe" target="lord Byron" id="587" weight="1" />
+      <edge source="Christophe" target="Tasse" id="588" weight="1" />
+      <edge source="Christophe" target="Louis XIV" id="589" weight="1" />
+      <edge source="Christophe" target="Dieu" id="590" weight="9" />
+      <edge source="Christophe" target="docteur Gall" id="591" weight="2" />
+      <edge source="Christophe" target="Nasie" id="592" weight="1" />
+      <edge source="Christophe" target="comte de Restaud" id="593" weight="3" />
+      <edge source="Dieu" target="monsieur Taillefer" id="594" weight="2" />
+      <edge source="Dieu" target="d'Eugène" id="595" weight="7" />
+      <edge source="Dieu" target="duchesse de Langeais" id="596" weight="3" />
+      <edge source="Dieu" target="Lamartine" id="597" weight="1" />
+      <edge source="Dieu" target="madame de Marcillac" id="598" weight="1" />
+      <edge source="Dieu" target="Le" id="599" weight="1" />
+      <edge source="Dieu" target="don Henri" id="600" weight="2" />
+      <edge source="Dieu" target="madame de Restaud" id="601" weight="2" />
+      <edge source="Dieu" target="madame de Nucingen" id="602" weight="7" />
+      <edge source="Dieu" target="madame Delphine" id="603" weight="1" />
+      <edge source="Dieu" target="d'Anastasie" id="604" weight="2" />
+      <edge source="Dieu" target="monsieur de Marsay" id="605" weight="3" />
+      <edge source="Dieu" target="grand-Turc" id="606" weight="1" />
+      <edge source="Dieu" target="Rastignac" id="607" weight="13" />
+      <edge source="Dieu" target="Rossini" id="608" weight="1" />
+      <edge source="Dieu" target="Bianchon" id="609" weight="8" />
+      <edge source="Dieu" target="madame la baronne de Nucingen" id="610" weight="1" />
+      <edge source="Dieu" target="madame de Beauséant" id="611" weight="7" />
+      <edge source="Dieu" target="M. Taillefer" id="612" weight="1" />
+      <edge source="Dieu" target="mademoiselle Victorine" id="613" weight="2" />
+      <edge source="Dieu" target="Jacques Collin" id="614" weight="1" />
+      <edge source="Dieu" target="Collin" id="615" weight="1" />
+      <edge source="Dieu" target="Judas" id="616" weight="1" />
+      <edge source="Dieu" target="Mademoiselle Michonneau" id="617" weight="1" />
+      <edge source="Dieu" target="Flicoteaux" id="618" weight="1" />
+      <edge source="Dieu" target="Fifine" id="619" weight="2" />
+      <edge source="Dieu" target="Nucingen" id="620" weight="3" />
+      <edge source="Dieu" target="Maxime" id="621" weight="2" />
+      <edge source="Dieu" target="qu'Anastasie" id="622" weight="1" />
+      <edge source="Dieu" target="monsieur Derville" id="623" weight="1" />
+      <edge source="Dieu" target="Nasie" id="624" weight="2" />
+      <edge source="Dieu" target="monsieur Goriot" id="625" weight="1" />
+      <edge source="Dieu" target="lady Brandon" id="626" weight="1" />
+      <edge source="Dieu" target="Antoinette" id="627" weight="1" />
+      <edge source="Dieu" target="qu'Eugène" id="628" weight="1" />
+      <edge source="Juvénal" target="Bianchon" id="629" weight="2" />
+      <edge source="Juvénal" target="Rastignac" id="630" weight="2" />
+      <edge source="monsieur Goriot" target="Madame de l'Ambermesnil" id="631" weight="3" />
+      <edge source="monsieur Goriot" target="madame la" id="632" weight="1" />
+      <edge source="monsieur Goriot" target="madame de Restaud" id="633" weight="5" />
+      <edge source="monsieur Goriot" target="duchesse de Langeais" id="634" weight="1" />
+      <edge source="monsieur Goriot" target="madame de Beauséant" id="635" weight="1" />
+      <edge source="monsieur Goriot" target="Bianchon" id="636" weight="4" />
+      <edge source="monsieur Goriot" target="madame la baronne de Nucingen" id="637" weight="1" />
+      <edge source="monsieur Goriot" target="Rastignac" id="638" weight="6" />
+      <edge source="monsieur Goriot" target="madame de Nucingen" id="639" weight="2" />
+      <edge source="monsieur Goriot" target="monsieur Grimprel" id="640" weight="1" />
+      <edge source="monsieur Goriot" target="Monsieur Eugène" id="641" weight="2" />
+      <edge source="monsieur Goriot" target="comte de Restaud" id="642" weight="1" />
+      <edge source="monsieur Goriot" target="Thérèse" id="643" weight="2" />
+      <edge source="monsieur Goriot" target="monsieur et" id="644" weight="2" />
+      <edge source="Madame de l'Ambermesnil" target="colonel comte Picquoiseau" id="645" weight="2" />
+      <edge source="madame de Marcillac" target="madame la vicomtesse de Beauséant" id="646" weight="2" />
+      <edge source="madame de Marcillac" target="Rastignac" id="647" weight="2" />
+      <edge source="madame de Marcillac" target="madame de Beauséant" id="648" weight="2" />
+      <edge source="madame de Marcillac" target="marquis de Ronquerolles" id="649" weight="1" />
+      <edge source="madame de Marcillac" target="Marcillac" id="650" weight="1" />
+      <edge source="madame de Marcillac" target="comte de Restaud" id="651" weight="1" />
+      <edge source="madame de Marcillac" target="maréchal de Clarimbault" id="652" weight="1" />
+      <edge source="madame la vicomtesse de Beauséant" target="Rastignac" id="653" weight="3" />
+      <edge source="madame la vicomtesse de Beauséant" target="madame de Beauséant" id="654" weight="2" />
+      <edge source="madame la vicomtesse de Beauséant" target="Telet" id="655" weight="1" />
+      <edge source="madame la vicomtesse de Beauséant" target="Maxime" id="656" weight="4" />
+      <edge source="madame la vicomtesse de Beauséant" target="Monsieur de Restaud" id="657" weight="2" />
+      <edge source="madame la vicomtesse de Beauséant" target="comte de Restaud" id="658" weight="2" />
+      <edge source="madame la vicomtesse de Beauséant" target="Marcillac" id="659" weight="4" />
+      <edge source="madame la vicomtesse de Beauséant" target="madame de Nucingen" id="660" weight="1" />
+      <edge source="madame la vicomtesse de Beauséant" target="Bianchon" id="661" weight="1" />
+      <edge source="Rastignac" target="madame de Beauséant" id="662" weight="41" />
+      <edge source="Rastignac" target="marquis de Ronquerolles" id="663" weight="1" />
+      <edge source="Rastignac" target="_Cheval" id="664" weight="1" />
+      <edge source="Rastignac" target="madame Anastasie de Restaud" id="665" weight="1" />
+      <edge source="Rastignac" target="Maulincour" id="666" weight="1" />
+      <edge source="Rastignac" target="Ronquerolles" id="667" weight="1" />
+      <edge source="Rastignac" target="Maxime" id="668" weight="25" />
+      <edge source="Rastignac" target="Adjuda-Pinto" id="669" weight="1" />
+      <edge source="Rastignac" target="Vandenesse" id="670" weight="1" />
+      <edge source="Rastignac" target="lady Brandon" id="671" weight="2" />
+      <edge source="Rastignac" target="duchesse de Langeais" id="672" weight="16" />
+      <edge source="Rastignac" target="comtesse de Kergarouët" id="673" weight="1" />
+      <edge source="Rastignac" target="madame de Sérizy" id="674" weight="1" />
+      <edge source="Rastignac" target="comtesse Ferraud" id="675" weight="1" />
+      <edge source="Rastignac" target="madame de Lanty" id="676" weight="1" />
+      <edge source="Rastignac" target="marquise d'Aiglemont" id="677" weight="1" />
+      <edge source="Rastignac" target="madame Firmiani" id="678" weight="1" />
+      <edge source="Rastignac" target="marquise de Listomère" id="679" weight="1" />
+      <edge source="Rastignac" target="marquise d'Espard" id="680" weight="1" />
+      <edge source="Rastignac" target="duchesse de Maufrigneuse" id="681" weight="2" />
+      <edge source="Rastignac" target="Grandlieu" id="682" weight="1" />
+      <edge source="Rastignac" target="marquis de Montriveau" id="683" weight="1" />
+      <edge source="Rastignac" target="madame de Restaud" id="684" weight="21" />
+      <edge source="Rastignac" target="saint Joseph" id="685" weight="1" />
+      <edge source="Rastignac" target="Auguste" id="686" weight="2" />
+      <edge source="Rastignac" target="monsieur" id="687" weight="1" />
+      <edge source="Rastignac" target="Bianchon" id="688" weight="54" />
+      <edge source="Rastignac" target="mademoiselle Victorine" id="689" weight="2" />
+      <edge source="Rastignac" target="Talleyrand" id="690" weight="1" />
+      <edge source="Rastignac" target="Maurice" id="691" weight="2" />
+      <edge source="Rastignac" target="qu'Eugène" id="692" weight="6" />
+      <edge source="Rastignac" target="d'Eugène" id="693" weight="10" />
+      <edge source="Rastignac" target="Antoinette" id="694" weight="2" />
+      <edge source="Rastignac" target="marquis d'Adjuda-Pinto" id="695" weight="1" />
+      <edge source="Rastignac" target="monsieur de Rochefide" id="696" weight="1" />
+      <edge source="Rastignac" target="Marmot" id="697" weight="3" />
+      <edge source="Rastignac" target="marquis d'Adjuda" id="698" weight="6" />
+      <edge source="Rastignac" target="Nucingen" id="699" weight="1" />
+      <edge source="Rastignac" target="monsieur Muret" id="700" weight="2" />
+      <edge source="Rastignac" target="Agathe" id="701" weight="2" />
+      <edge source="Rastignac" target="Le" id="702" weight="4" />
+      <edge source="Rastignac" target="Méridional" id="703" weight="2" />
+      <edge source="Rastignac" target="monsieur Eugène de Rastignac" id="704" weight="2" />
+      <edge source="Rastignac" target="Mademoiselle Michonneau" id="705" weight="3" />
+      <edge source="Rastignac" target="Murat" id="706" weight="1" />
+      <edge source="Rastignac" target="marquis de Rastignacorama" id="707" weight="2" />
+      <edge source="Rastignac" target="Rastignacorama" id="708" weight="1" />
+      <edge source="Rastignac" target="madame de Nucingen" id="709" weight="49" />
+      <edge source="Rastignac" target="Satan" id="710" weight="1" />
+      <edge source="Rastignac" target="monsieur de Chateaubriand" id="711" weight="1" />
+      <edge source="Rastignac" target="Madame de Nucingen" id="712" weight="4" />
+      <edge source="Rastignac" target="monsieur de Nucingen" id="713" weight="3" />
+      <edge source="Rastignac" target="Marsay" id="714" weight="2" />
+      <edge source="Rastignac" target="princesse Galathionne" id="715" weight="2" />
+      <edge source="Rastignac" target="Alceste" id="716" weight="1" />
+      <edge source="Rastignac" target="Molière" id="717" weight="1" />
+      <edge source="Rastignac" target="Jenny Deans" id="718" weight="1" />
+      <edge source="Rastignac" target="Walter Scott" id="719" weight="1" />
+      <edge source="Rastignac" target="madame Delphine" id="720" weight="1" />
+      <edge source="Rastignac" target="Rossini" id="721" weight="1" />
+      <edge source="Rastignac" target="dames du Petit-Château" id="722" weight="1" />
+      <edge source="Rastignac" target="madame la baronne de Nucingen" id="723" weight="2" />
+      <edge source="Rastignac" target="Napoléon" id="724" weight="1" />
+      <edge source="Rastignac" target="Thérèse" id="725" weight="12" />
+      <edge source="Rastignac" target="monsieur de Marsay" id="726" weight="1" />
+      <edge source="Rastignac" target="Mirabeau" id="727" weight="2" />
+      <edge source="Rastignac" target="Fanchette" id="728" weight="3" />
+      <edge source="Rastignac" target="Breguet" id="729" weight="1" />
+      <edge source="Rastignac" target="colonel comte Franchessini" id="730" weight="2" />
+      <edge source="Rastignac" target="monsieur Grimprel" id="731" weight="2" />
+      <edge source="Rastignac" target="monsieur Tissot" id="732" weight="1" />
+      <edge source="Rastignac" target="Ma" id="733" weight="1" />
+      <edge source="Rastignac" target="Collin" id="734" weight="2" />
+      <edge source="Rastignac" target="Monsieur soutient Collin" id="735" weight="2" />
+      <edge source="Rastignac" target="Judas" id="736" weight="1" />
+      <edge source="Rastignac" target="Crésus" id="737" weight="1" />
+      <edge source="Rastignac" target="Nasie" id="738" weight="6" />
+      <edge source="Rastignac" target="comtesse de Restaurama" id="739" weight="1" />
+      <edge source="Rastignac" target="Monsieur Eugène" id="740" weight="2" />
+      <edge source="Rastignac" target="Tantale" id="741" weight="2" />
+      <edge source="Rastignac" target="Mademoiselle" id="742" weight="2" />
+      <edge source="Rastignac" target="Louis XIV" id="743" weight="2" />
+      <edge source="Rastignac" target="Jacques Collin" id="744" weight="1" />
+      <edge source="Rastignac" target="Clara" id="745" weight="1" />
+      <edge source="Rastignac" target="comte de Restaud" id="746" weight="6" />
+      <edge source="Rastignac" target="Fifine" id="747" weight="1" />
+      <edge source="Rastignac" target="monsieur et" id="748" weight="2" />
+      <edge source="madame de Beauséant" target="Maulincour" id="749" weight="1" />
+      <edge source="madame de Beauséant" target="Ronquerolles" id="750" weight="1" />
+      <edge source="madame de Beauséant" target="Maxime" id="751" weight="14" />
+      <edge source="madame de Beauséant" target="Adjuda-Pinto" id="752" weight="1" />
+      <edge source="madame de Beauséant" target="Vandenesse" id="753" weight="1" />
+      <edge source="madame de Beauséant" target="lady Brandon" id="754" weight="1" />
+      <edge source="madame de Beauséant" target="duchesse de Langeais" id="755" weight="12" />
+      <edge source="madame de Beauséant" target="comtesse de Kergarouët" id="756" weight="1" />
+      <edge source="madame de Beauséant" target="madame de Sérizy" id="757" weight="1" />
+      <edge source="madame de Beauséant" target="comtesse Ferraud" id="758" weight="1" />
+      <edge source="madame de Beauséant" target="madame de Lanty" id="759" weight="1" />
+      <edge source="madame de Beauséant" target="marquise d'Aiglemont" id="760" weight="1" />
+      <edge source="madame de Beauséant" target="madame Firmiani" id="761" weight="1" />
+      <edge source="madame de Beauséant" target="marquise de Listomère" id="762" weight="1" />
+      <edge source="madame de Beauséant" target="marquise d'Espard" id="763" weight="1" />
+      <edge source="madame de Beauséant" target="duchesse de Maufrigneuse" id="764" weight="2" />
+      <edge source="madame de Beauséant" target="Grandlieu" id="765" weight="1" />
+      <edge source="madame de Beauséant" target="marquis de Montriveau" id="766" weight="2" />
+      <edge source="madame de Beauséant" target="qu'Eugène" id="767" weight="1" />
+      <edge source="madame de Beauséant" target="d'Eugène" id="768" weight="5" />
+      <edge source="madame de Beauséant" target="madame de Restaud" id="769" weight="22" />
+      <edge source="madame de Beauséant" target="d'Anastasie" id="770" weight="1" />
+      <edge source="madame de Beauséant" target="Marcillac" id="771" weight="1" />
+      <edge source="madame de Beauséant" target="comte de Restaud" id="772" weight="2" />
+      <edge source="madame de Beauséant" target="maréchal de Clarimbault" id="773" weight="1" />
+      <edge source="madame de Beauséant" target="Maurice" id="774" weight="1" />
+      <edge source="madame de Beauséant" target="marquis d'Adjuda-Pinto" id="775" weight="16" />
+      <edge source="madame de Beauséant" target="marquis d'Adjuda" id="776" weight="25" />
+      <edge source="madame de Beauséant" target="monsieur Eugène de Rastignac" id="777" weight="5" />
+      <edge source="madame de Beauséant" target="Virgile" id="778" weight="3" />
+      <edge source="madame de Beauséant" target="les Rochefide" id="779" weight="4" />
+      <edge source="madame de Beauséant" target="Claire de Bourgogne" id="780" weight="1" />
+      <edge source="madame de Beauséant" target="Jacques Collin" id="781" weight="1" />
+      <edge source="madame de Beauséant" target="monsieur de Rochefide" id="782" weight="2" />
+      <edge source="madame de Beauséant" target="Antoinette" id="783" weight="4" />
+      <edge source="madame de Beauséant" target="général Montriveau" id="784" weight="2" />
+      <edge source="madame de Beauséant" target="Sérizy" id="785" weight="1" />
+      <edge source="madame de Beauséant" target="Clara" id="786" weight="2" />
+      <edge source="madame de Beauséant" target="mademoiselle de Rochefide" id="787" weight="4" />
+      <edge source="madame de Beauséant" target="Rochefide" id="788" weight="2" />
+      <edge source="madame de Beauséant" target="Berthe" id="789" weight="1" />
+      <edge source="madame de Beauséant" target="Bianchon" id="790" weight="4" />
+      <edge source="madame de Beauséant" target="madame de Nucingen" id="791" weight="21" />
+      <edge source="madame de Beauséant" target="Thérèse" id="792" weight="1" />
+      <edge source="madame de Beauséant" target="Constance" id="793" weight="1" />
+      <edge source="madame de Beauséant" target="Satan" id="794" weight="2" />
+      <edge source="madame de Beauséant" target="monsieur de Chateaubriand" id="795" weight="2" />
+      <edge source="madame de Beauséant" target="Madame de Nucingen" id="796" weight="4" />
+      <edge source="madame de Beauséant" target="Marsay" id="797" weight="1" />
+      <edge source="madame de Beauséant" target="princesse Galathionne" id="798" weight="1" />
+      <edge source="madame de Beauséant" target="dames du Petit-Château" id="799" weight="1" />
+      <edge source="madame de Beauséant" target="madame la baronne de Nucingen" id="800" weight="1" />
+      <edge source="madame de Beauséant" target="Beauséant" id="801" weight="1" />
+      <edge source="madame de Beauséant" target="qu'Anastasie" id="802" weight="1" />
+      <edge source="madame de Beauséant" target="Nucingen" id="803" weight="1" />
+      <edge source="madame de Beauséant" target="monsieur Derville" id="804" weight="1" />
+      <edge source="madame de Beauséant" target="Mosé" id="805" weight="1" />
+      <edge source="madame de Beauséant" target="Mademoiselle" id="806" weight="1" />
+      <edge source="madame de Beauséant" target="Louis XIV" id="807" weight="1" />
+      <edge source="marquis de Ronquerolles" target="_Cheval" id="808" weight="1" />
+      <edge source="marquis de Ronquerolles" target="madame Anastasie de Restaud" id="809" weight="1" />
+      <edge source="_Cheval" target="madame Anastasie de Restaud" id="810" weight="1" />
+      <edge source="Maulincour" target="Ronquerolles" id="811" weight="1" />
+      <edge source="Maulincour" target="Maxime" id="812" weight="1" />
+      <edge source="Maulincour" target="Adjuda-Pinto" id="813" weight="1" />
+      <edge source="Maulincour" target="Vandenesse" id="814" weight="1" />
+      <edge source="Maulincour" target="lady Brandon" id="815" weight="1" />
+      <edge source="Maulincour" target="duchesse de Langeais" id="816" weight="3" />
+      <edge source="Maulincour" target="comtesse de Kergarouët" id="817" weight="1" />
+      <edge source="Maulincour" target="madame de Sérizy" id="818" weight="1" />
+      <edge source="Maulincour" target="comtesse Ferraud" id="819" weight="1" />
+      <edge source="Maulincour" target="madame de Lanty" id="820" weight="1" />
+      <edge source="Maulincour" target="marquise d'Aiglemont" id="821" weight="1" />
+      <edge source="Maulincour" target="madame Firmiani" id="822" weight="1" />
+      <edge source="Maulincour" target="marquise de Listomère" id="823" weight="1" />
+      <edge source="Maulincour" target="marquise d'Espard" id="824" weight="1" />
+      <edge source="Maulincour" target="duchesse de Maufrigneuse" id="825" weight="1" />
+      <edge source="Maulincour" target="Grandlieu" id="826" weight="1" />
+      <edge source="Maulincour" target="marquis de Montriveau" id="827" weight="1" />
+      <edge source="Ronquerolles" target="Maxime" id="828" weight="1" />
+      <edge source="Ronquerolles" target="Adjuda-Pinto" id="829" weight="1" />
+      <edge source="Ronquerolles" target="Vandenesse" id="830" weight="1" />
+      <edge source="Ronquerolles" target="lady Brandon" id="831" weight="1" />
+      <edge source="Ronquerolles" target="duchesse de Langeais" id="832" weight="3" />
+      <edge source="Ronquerolles" target="comtesse de Kergarouët" id="833" weight="1" />
+      <edge source="Ronquerolles" target="madame de Sérizy" id="834" weight="1" />
+      <edge source="Ronquerolles" target="comtesse Ferraud" id="835" weight="1" />
+      <edge source="Ronquerolles" target="madame de Lanty" id="836" weight="1" />
+      <edge source="Ronquerolles" target="marquise d'Aiglemont" id="837" weight="1" />
+      <edge source="Ronquerolles" target="madame Firmiani" id="838" weight="1" />
+      <edge source="Ronquerolles" target="marquise de Listomère" id="839" weight="1" />
+      <edge source="Ronquerolles" target="marquise d'Espard" id="840" weight="1" />
+      <edge source="Ronquerolles" target="duchesse de Maufrigneuse" id="841" weight="1" />
+      <edge source="Ronquerolles" target="Grandlieu" id="842" weight="1" />
+      <edge source="Ronquerolles" target="marquis de Montriveau" id="843" weight="1" />
+      <edge source="Maxime" target="Adjuda-Pinto" id="844" weight="1" />
+      <edge source="Maxime" target="Vandenesse" id="845" weight="1" />
+      <edge source="Maxime" target="lady Brandon" id="846" weight="1" />
+      <edge source="Maxime" target="duchesse de Langeais" id="847" weight="4" />
+      <edge source="Maxime" target="comtesse de Kergarouët" id="848" weight="1" />
+      <edge source="Maxime" target="madame de Sérizy" id="849" weight="1" />
+      <edge source="Maxime" target="comtesse Ferraud" id="850" weight="1" />
+      <edge source="Maxime" target="madame de Lanty" id="851" weight="1" />
+      <edge source="Maxime" target="marquise d'Aiglemont" id="852" weight="1" />
+      <edge source="Maxime" target="madame Firmiani" id="853" weight="1" />
+      <edge source="Maxime" target="marquise de Listomère" id="854" weight="1" />
+      <edge source="Maxime" target="marquise d'Espard" id="855" weight="1" />
+      <edge source="Maxime" target="duchesse de Maufrigneuse" id="856" weight="1" />
+      <edge source="Maxime" target="Grandlieu" id="857" weight="1" />
+      <edge source="Maxime" target="marquis de Montriveau" id="858" weight="1" />
+      <edge source="Maxime" target="qu'Eugène" id="859" weight="9" />
+      <edge source="Maxime" target="d'Eugène" id="860" weight="9" />
+      <edge source="Maxime" target="madame de Restaud" id="861" weight="36" />
+      <edge source="Maxime" target="d'Anastasie" id="862" weight="4" />
+      <edge source="Maxime" target="Monsieur de Restaud" id="863" weight="2" />
+      <edge source="Maxime" target="comte de Restaud" id="864" weight="3" />
+      <edge source="Maxime" target="Marcillac" id="865" weight="5" />
+      <edge source="Maxime" target="Restaud" id="866" weight="4" />
+      <edge source="Maxime" target="Virgile" id="867" weight="1" />
+      <edge source="Maxime" target="marquis d'Adjuda" id="868" weight="4" />
+      <edge source="Maxime" target="Jacques Collin" id="869" weight="1" />
+      <edge source="Maxime" target="mademoiselle Anastasie" id="870" weight="1" />
+      <edge source="Maxime" target="Méridional" id="871" weight="1" />
+      <edge source="Maxime" target="madame de Nucingen" id="872" weight="6" />
+      <edge source="Maxime" target="maréchal de Clarimbault" id="873" weight="1" />
+      <edge source="Maxime" target="monsieur de Chateaubriand" id="874" weight="1" />
+      <edge source="Maxime" target="mademoiselle de Rochefide" id="875" weight="1" />
+      <edge source="Maxime" target="Nucingen" id="876" weight="1" />
+      <edge source="Maxime" target="qu'Anastasie" id="877" weight="1" />
+      <edge source="Maxime" target="Nasie" id="878" weight="2" />
+      <edge source="Maxime" target="monsieur de Marsay" id="879" weight="1" />
+      <edge source="Adjuda-Pinto" target="Vandenesse" id="880" weight="1" />
+      <edge source="Adjuda-Pinto" target="lady Brandon" id="881" weight="1" />
+      <edge source="Adjuda-Pinto" target="duchesse de Langeais" id="882" weight="3" />
+      <edge source="Adjuda-Pinto" target="comtesse de Kergarouët" id="883" weight="1" />
+      <edge source="Adjuda-Pinto" target="madame de Sérizy" id="884" weight="1" />
+      <edge source="Adjuda-Pinto" target="comtesse Ferraud" id="885" weight="1" />
+      <edge source="Adjuda-Pinto" target="madame de Lanty" id="886" weight="1" />
+      <edge source="Adjuda-Pinto" target="marquise d'Aiglemont" id="887" weight="1" />
+      <edge source="Adjuda-Pinto" target="madame Firmiani" id="888" weight="1" />
+      <edge source="Adjuda-Pinto" target="marquise de Listomère" id="889" weight="1" />
+      <edge source="Adjuda-Pinto" target="marquise d'Espard" id="890" weight="1" />
+      <edge source="Adjuda-Pinto" target="duchesse de Maufrigneuse" id="891" weight="1" />
+      <edge source="Adjuda-Pinto" target="Grandlieu" id="892" weight="1" />
+      <edge source="Adjuda-Pinto" target="marquis de Montriveau" id="893" weight="1" />
+      <edge source="Vandenesse" target="lady Brandon" id="894" weight="1" />
+      <edge source="Vandenesse" target="duchesse de Langeais" id="895" weight="3" />
+      <edge source="Vandenesse" target="comtesse de Kergarouët" id="896" weight="1" />
+      <edge source="Vandenesse" target="madame de Sérizy" id="897" weight="1" />
+      <edge source="Vandenesse" target="comtesse Ferraud" id="898" weight="1" />
+      <edge source="Vandenesse" target="madame de Lanty" id="899" weight="1" />
+      <edge source="Vandenesse" target="marquise d'Aiglemont" id="900" weight="1" />
+      <edge source="Vandenesse" target="madame Firmiani" id="901" weight="1" />
+      <edge source="Vandenesse" target="marquise de Listomère" id="902" weight="1" />
+      <edge source="Vandenesse" target="marquise d'Espard" id="903" weight="1" />
+      <edge source="Vandenesse" target="duchesse de Maufrigneuse" id="904" weight="1" />
+      <edge source="Vandenesse" target="Grandlieu" id="905" weight="1" />
+      <edge source="Vandenesse" target="marquis de Montriveau" id="906" weight="1" />
+      <edge source="lady Brandon" target="duchesse de Langeais" id="907" weight="3" />
+      <edge source="lady Brandon" target="comtesse de Kergarouët" id="908" weight="1" />
+      <edge source="lady Brandon" target="madame de Sérizy" id="909" weight="1" />
+      <edge source="lady Brandon" target="comtesse Ferraud" id="910" weight="1" />
+      <edge source="lady Brandon" target="madame de Lanty" id="911" weight="1" />
+      <edge source="lady Brandon" target="marquise d'Aiglemont" id="912" weight="1" />
+      <edge source="lady Brandon" target="madame Firmiani" id="913" weight="1" />
+      <edge source="lady Brandon" target="marquise de Listomère" id="914" weight="1" />
+      <edge source="lady Brandon" target="marquise d'Espard" id="915" weight="1" />
+      <edge source="lady Brandon" target="duchesse de Maufrigneuse" id="916" weight="1" />
+      <edge source="lady Brandon" target="Grandlieu" id="917" weight="1" />
+      <edge source="lady Brandon" target="marquis de Montriveau" id="918" weight="1" />
+      <edge source="duchesse de Langeais" target="comtesse de Kergarouët" id="919" weight="3" />
+      <edge source="duchesse de Langeais" target="madame de Sérizy" id="920" weight="3" />
+      <edge source="duchesse de Langeais" target="comtesse Ferraud" id="921" weight="3" />
+      <edge source="duchesse de Langeais" target="madame de Lanty" id="922" weight="3" />
+      <edge source="duchesse de Langeais" target="marquise d'Aiglemont" id="923" weight="3" />
+      <edge source="duchesse de Langeais" target="madame Firmiani" id="924" weight="3" />
+      <edge source="duchesse de Langeais" target="marquise de Listomère" id="925" weight="3" />
+      <edge source="duchesse de Langeais" target="marquise d'Espard" id="926" weight="3" />
+      <edge source="duchesse de Langeais" target="duchesse de Maufrigneuse" id="927" weight="4" />
+      <edge source="duchesse de Langeais" target="Grandlieu" id="928" weight="3" />
+      <edge source="duchesse de Langeais" target="marquis de Montriveau" id="929" weight="3" />
+      <edge source="duchesse de Langeais" target="Jacques Collin" id="930" weight="1" />
+      <edge source="duchesse de Langeais" target="d'Eugène" id="931" weight="1" />
+      <edge source="duchesse de Langeais" target="Lamartine" id="932" weight="1" />
+      <edge source="duchesse de Langeais" target="marquis d'Adjuda" id="933" weight="5" />
+      <edge source="duchesse de Langeais" target="mademoiselle de Rochefide" id="934" weight="1" />
+      <edge source="duchesse de Langeais" target="marquis d'Adjuda-Pinto" id="935" weight="1" />
+      <edge source="duchesse de Langeais" target="les Rochefide" id="936" weight="1" />
+      <edge source="duchesse de Langeais" target="Nucingen" id="937" weight="1" />
+      <edge source="duchesse de Langeais" target="monsieur Muret" id="938" weight="1" />
+      <edge source="duchesse de Langeais" target="madame de Nucingen" id="939" weight="6" />
+      <edge source="duchesse de Langeais" target="princesse Galathionne" id="940" weight="3" />
+      <edge source="duchesse de Langeais" target="madame de Restaud" id="941" weight="1" />
+      <edge source="duchesse de Langeais" target="Marsay" id="942" weight="1" />
+      <edge source="duchesse de Langeais" target="dames du Petit-Château" id="943" weight="1" />
+      <edge source="duchesse de Langeais" target="Nasie" id="944" weight="1" />
+      <edge source="duchesse de Langeais" target="Clara" id="945" weight="2" />
+      <edge source="comtesse de Kergarouët" target="madame de Sérizy" id="946" weight="1" />
+      <edge source="comtesse de Kergarouët" target="comtesse Ferraud" id="947" weight="1" />
+      <edge source="comtesse de Kergarouët" target="madame de Lanty" id="948" weight="1" />
+      <edge source="comtesse de Kergarouët" target="marquise d'Aiglemont" id="949" weight="1" />
+      <edge source="comtesse de Kergarouët" target="madame Firmiani" id="950" weight="1" />
+      <edge source="comtesse de Kergarouët" target="marquise de Listomère" id="951" weight="1" />
+      <edge source="comtesse de Kergarouët" target="marquise d'Espard" id="952" weight="1" />
+      <edge source="comtesse de Kergarouët" target="duchesse de Maufrigneuse" id="953" weight="1" />
+      <edge source="comtesse de Kergarouët" target="Grandlieu" id="954" weight="1" />
+      <edge source="comtesse de Kergarouët" target="marquis de Montriveau" id="955" weight="1" />
+      <edge source="madame de Sérizy" target="comtesse Ferraud" id="956" weight="1" />
+      <edge source="madame de Sérizy" target="madame de Lanty" id="957" weight="1" />
+      <edge source="madame de Sérizy" target="marquise d'Aiglemont" id="958" weight="1" />
+      <edge source="madame de Sérizy" target="madame Firmiani" id="959" weight="1" />
+      <edge source="madame de Sérizy" target="marquise de Listomère" id="960" weight="1" />
+      <edge source="madame de Sérizy" target="marquise d'Espard" id="961" weight="1" />
+      <edge source="madame de Sérizy" target="duchesse de Maufrigneuse" id="962" weight="1" />
+      <edge source="madame de Sérizy" target="Grandlieu" id="963" weight="1" />
+      <edge source="madame de Sérizy" target="marquis de Montriveau" id="964" weight="1" />
+      <edge source="comtesse Ferraud" target="madame de Lanty" id="965" weight="1" />
+      <edge source="comtesse Ferraud" target="marquise d'Aiglemont" id="966" weight="1" />
+      <edge source="comtesse Ferraud" target="madame Firmiani" id="967" weight="1" />
+      <edge source="comtesse Ferraud" target="marquise de Listomère" id="968" weight="1" />
+      <edge source="comtesse Ferraud" target="marquise d'Espard" id="969" weight="1" />
+      <edge source="comtesse Ferraud" target="duchesse de Maufrigneuse" id="970" weight="1" />
+      <edge source="comtesse Ferraud" target="Grandlieu" id="971" weight="1" />
+      <edge source="comtesse Ferraud" target="marquis de Montriveau" id="972" weight="1" />
+      <edge source="madame de Lanty" target="marquise d'Aiglemont" id="973" weight="1" />
+      <edge source="madame de Lanty" target="madame Firmiani" id="974" weight="1" />
+      <edge source="madame de Lanty" target="marquise de Listomère" id="975" weight="1" />
+      <edge source="madame de Lanty" target="marquise d'Espard" id="976" weight="1" />
+      <edge source="madame de Lanty" target="duchesse de Maufrigneuse" id="977" weight="1" />
+      <edge source="madame de Lanty" target="Grandlieu" id="978" weight="1" />
+      <edge source="madame de Lanty" target="marquis de Montriveau" id="979" weight="1" />
+      <edge source="marquise d'Aiglemont" target="madame Firmiani" id="980" weight="1" />
+      <edge source="marquise d'Aiglemont" target="marquise de Listomère" id="981" weight="1" />
+      <edge source="marquise d'Aiglemont" target="marquise d'Espard" id="982" weight="1" />
+      <edge source="marquise d'Aiglemont" target="duchesse de Maufrigneuse" id="983" weight="1" />
+      <edge source="marquise d'Aiglemont" target="Grandlieu" id="984" weight="1" />
+      <edge source="marquise d'Aiglemont" target="marquis de Montriveau" id="985" weight="1" />
+      <edge source="madame Firmiani" target="marquise de Listomère" id="986" weight="1" />
+      <edge source="madame Firmiani" target="marquise d'Espard" id="987" weight="1" />
+      <edge source="madame Firmiani" target="duchesse de Maufrigneuse" id="988" weight="1" />
+      <edge source="madame Firmiani" target="Grandlieu" id="989" weight="1" />
+      <edge source="madame Firmiani" target="marquis de Montriveau" id="990" weight="1" />
+      <edge source="marquise de Listomère" target="marquise d'Espard" id="991" weight="1" />
+      <edge source="marquise de Listomère" target="duchesse de Maufrigneuse" id="992" weight="1" />
+      <edge source="marquise de Listomère" target="Grandlieu" id="993" weight="1" />
+      <edge source="marquise de Listomère" target="marquis de Montriveau" id="994" weight="1" />
+      <edge source="marquise d'Espard" target="duchesse de Maufrigneuse" id="995" weight="1" />
+      <edge source="marquise d'Espard" target="Grandlieu" id="996" weight="1" />
+      <edge source="marquise d'Espard" target="marquis de Montriveau" id="997" weight="1" />
+      <edge source="duchesse de Maufrigneuse" target="Grandlieu" id="998" weight="1" />
+      <edge source="duchesse de Maufrigneuse" target="marquis de Montriveau" id="999" weight="1" />
+      <edge source="duchesse de Maufrigneuse" target="dames du Petit-Château" id="1000" weight="1" />
+      <edge source="duchesse de Maufrigneuse" target="madame de Nucingen" id="1001" weight="1" />
+      <edge source="Grandlieu" target="marquis de Montriveau" id="1002" weight="1" />
+      <edge source="marquis de Montriveau" target="monsieur Eugène de Rastignac" id="1003" weight="1" />
+      <edge source="marquis de Montriveau" target="général Montriveau" id="1004" weight="1" />
+      <edge source="marquis de Montriveau" target="Sérizy" id="1005" weight="1" />
+      <edge source="marquis de Montriveau" target="Clara" id="1006" weight="2" />
+      <edge source="marquis de Montriveau" target="marquis d'Adjuda-Pinto" id="1007" weight="1" />
+      <edge source="marquis de Montriveau" target="mademoiselle de Rochefide" id="1008" weight="1" />
+      <edge source="marquis de Montriveau" target="marquis d'Adjuda" id="1009" weight="1" />
+      <edge source="marquis de Montriveau" target="les Rochefide" id="1010" weight="1" />
+      <edge source="marquis de Montriveau" target="Rochefide" id="1011" weight="1" />
+      <edge source="madame de Restaud" target="saint Joseph" id="1012" weight="1" />
+      <edge source="madame de Restaud" target="Talleyrand" id="1013" weight="2" />
+      <edge source="madame de Restaud" target="Maurice" id="1014" weight="3" />
+      <edge source="madame de Restaud" target="qu'Eugène" id="1015" weight="3" />
+      <edge source="madame de Restaud" target="d'Eugène" id="1016" weight="5" />
+      <edge source="madame de Restaud" target="d'Anastasie" id="1017" weight="2" />
+      <edge source="madame de Restaud" target="comte de Restaud" id="1018" weight="4" />
+      <edge source="madame de Restaud" target="marquis d'Adjuda-Pinto" id="1019" weight="2" />
+      <edge source="madame de Restaud" target="monsieur Eugène de Rastignac" id="1020" weight="1" />
+      <edge source="madame de Restaud" target="Virgile" id="1021" weight="2" />
+      <edge source="madame de Restaud" target="marquis d'Adjuda" id="1022" weight="5" />
+      <edge source="madame de Restaud" target="Antoinette" id="1023" weight="1" />
+      <edge source="madame de Restaud" target="Clara" id="1024" weight="1" />
+      <edge source="madame de Restaud" target="Le" id="1025" weight="1" />
+      <edge source="madame de Restaud" target="madame de Nucingen" id="1026" weight="9" />
+      <edge source="madame de Restaud" target="Alceste" id="1027" weight="1" />
+      <edge source="madame de Restaud" target="Molière" id="1028" weight="1" />
+      <edge source="madame de Restaud" target="Jenny Deans" id="1029" weight="1" />
+      <edge source="madame de Restaud" target="Walter Scott" id="1030" weight="1" />
+      <edge source="madame de Restaud" target="madame Delphine" id="1031" weight="1" />
+      <edge source="madame de Restaud" target="Beauséant" id="1032" weight="1" />
+      <edge source="madame de Restaud" target="Madame de Nucingen" id="1033" weight="1" />
+      <edge source="madame de Restaud" target="qu'Anastasie" id="1034" weight="1" />
+      <edge source="madame de Restaud" target="monsieur Derville" id="1035" weight="1" />
+      <edge source="madame de Restaud" target="Fifine" id="1036" weight="1" />
+      <edge source="madame de Restaud" target="Nasie" id="1037" weight="1" />
+      <edge source="madame de Restaud" target="Thérèse" id="1038" weight="3" />
+      <edge source="madame de Restaud" target="Bianchon" id="1039" weight="4" />
+      <edge source="madame de Restaud" target="monsieur et" id="1040" weight="2" />
+      <edge source="monsieur Taillefer" target="Monsieur Frédéric" id="1041" weight="1" />
+      <edge source="Bianchon" target="Mademoiselle Michonneau" id="1042" weight="6" />
+      <edge source="Bianchon" target="Gall" id="1043" weight="3" />
+      <edge source="Bianchon" target="Judas" id="1044" weight="3" />
+      <edge source="Bianchon" target="Gâôriotte" id="1045" weight="1" />
+      <edge source="Bianchon" target="mademoiselle Victorine" id="1046" weight="2" />
+      <edge source="Bianchon" target="Alexandre" id="1047" weight="1" />
+      <edge source="Bianchon" target="Napoléon" id="1048" weight="1" />
+      <edge source="Bianchon" target="Kocquériko" id="1049" weight="1" />
+      <edge source="Bianchon" target="madame la baronne de Nucingen" id="1050" weight="1" />
+      <edge source="Bianchon" target="madame de Nucingen" id="1051" weight="7" />
+      <edge source="Bianchon" target="Gondureau" id="1052" weight="2" />
+      <edge source="Bianchon" target="Cuvier" id="1053" weight="1" />
+      <edge source="Bianchon" target="d'Eugène" id="1054" weight="3" />
+      <edge source="Bianchon" target="Jacques Collin" id="1055" weight="1" />
+      <edge source="Bianchon" target="Collin" id="1056" weight="2" />
+      <edge source="Bianchon" target="monsieur Grimprel" id="1057" weight="1" />
+      <edge source="Bianchon" target="monsieur Tissot" id="1058" weight="1" />
+      <edge source="Bianchon" target="colonel comte Franchessini" id="1059" weight="1" />
+      <edge source="Bianchon" target="Flicoteaux" id="1060" weight="1" />
+      <edge source="Bianchon" target="Buneaud" id="1061" weight="1" />
+      <edge source="Bianchon" target="Dunois" id="1062" weight="1" />
+      <edge source="Bianchon" target="Virgile" id="1063" weight="1" />
+      <edge source="Bianchon" target="Madame de Nucingen" id="1064" weight="2" />
+      <edge source="Bianchon" target="comtesse de Restaurama" id="1065" weight="2" />
+      <edge source="Bianchon" target="Thérèse" id="1066" weight="6" />
+      <edge source="Bianchon" target="Nasie" id="1067" weight="1" />
+      <edge source="Bianchon" target="monsieur de Nucingen" id="1068" weight="1" />
+      <edge source="Bianchon" target="qu'Eugène" id="1069" weight="2" />
+      <edge source="Bianchon" target="Fifine" id="1070" weight="1" />
+      <edge source="Bianchon" target="Charles" id="1071" weight="1" />
+      <edge source="Bianchon" target="comte de Restaud" id="1072" weight="2" />
+      <edge source="Bianchon" target="monsieur et" id="1073" weight="2" />
+      <edge source="Mademoiselle Michonneau" target="Gall" id="1074" weight="1" />
+      <edge source="Mademoiselle Michonneau" target="Judas" id="1075" weight="2" />
+      <edge source="Mademoiselle Michonneau" target="monsieur Eugène de Rastignac" id="1076" weight="1" />
+      <edge source="Mademoiselle Michonneau" target="Napoléon" id="1077" weight="1" />
+      <edge source="Mademoiselle Michonneau" target="Gondureau" id="1078" weight="3" />
+      <edge source="Mademoiselle Michonneau" target="dame Morin" id="1079" weight="2" />
+      <edge source="Mademoiselle Michonneau" target="mademoiselle Victorine" id="1080" weight="2" />
+      <edge source="Mademoiselle Michonneau" target="madame de Nucingen" id="1081" weight="1" />
+      <edge source="Mademoiselle Michonneau" target="Collin" id="1082" weight="1" />
+      <edge source="Mademoiselle Michonneau" target="Bonaparte" id="1083" weight="1" />
+      <edge source="Mademoiselle Michonneau" target="Buneaud" id="1084" weight="2" />
+      <edge source="Mademoiselle Michonneau" target="Dunois" id="1085" weight="1" />
+      <edge source="Mademoiselle Michonneau" target="Virgile" id="1086" weight="1" />
+      <edge source="Gall" target="Judas" id="1087" weight="1" />
+      <edge source="Cor-nichon" target="Cor-beau" id="1088" weight="1" />
+      <edge source="Cor-nichon" target="Cor-nac" id="1089" weight="1" />
+      <edge source="Cor-beau" target="Cor-nac" id="1090" weight="1" />
+      <edge source="mademoiselle Victorine" target="Rastignacorama" id="1091" weight="1" />
+      <edge source="mademoiselle Victorine" target="dame Morin" id="1092" weight="4" />
+      <edge source="mademoiselle Victorine" target="madame de Nucingen" id="1093" weight="2" />
+      <edge source="mademoiselle Victorine" target="Laffitte" id="1094" weight="1" />
+      <edge source="mademoiselle Victorine" target="Chinois" id="1095" weight="2" />
+      <edge source="mademoiselle Victorine" target="colonel comte Franchessini" id="1096" weight="1" />
+      <edge source="qu'Eugène" target="d'Eugène" id="1097" weight="3" />
+      <edge source="qu'Eugène" target="madame de Nucingen" id="1098" weight="3" />
+      <edge source="qu'Eugène" target="Thérèse" id="1099" weight="2" />
+      <edge source="d'Eugène" target="Lamartine" id="1100" weight="1" />
+      <edge source="d'Eugène" target="Louis XIV" id="1101" weight="1" />
+      <edge source="d'Eugène" target="duc d'Escars" id="1102" weight="1" />
+      <edge source="d'Eugène" target="madame de Nucingen" id="1103" weight="7" />
+      <edge source="d'Eugène" target="madame Delphine" id="1104" weight="2" />
+      <edge source="d'Eugène" target="d'Anastasie" id="1105" weight="1" />
+      <edge source="d'Eugène" target="monsieur de Nucingen" id="1106" weight="1" />
+      <edge source="d'Eugène" target="Chinois" id="1107" weight="1" />
+      <edge source="d'Eugène" target="monsieur de Chateaubriand" id="1108" weight="1" />
+      <edge source="d'Eugène" target="Jacques Collin" id="1109" weight="1" />
+      <edge source="d'Eugène" target="Collin" id="1110" weight="1" />
+      <edge source="d'Eugène" target="Gondureau" id="1111" weight="1" />
+      <edge source="Monsieur de Restaud" target="comte de Restaud" id="1112" weight="1" />
+      <edge source="Monsieur de Restaud" target="Marcillac" id="1113" weight="2" />
+      <edge source="comte de Restaud" target="Marcillac" id="1114" weight="3" />
+      <edge source="comte de Restaud" target="maréchal de Clarimbault" id="1115" weight="1" />
+      <edge source="comte de Restaud" target="Nucingen" id="1116" weight="1" />
+      <edge source="Marcillac" target="maréchal de Clarimbault" id="1117" weight="1" />
+      <edge source="maréchal de Clarimbault" target="madame de Nucingen" id="1118" weight="1" />
+      <edge source="maréchal de Clarimbault" target="Thérèse" id="1119" weight="1" />
+      <edge source="maréchal de Clarimbault" target="Constance" id="1120" weight="1" />
+      <edge source="Restaud" target="mademoiselle Anastasie" id="1121" weight="1" />
+      <edge source="Restaud" target="Miguel" id="1122" weight="1" />
+      <edge source="Restaud" target="madame Delphine de Nucingen" id="1123" weight="2" />
+      <edge source="Restaud" target="madame de Nucingen" id="1124" weight="2" />
+      <edge source="Restaud" target="Benjamin" id="1125" weight="1" />
+      <edge source="Restaud" target="Nasie" id="1126" weight="4" />
+      <edge source="marquis d'Adjuda-Pinto" target="marquis d'Adjuda" id="1127" weight="7" />
+      <edge source="marquis d'Adjuda-Pinto" target="monsieur Eugène de Rastignac" id="1128" weight="4" />
+      <edge source="marquis d'Adjuda-Pinto" target="Virgile" id="1129" weight="2" />
+      <edge source="marquis d'Adjuda-Pinto" target="Antoinette" id="1130" weight="1" />
+      <edge source="marquis d'Adjuda-Pinto" target="monsieur de Rochefide" id="1131" weight="1" />
+      <edge source="marquis d'Adjuda-Pinto" target="général Montriveau" id="1132" weight="2" />
+      <edge source="marquis d'Adjuda-Pinto" target="Sérizy" id="1133" weight="2" />
+      <edge source="marquis d'Adjuda-Pinto" target="Clara" id="1134" weight="1" />
+      <edge source="marquis d'Adjuda-Pinto" target="mademoiselle de Rochefide" id="1135" weight="3" />
+      <edge source="marquis d'Adjuda-Pinto" target="les Rochefide" id="1136" weight="2" />
+      <edge source="marquis d'Adjuda-Pinto" target="Rochefide" id="1137" weight="1" />
+      <edge source="marquis d'Adjuda-Pinto" target="Berthe" id="1138" weight="1" />
+      <edge source="marquis d'Adjuda" target="Virgile" id="1139" weight="1" />
+      <edge source="marquis d'Adjuda" target="les Rochefide" id="1140" weight="8" />
+      <edge source="marquis d'Adjuda" target="Claire de Bourgogne" id="1141" weight="3" />
+      <edge source="marquis d'Adjuda" target="Jacques Collin" id="1142" weight="3" />
+      <edge source="marquis d'Adjuda" target="monsieur de Rochefide" id="1143" weight="3" />
+      <edge source="marquis d'Adjuda" target="Madame la vicomtesse" id="1144" weight="1" />
+      <edge source="marquis d'Adjuda" target="Sérizy" id="1145" weight="1" />
+      <edge source="marquis d'Adjuda" target="Clara" id="1146" weight="2" />
+      <edge source="marquis d'Adjuda" target="mademoiselle de Rochefide" id="1147" weight="8" />
+      <edge source="marquis d'Adjuda" target="Rochefide" id="1148" weight="3" />
+      <edge source="marquis d'Adjuda" target="Berthe" id="1149" weight="2" />
+      <edge source="marquis d'Adjuda" target="madame de Nucingen" id="1150" weight="7" />
+      <edge source="marquis d'Adjuda" target="Madame de Nucingen" id="1151" weight="2" />
+      <edge source="marquis d'Adjuda" target="Marsay" id="1152" weight="1" />
+      <edge source="marquis d'Adjuda" target="princesse Galathionne" id="1153" weight="1" />
+      <edge source="marquis d'Adjuda" target="Mosé" id="1154" weight="1" />
+      <edge source="monsieur Eugène de Rastignac" target="Virgile" id="1155" weight="1" />
+      <edge source="monsieur Eugène de Rastignac" target="Antoinette" id="1156" weight="1" />
+      <edge source="monsieur Eugène de Rastignac" target="monsieur de Rochefide" id="1157" weight="1" />
+      <edge source="monsieur Eugène de Rastignac" target="général Montriveau" id="1158" weight="1" />
+      <edge source="monsieur Eugène de Rastignac" target="Sérizy" id="1159" weight="1" />
+      <edge source="monsieur Eugène de Rastignac" target="Clara" id="1160" weight="1" />
+      <edge source="monsieur Eugène de Rastignac" target="mademoiselle de Rochefide" id="1161" weight="1" />
+      <edge source="Virgile" target="Buneaud" id="1162" weight="1" />
+      <edge source="Virgile" target="Dunois" id="1163" weight="1" />
+      <edge source="les Rochefide" target="Claire de Bourgogne" id="1164" weight="1" />
+      <edge source="les Rochefide" target="Jacques Collin" id="1165" weight="1" />
+      <edge source="les Rochefide" target="monsieur de Rochefide" id="1166" weight="1" />
+      <edge source="les Rochefide" target="Madame la vicomtesse" id="1167" weight="1" />
+      <edge source="les Rochefide" target="Sérizy" id="1168" weight="1" />
+      <edge source="les Rochefide" target="Clara" id="1169" weight="1" />
+      <edge source="les Rochefide" target="mademoiselle de Rochefide" id="1170" weight="3" />
+      <edge source="les Rochefide" target="Rochefide" id="1171" weight="1" />
+      <edge source="les Rochefide" target="Berthe" id="1172" weight="1" />
+      <edge source="Claire de Bourgogne" target="Jacques Collin" id="1173" weight="1" />
+      <edge source="Claire de Bourgogne" target="monsieur de Rochefide" id="1174" weight="1" />
+      <edge source="Claire de Bourgogne" target="Madame la vicomtesse" id="1175" weight="1" />
+      <edge source="Jacques Collin" target="monsieur de Rochefide" id="1176" weight="1" />
+      <edge source="Jacques Collin" target="Madame la vicomtesse" id="1177" weight="1" />
+      <edge source="Jacques Collin" target="Collin" id="1178" weight="3" />
+      <edge source="Jacques Collin" target="Gondureau" id="1179" weight="1" />
+      <edge source="monsieur de Rochefide" target="Madame la vicomtesse" id="1180" weight="1" />
+      <edge source="monsieur de Rochefide" target="Antoinette" id="1181" weight="1" />
+      <edge source="monsieur de Rochefide" target="général Montriveau" id="1182" weight="1" />
+      <edge source="monsieur de Rochefide" target="Sérizy" id="1183" weight="1" />
+      <edge source="Madame la vicomtesse" target="mademoiselle de Rochefide" id="1184" weight="1" />
+      <edge source="mademoiselle de Rochefide" target="général Montriveau" id="1185" weight="1" />
+      <edge source="mademoiselle de Rochefide" target="Sérizy" id="1186" weight="1" />
+      <edge source="mademoiselle de Rochefide" target="Clara" id="1187" weight="2" />
+      <edge source="mademoiselle de Rochefide" target="Rochefide" id="1188" weight="2" />
+      <edge source="mademoiselle de Rochefide" target="Berthe" id="1189" weight="2" />
+      <edge source="mademoiselle de Rochefide" target="madame de Nucingen" id="1190" weight="2" />
+      <edge source="Antoinette" target="général Montriveau" id="1191" weight="1" />
+      <edge source="général Montriveau" target="Sérizy" id="1192" weight="1" />
+      <edge source="général Montriveau" target="Clara" id="1193" weight="1" />
+      <edge source="Sérizy" target="Clara" id="1194" weight="1" />
+      <edge source="Sérizy" target="Rochefide" id="1195" weight="1" />
+      <edge source="Clara" target="Rochefide" id="1196" weight="1" />
+      <edge source="Clara" target="Berthe" id="1197" weight="1" />
+      <edge source="Rochefide" target="Berthe" id="1198" weight="1" />
+      <edge source="Foriot" target="Moriot" id="1199" weight="1" />
+      <edge source="Moriot" target="Loriot" id="1200" weight="1" />
+      <edge source="Miguel" target="madame Delphine de Nucingen" id="1201" weight="1" />
+      <edge source="Miguel" target="madame de Nucingen" id="1202" weight="1" />
+      <edge source="madame Delphine de Nucingen" target="madame de Nucingen" id="1203" weight="2" />
+      <edge source="madame Delphine de Nucingen" target="Benjamin" id="1204" weight="1" />
+      <edge source="madame de Nucingen" target="Benjamin" id="1205" weight="1" />
+      <edge source="madame de Nucingen" target="Le" id="1206" weight="1" />
+      <edge source="madame de Nucingen" target="monsieur de Chateaubriand" id="1207" weight="1" />
+      <edge source="madame de Nucingen" target="princesse Galathionne" id="1208" weight="3" />
+      <edge source="madame de Nucingen" target="Madame de Nucingen" id="1209" weight="5" />
+      <edge source="madame de Nucingen" target="Marsay" id="1210" weight="2" />
+      <edge source="madame de Nucingen" target="Alceste" id="1211" weight="3" />
+      <edge source="madame de Nucingen" target="Molière" id="1212" weight="3" />
+      <edge source="madame de Nucingen" target="Jenny Deans" id="1213" weight="3" />
+      <edge source="madame de Nucingen" target="Walter Scott" id="1214" weight="3" />
+      <edge source="madame de Nucingen" target="madame Delphine" id="1215" weight="2" />
+      <edge source="madame de Nucingen" target="Rossini" id="1216" weight="1" />
+      <edge source="madame de Nucingen" target="dames du Petit-Château" id="1217" weight="1" />
+      <edge source="madame de Nucingen" target="madame la baronne de Nucingen" id="1218" weight="1" />
+      <edge source="madame de Nucingen" target="Napoléon" id="1219" weight="1" />
+      <edge source="madame de Nucingen" target="Thérèse" id="1220" weight="6" />
+      <edge source="madame de Nucingen" target="monsieur de Marsay" id="1221" weight="3" />
+      <edge source="madame de Nucingen" target="dame Morin" id="1222" weight="2" />
+      <edge source="madame de Nucingen" target="Fanchette" id="1223" weight="1" />
+      <edge source="madame de Nucingen" target="M. Taillefer" id="1224" weight="1" />
+      <edge source="madame de Nucingen" target="Delphinette" id="1225" weight="1" />
+      <edge source="madame de Nucingen" target="Crésus" id="1226" weight="1" />
+      <edge source="madame de Nucingen" target="Marius" id="1227" weight="1" />
+      <edge source="madame de Nucingen" target="Beauséant" id="1228" weight="2" />
+      <edge source="madame de Nucingen" target="Nasie" id="1229" weight="3" />
+      <edge source="madame de Nucingen" target="Tantale" id="1230" weight="1" />
+      <edge source="madame de Nucingen" target="Mademoiselle" id="1231" weight="1" />
+      <edge source="madame de Nucingen" target="Louis XIV" id="1232" weight="1" />
+      <edge source="madame de Nucingen" target="qu'Anastasie" id="1233" weight="1" />
+      <edge source="madame de Nucingen" target="monsieur et" id="1234" weight="2" />
+      <edge source="Nucingen" target="monsieur Muret" id="1235" weight="1" />
+      <edge source="Nucingen" target="monsieur de Marsay" id="1236" weight="1" />
+      <edge source="Nucingen" target="monsieur Derville" id="1237" weight="3" />
+      <edge source="Agathe" target="monsieur Grimbert" id="1238" weight="2" />
+      <edge source="Agathe" target="don Henri" id="1239" weight="2" />
+      <edge source="Le" target="marquis de Rastignacorama" id="1240" weight="1" />
+      <edge source="Le" target="Rastignacorama" id="1241" weight="1" />
+      <edge source="Le" target="don Henri" id="1242" weight="1" />
+      <edge source="marquis de Rastignacorama" target="Rastignacorama" id="1243" weight="1" />
+      <edge source="Villèle" target="Manuel" id="1244" weight="1" />
+      <edge source="Villèle" target="sainte Catherine" id="1245" weight="1" />
+      <edge source="Manuel" target="sainte Catherine" id="1246" weight="1" />
+      <edge source="Napoléon" target="Aubry" id="1247" weight="1" />
+      <edge source="Napoléon" target="Alexandre" id="1248" weight="1" />
+      <edge source="Adolphe" target="Alfred" id="1249" weight="4" />
+      <edge source="Thérèse" target="Constance" id="1250" weight="1" />
+      <edge source="Thérèse" target="monsieur de Marsay" id="1251" weight="2" />
+      <edge source="Thérèse" target="Madame de Nucingen" id="1252" weight="1" />
+      <edge source="Thérèse" target="monsieur de Nucingen" id="1253" weight="1" />
+      <edge source="Thérèse" target="Monsieur Eugène" id="1254" weight="3" />
+      <edge source="Nasie" target="monsieur de Marsay" id="1255" weight="2" />
+      <edge source="Nasie" target="Dedel" id="1256" weight="2" />
+      <edge source="Nasie" target="Victoire" id="1257" weight="4" />
+      <edge source="Nasie" target="Fifine" id="1258" weight="1" />
+      <edge source="Louis XIV" target="duc d'Escars" id="1259" weight="1" />
+      <edge source="Louis XIV" target="Buneaud" id="1260" weight="1" />
+      <edge source="Louis XIV" target="mademoiselle de La Vallière" id="1261" weight="1" />
+      <edge source="Louis XIV" target="duc de Vermandois" id="1262" weight="1" />
+      <edge source="Louis XIV" target="Mademoiselle" id="1263" weight="1" />
+      <edge source="princesse Galathionne" target="Madame de Nucingen" id="1264" weight="1" />
+      <edge source="princesse Galathionne" target="Marsay" id="1265" weight="1" />
+      <edge source="princesse Galathionne" target="madame Delphine" id="1266" weight="1" />
+      <edge source="Madame de Nucingen" target="monsieur de Nucingen" id="1267" weight="1" />
+      <edge source="Madame de Nucingen" target="fille Delphine" id="1268" weight="1" />
+      <edge source="Alceste" target="Molière" id="1269" weight="1" />
+      <edge source="Alceste" target="Jenny Deans" id="1270" weight="1" />
+      <edge source="Alceste" target="Walter Scott" id="1271" weight="1" />
+      <edge source="Alceste" target="madame Delphine" id="1272" weight="1" />
+      <edge source="Molière" target="Jenny Deans" id="1273" weight="1" />
+      <edge source="Molière" target="Walter Scott" id="1274" weight="1" />
+      <edge source="Molière" target="madame Delphine" id="1275" weight="1" />
+      <edge source="Jenny Deans" target="Walter Scott" id="1276" weight="1" />
+      <edge source="Jenny Deans" target="madame Delphine" id="1277" weight="1" />
+      <edge source="Walter Scott" target="madame Delphine" id="1278" weight="1" />
+      <edge source="grand-Turc" target="fille Delphine" id="1279" weight="1" />
+      <edge source="grand-Mogol" target="grrrrrrand-duc de Bade" id="1280" weight="1" />
+      <edge source="Pierre" target="Jaffier" id="1281" weight="1" />
+      <edge source="Gondureau" target="Trompe-la-Mort" id="1282" weight="1" />
+      <edge source="Gondureau" target="Finaude" id="1283" weight="1" />
+      <edge source="Gondureau" target="Cuvier" id="1284" weight="1" />
+      <edge source="Gondureau" target="Collin" id="1285" weight="2" />
+      <edge source="Gondureau" target="Bonaparte" id="1286" weight="1" />
+      <edge source="Collin" target="Bonaparte" id="1287" weight="1" />
+      <edge source="Collin" target="Jean-Jacques" id="1288" weight="1" />
+      <edge source="M. le préfet" target="Cogniard" id="1289" weight="1" />
+      <edge source="M. le préfet" target="comte de Sainte-Hélène" id="1290" weight="2" />
+      <edge source="Cogniard" target="comte de Sainte-Hélène" id="1291" weight="2" />
+      <edge source="Fanchette" target="Ma" id="1292" weight="1" />
+      <edge source="Laffitte" target="Chinois" id="1293" weight="2" />
+      <edge source="colonel comte Franchessini" target="monsieur Tissot" id="1294" weight="1" />
+      <edge source="monsieur Couture" target="Bernardin de Saint-Pierre" id="1295" weight="1" />
+      <edge source="Fil-de-Soie" target="Michonnette" id="1296" weight="1" />
+      <edge source="Fil-de-Soie" target="Ninon" id="1297" weight="1" />
+      <edge source="Fil-de-Soie" target="Pompadour" id="1298" weight="1" />
+      <edge source="Michonnette" target="Ninon" id="1299" weight="1" />
+      <edge source="Michonnette" target="Pompadour" id="1300" weight="1" />
+      <edge source="Ninon" target="Pompadour" id="1301" weight="1" />
+      <edge source="Buneaud" target="Dunois" id="1302" weight="1" />
+      <edge source="Delphinette" target="Ninette" id="1303" weight="1" />
+      <edge source="Delphinette" target="Dedel" id="1304" weight="1" />
+      <edge source="Ninette" target="Dedel" id="1305" weight="1" />
+      <edge source="Marius" target="lord Byron" id="1306" weight="1" />
+      <edge source="Marius" target="Tasse" id="1307" weight="1" />
+      <edge source="lord Byron" target="Tasse" id="1308" weight="1" />
+      <edge source="mademoiselle de La Vallière" target="duc de Vermandois" id="1309" weight="1" />
+      <edge source="comtesse de Restaurama" target="Monsieur Eugène" id="1310" weight="1" />
+    </edges>
+  </graph>
+</gexf>
