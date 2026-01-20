@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2024-01-26">
+    <creator>NetworkX 2.8.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <nodes>
+      <node id="Thérèse" label="Thérèse" />
+      <node id="Girard" label="Girard" />
+      <node id="Père" label="Père" />
+      <node id="Cadière" label="Cadière" />
+      <node id="Dirrag" label="Dirrag" />
+      <node id="Éradice" label="Éradice" />
+      <node id="C…" label="C…" />
+      <node id="T…" label="T…" />
+      <node id="Dieu" label="Dieu" />
+      <node id="Adam" label="Adam" />
+      <node id="Grégoire" label="Grégoire" />
+      <node id="François" label="François" />
+      <node id="l" label="l" />
+      <node id="M." label="M." />
+      <node id="Bois-Laurier" label="Bois-Laurier" />
+      <node id="M. B…" label="M. B…" />
+      <node id="Lefort" label="Lefort" />
+      <node id="Manon" label="Manon" />
+      <node id="Minette" label="Minette" />
+      <node id="Dupuis" label="Dupuis" />
+      <node id="Ange" label="Ange" />
+    </nodes>
+    <edges>
+      <edge source="Thérèse" target="Girard" id="0" weight="6" />
+      <edge source="Thérèse" target="Père" id="1" weight="4" />
+      <edge source="Thérèse" target="Dirrag" id="2" weight="4" />
+      <edge source="Thérèse" target="Éradice" id="3" weight="8" />
+      <edge source="Thérèse" target="Cadière" id="4" weight="5" />
+      <edge source="Thérèse" target="Dieu" id="5" weight="6" />
+      <edge source="Thérèse" target="l" id="6" weight="6" />
+      <edge source="Thérèse" target="Lefort" id="7" weight="2" />
+      <edge source="Thérèse" target="Minette" id="8" weight="2" />
+      <edge source="Thérèse" target="Bois-Laurier" id="9" weight="2" />
+      <edge source="Thérèse" target="Dupuis" id="10" weight="1" />
+      <edge source="Thérèse" target="Manon" id="11" weight="1" />
+      <edge source="Thérèse" target="M. B…" id="12" weight="1" />
+      <edge source="Girard" target="Père" id="13" weight="6" />
+      <edge source="Girard" target="Cadière" id="14" weight="16" />
+      <edge source="Girard" target="Dirrag" id="15" weight="2" />
+      <edge source="Girard" target="Éradice" id="16" weight="4" />
+      <edge source="Père" target="Cadière" id="17" weight="5" />
+      <edge source="Père" target="Éradice" id="18" weight="20" />
+      <edge source="Père" target="Dieu" id="19" weight="6" />
+      <edge source="Père" target="Dirrag" id="20" weight="11" />
+      <edge source="Père" target="François" id="21" weight="5" />
+      <edge source="Père" target="C…" id="22" weight="3" />
+      <edge source="Père" target="l" id="23" weight="1" />
+      <edge source="Père" target="T…" id="24" weight="1" />
+      <edge source="Père" target="Ange" id="25" weight="10" />
+      <edge source="Père" target="Dupuis" id="26" weight="9" />
+      <edge source="Cadière" target="Dirrag" id="27" weight="2" />
+      <edge source="Cadière" target="Éradice" id="28" weight="4" />
+      <edge source="Dirrag" target="Éradice" id="29" weight="38" />
+      <edge source="Dirrag" target="C…" id="30" weight="11" />
+      <edge source="Dirrag" target="T…" id="31" weight="3" />
+      <edge source="Dirrag" target="Dieu" id="32" weight="8" />
+      <edge source="Dirrag" target="François" id="33" weight="5" />
+      <edge source="Dirrag" target="l" id="34" weight="9" />
+      <edge source="Dirrag" target="M." id="35" weight="1" />
+      <edge source="Dirrag" target="Bois-Laurier" id="36" weight="3" />
+      <edge source="Dirrag" target="M. B…" id="37" weight="1" />
+      <edge source="Dirrag" target="Lefort" id="38" weight="1" />
+      <edge source="Dirrag" target="Manon" id="39" weight="1" />
+      <edge source="Éradice" target="C…" id="40" weight="5" />
+      <edge source="Éradice" target="T…" id="41" weight="1" />
+      <edge source="Éradice" target="Dieu" id="42" weight="13" />
+      <edge source="Éradice" target="François" id="43" weight="15" />
+      <edge source="Éradice" target="l" id="44" weight="7" />
+      <edge source="Éradice" target="M." id="45" weight="1" />
+      <edge source="Éradice" target="Bois-Laurier" id="46" weight="1" />
+      <edge source="Éradice" target="Lefort" id="47" weight="1" />
+      <edge source="Éradice" target="Manon" id="48" weight="1" />
+      <edge source="C…" target="T…" id="49" weight="6" />
+      <edge source="C…" target="l" id="50" weight="9" />
+      <edge source="C…" target="Dieu" id="51" weight="3" />
+      <edge source="C…" target="M." id="52" weight="1" />
+      <edge source="T…" target="l" id="53" weight="2" />
+      <edge source="T…" target="Dieu" id="54" weight="1" />
+      <edge source="Dieu" target="Adam" id="55" weight="23" />
+      <edge source="Dieu" target="François" id="56" weight="5" />
+      <edge source="Dieu" target="M." id="57" weight="1" />
+      <edge source="François" target="Ange" id="58" weight="1" />
+      <edge source="François" target="Dupuis" id="59" weight="1" />
+      <edge source="M." target="Manon" id="60" weight="1" />
+      <edge source="Bois-Laurier" target="M. B…" id="61" weight="3" />
+      <edge source="Bois-Laurier" target="Lefort" id="62" weight="1" />
+      <edge source="Bois-Laurier" target="Manon" id="63" weight="2" />
+      <edge source="Bois-Laurier" target="Dupuis" id="64" weight="1" />
+      <edge source="Lefort" target="Manon" id="65" weight="2" />
+      <edge source="Manon" target="Dupuis" id="66" weight="2" />
+      <edge source="Manon" target="Ange" id="67" weight="1" />
+      <edge source="Dupuis" target="Ange" id="68" weight="9" />
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,467 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2023-06-07">
+    <creator>NetworkX 2.8.8</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="dynamic" name="" timeformat="long">
+    <attributes mode="dynamic" class="edge">
+      <attribute id="weight" title="Weight" type="double" />
+    </attributes>
+    <nodes>
+      <node id="Boniface" label="Boniface" />
+      <node id="M. Chapatis" label="M. Chapatis" />
+      <node id="Mme Margot" label="Mme Margot" />
+      <node id="Marguerite de Thérelles" label="Marguerite de Thérelles" />
+      <node id="Mme Simone" label="Mme Simone" />
+      <node id="Seigneur" label="Seigneur" />
+      <node id="François Tessier" label="François Tessier" />
+      <node id="Pardon" label="Pardon" />
+      <node id="Louise" label="Louise" />
+      <node id="Monsieur Flamel" label="Monsieur Flamel" />
+      <node id="M. Flamel" label="M. Flamel" />
+      <node id="Malivoire" label="Malivoire" />
+      <node id="Céleste" label="Céleste" />
+      <node id="Hue" label="Hue" />
+      <node id="Mme Loisel" label="Mme Loisel" />
+      <node id="Mme Forestier" label="Mme Forestier" />
+      <node id="madame Chicot" label="madame Chicot" />
+      <node id="Maître Chicot" label="Maître Chicot" />
+      <node id="V'" label="V'" />
+      <node id="Jérémie" label="Jérémie" />
+      <node id="Paumelle" label="Paumelle" />
+      <node id="Mathurin" label="Mathurin" />
+      <node id="Allons" label="Allons" />
+      <node id="Mélina" label="Mélina" />
+      <node id="Dis - mé" label="Dis - mé" />
+      <node id="Saverini" label="Saverini" />
+      <node id="Antoine Saverini" label="Antoine Saverini" />
+      <node id="Nicolas Ravolati" label="Nicolas Ravolati" />
+      <node id="Lucas" label="Lucas" />
+      <node id="Zidore" label="Zidore" />
+      <node id="Coco" label="Coco" />
+      <node id="M. Bermutier" label="M. Bermutier" />
+      <node id="John Rowell" label="John Rowell" />
+      <node id="Chiquet" label="Chiquet" />
+      <node id="M. Duretour" label="M. Duretour" />
+      <node id="M. Lemonnier" label="M. Lemonnier" />
+      <node id="Jean flaira" label="Jean flaira" />
+      <node id="Mirza" label="Mirza" />
+      <node id="Mademoiselle Suzanne" label="Mademoiselle Suzanne" />
+      <node id="Henry de Sampierre" label="Henry de Sampierre" />
+    </nodes>
+    <edges>
+      <edge source="Boniface" target="M. Chapatis" id="0" start="0">
+        <attvalues>
+          <attvalue for="weight" value="20.0" start="0" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="M. Chapatis" target="Mme Margot" id="1" start="0">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="0" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Margot" target="Marguerite de Thérelles" id="2" start="0">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="0" end="11" />
+          <attvalue for="weight" value="11.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Margot" target="Mme Simone" id="3" start="0">
+        <attvalues>
+          <attvalue for="weight" value="6.0" start="0" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Margot" target="Seigneur" id="4" start="0">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="0" end="11" />
+          <attvalue for="weight" value="3.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Margot" target="Mademoiselle Suzanne" id="5" start="11">
+        <attvalues>
+          <attvalue for="weight" value="8.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Margot" target="Pardon" id="6" start="11">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Margot" target="Henry de Sampierre" id="7" start="11">
+        <attvalues>
+          <attvalue for="weight" value="6.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Marguerite de Thérelles" target="Mme Simone" id="8" start="0">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="0" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Marguerite de Thérelles" target="Mademoiselle Suzanne" id="9" start="10">
+        <attvalues>
+          <attvalue for="weight" value="4.0" start="10" end="11" />
+          <attvalue for="weight" value="27.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Marguerite de Thérelles" target="Henry de Sampierre" id="10" start="10">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="10" end="11" />
+          <attvalue for="weight" value="11.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Marguerite de Thérelles" target="Seigneur" id="11" start="11">
+        <attvalues>
+          <attvalue for="weight" value="4.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Marguerite de Thérelles" target="Pardon" id="12" start="11">
+        <attvalues>
+          <attvalue for="weight" value="4.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Simone" target="François Tessier" id="13" start="1">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="1" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Simone" target="Pardon" id="14" start="1">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="1" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Seigneur" target="Monsieur Flamel" id="15" start="10">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="10" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Seigneur" target="Céleste" id="16" start="10">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="10" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Seigneur" target="Mademoiselle Suzanne" id="17" start="11">
+        <attvalues>
+          <attvalue for="weight" value="6.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Seigneur" target="Pardon" id="18" start="11">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Seigneur" target="Henry de Sampierre" id="19" start="11">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="François Tessier" target="Pardon" id="20" start="1">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="1" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="François Tessier" target="Louise" id="21" start="1">
+        <attvalues>
+          <attvalue for="weight" value="5.0" start="1" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="François Tessier" target="Monsieur Flamel" id="22" start="1">
+        <attvalues>
+          <attvalue for="weight" value="15.0" start="1" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="François Tessier" target="M. Flamel" id="23" start="2">
+        <attvalues>
+          <attvalue for="weight" value="16.0" start="2" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="François Tessier" target="Malivoire" id="24" start="2">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="2" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="François Tessier" target="Céleste" id="25" start="2">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="2" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Pardon" target="Mademoiselle Suzanne" id="26" start="11">
+        <attvalues>
+          <attvalue for="weight" value="6.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Pardon" target="Henry de Sampierre" id="27" start="11">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Monsieur Flamel" target="Céleste" id="28" start="10">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="10" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="M. Flamel" target="Malivoire" id="29" start="2">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="2" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="M. Flamel" target="Céleste" id="30" start="2">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="2" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Malivoire" target="Céleste" id="31" start="2">
+        <attvalues>
+          <attvalue for="weight" value="17.0" start="2" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Malivoire" target="Hue" id="32" start="2">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="2" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Céleste" target="Hue" id="33" start="2">
+        <attvalues>
+          <attvalue for="weight" value="4.0" start="2" end="3" />
+          <attvalue for="weight" value="10.0" start="3" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Céleste" target="M. Lemonnier" id="34" start="9">
+        <attvalues>
+          <attvalue for="weight" value="18.0" start="9" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Céleste" target="M. Duretour" id="35" start="9">
+        <attvalues>
+          <attvalue for="weight" value="14.0" start="9" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Céleste" target="Jean flaira" id="36" start="9">
+        <attvalues>
+          <attvalue for="weight" value="15.0" start="9" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mme Loisel" target="Mme Forestier" id="37" start="3">
+        <attvalues>
+          <attvalue for="weight" value="17.0" start="3" end="4" />
+          <attvalue for="weight" value="22.0" start="4" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="madame Chicot" target="Maître Chicot" id="38" start="4">
+        <attvalues>
+          <attvalue for="weight" value="10.0" start="4" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="madame Chicot" target="V'" id="39" start="4">
+        <attvalues>
+          <attvalue for="weight" value="4.0" start="4" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Maître Chicot" target="V'" id="40" start="4">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="4" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="V'" target="Jérémie" id="41" start="5">
+        <attvalues>
+          <attvalue for="weight" value="8.0" start="5" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="V'" target="Paumelle" id="42" start="5">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="5" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="V'" target="Mathurin" id="43" start="5">
+        <attvalues>
+          <attvalue for="weight" value="8.0" start="5" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="V'" target="Chiquet" id="44" start="8">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="8" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Jérémie" target="Paumelle" id="45" start="5">
+        <attvalues>
+          <attvalue for="weight" value="17.0" start="5" end="6" />
+          <attvalue for="weight" value="22.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Jérémie" target="Mathurin" id="46" start="5">
+        <attvalues>
+          <attvalue for="weight" value="66.0" start="5" end="6" />
+          <attvalue for="weight" value="75.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Jérémie" target="Allons" id="47" start="6">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Jérémie" target="Mélina" id="48" start="6">
+        <attvalues>
+          <attvalue for="weight" value="16.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Jérémie" target="Dis - mé" id="49" start="6">
+        <attvalues>
+          <attvalue for="weight" value="6.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Paumelle" target="Mathurin" id="50" start="5">
+        <attvalues>
+          <attvalue for="weight" value="14.0" start="5" end="6" />
+          <attvalue for="weight" value="17.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Paumelle" target="Allons" id="51" start="6">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="6" end="10" />
+          <attvalue for="weight" value="3.0" start="10" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Paumelle" target="Mélina" id="52" start="6">
+        <attvalues>
+          <attvalue for="weight" value="10.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Paumelle" target="Dis - mé" id="53" start="6">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Paumelle" target="Mirza" id="54" start="10">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="10" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mathurin" target="Allons" id="55" start="6">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mathurin" target="Mélina" id="56" start="6">
+        <attvalues>
+          <attvalue for="weight" value="10.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mathurin" target="Dis - mé" id="57" start="6">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Allons" target="Mélina" id="58" start="6">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Allons" target="Chiquet" id="59" start="8">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="8" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Allons" target="Mirza" id="60" start="10">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="10" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mélina" target="Dis - mé" id="61" start="6">
+        <attvalues>
+          <attvalue for="weight" value="21.0" start="6" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Saverini" target="Antoine Saverini" id="62" start="7">
+        <attvalues>
+          <attvalue for="weight" value="5.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Saverini" target="Nicolas Ravolati" id="63" start="7">
+        <attvalues>
+          <attvalue for="weight" value="7.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Saverini" target="Lucas" id="64" start="7">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Saverini" target="Zidore" id="65" start="7">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Saverini" target="Coco" id="66" start="7">
+        <attvalues>
+          <attvalue for="weight" value="1.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Antoine Saverini" target="Nicolas Ravolati" id="67" start="7">
+        <attvalues>
+          <attvalue for="weight" value="6.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Nicolas Ravolati" target="Lucas" id="68" start="7">
+        <attvalues>
+          <attvalue for="weight" value="3.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Nicolas Ravolati" target="Zidore" id="69" start="7">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Nicolas Ravolati" target="Coco" id="70" start="7">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Lucas" target="Zidore" id="71" start="7">
+        <attvalues>
+          <attvalue for="weight" value="12.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Lucas" target="Coco" id="72" start="7">
+        <attvalues>
+          <attvalue for="weight" value="12.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Zidore" target="Coco" id="73" start="7">
+        <attvalues>
+          <attvalue for="weight" value="16.0" start="7" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Zidore" target="M. Bermutier" id="74" start="8">
+        <attvalues>
+          <attvalue for="weight" value="5.0" start="8" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="M. Bermutier" target="John Rowell" id="75" start="8">
+        <attvalues>
+          <attvalue for="weight" value="6.0" start="8" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="M. Duretour" target="M. Lemonnier" id="76" start="8">
+        <attvalues>
+          <attvalue for="weight" value="4.0" start="8" end="9" />
+          <attvalue for="weight" value="14.0" start="9" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="M. Duretour" target="Jean flaira" id="77" start="9">
+        <attvalues>
+          <attvalue for="weight" value="9.0" start="9" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="M. Lemonnier" target="Jean flaira" id="78" start="9">
+        <attvalues>
+          <attvalue for="weight" value="10.0" start="9" end="12" />
+        </attvalues>
+      </edge>
+      <edge source="Mademoiselle Suzanne" target="Henry de Sampierre" id="79" start="10">
+        <attvalues>
+          <attvalue for="weight" value="2.0" start="10" end="11" />
+          <attvalue for="weight" value="26.0" start="11" end="12" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

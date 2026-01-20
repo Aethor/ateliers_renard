@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2023-06-08">
+    <creator>NetworkX 2.8.8</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <nodes>
+      <node id="Boniface" label="Boniface" />
+      <node id="M. Chapatis" label="M. Chapatis" />
+      <node id="Mme Margot" label="Mme Margot" />
+      <node id="Marguerite de Thérelles" label="Marguerite de Thérelles" />
+      <node id="Mme Simone" label="Mme Simone" />
+      <node id="Seigneur" label="Seigneur" />
+      <node id="François Tessier" label="François Tessier" />
+      <node id="Pardon" label="Pardon" />
+      <node id="Louise" label="Louise" />
+      <node id="Monsieur Flamel" label="Monsieur Flamel" />
+      <node id="M. Flamel" label="M. Flamel" />
+      <node id="Malivoire" label="Malivoire" />
+      <node id="Céleste" label="Céleste" />
+      <node id="Hue" label="Hue" />
+      <node id="Mme Loisel" label="Mme Loisel" />
+      <node id="Mme Forestier" label="Mme Forestier" />
+      <node id="Mademoiselle Suzanne" label="Mademoiselle Suzanne" />
+      <node id="madame Chicot" label="madame Chicot" />
+      <node id="Maître Chicot" label="Maître Chicot" />
+      <node id="V'" label="V'" />
+      <node id="Georges Lamil" label="Georges Lamil" />
+      <node id="Jérémie" label="Jérémie" />
+      <node id="Paumelle" label="Paumelle" />
+      <node id="Mathurin" label="Mathurin" />
+      <node id="Allons" label="Allons" />
+      <node id="Mélina" label="Mélina" />
+      <node id="Dis - mé" label="Dis - mé" />
+      <node id="Saverini" label="Saverini" />
+      <node id="Antoine Saverini" label="Antoine Saverini" />
+      <node id="Nicolas Ravolati" label="Nicolas Ravolati" />
+      <node id="Lucas" label="Lucas" />
+      <node id="Zidore" label="Zidore" />
+      <node id="Coco" label="Coco" />
+      <node id="M. Bermutier" label="M. Bermutier" />
+      <node id="John Rowell" label="John Rowell" />
+      <node id="Chiquet" label="Chiquet" />
+      <node id="M. Duretour" label="M. Duretour" />
+      <node id="M. Lemonnier" label="M. Lemonnier" />
+      <node id="Jean flaira" label="Jean flaira" />
+      <node id="M. d' Arnelles" label="M. d' Arnelles" />
+      <node id="Mirza" label="Mirza" />
+      <node id="Henry de Sampierre" label="Henry de Sampierre" />
+    </nodes>
+    <edges>
+      <edge source="Boniface" target="M. Chapatis" id="0" weight="14" />
+      <edge source="Mme Margot" target="Marguerite de Thérelles" id="1" weight="8" />
+      <edge source="Mme Margot" target="Mme Simone" id="2" weight="4" />
+      <edge source="Mme Margot" target="Mademoiselle Suzanne" id="3" weight="4" />
+      <edge source="Mme Margot" target="Seigneur" id="4" weight="2" />
+      <edge source="Marguerite de Thérelles" target="Mme Simone" id="5" weight="2" />
+      <edge source="Marguerite de Thérelles" target="Mademoiselle Suzanne" id="6" weight="19" />
+      <edge source="Marguerite de Thérelles" target="Henry de Sampierre" id="7" weight="7" />
+      <edge source="Marguerite de Thérelles" target="Seigneur" id="8" weight="3" />
+      <edge source="Marguerite de Thérelles" target="Pardon" id="9" weight="3" />
+      <edge source="Mme Simone" target="François Tessier" id="10" weight="1" />
+      <edge source="Seigneur" target="Monsieur Flamel" id="11" weight="1" />
+      <edge source="Seigneur" target="Mademoiselle Suzanne" id="12" weight="3" />
+      <edge source="Seigneur" target="Pardon" id="13" weight="1" />
+      <edge source="Seigneur" target="Henry de Sampierre" id="14" weight="1" />
+      <edge source="François Tessier" target="Pardon" id="15" weight="2" />
+      <edge source="François Tessier" target="Louise" id="16" weight="4" />
+      <edge source="François Tessier" target="Monsieur Flamel" id="17" weight="10" />
+      <edge source="François Tessier" target="M. Flamel" id="18" weight="16" />
+      <edge source="Pardon" target="Mademoiselle Suzanne" id="19" weight="4" />
+      <edge source="Pardon" target="Henry de Sampierre" id="20" weight="3" />
+      <edge source="Monsieur Flamel" target="M. Flamel" id="21" weight="6" />
+      <edge source="Malivoire" target="Céleste" id="22" weight="13" />
+      <edge source="Céleste" target="Hue" id="23" weight="5" />
+      <edge source="Céleste" target="M. Duretour" id="24" weight="12" />
+      <edge source="Céleste" target="M. Lemonnier" id="25" weight="18" />
+      <edge source="Céleste" target="Jean flaira" id="26" weight="10" />
+      <edge source="Mme Loisel" target="Mme Forestier" id="27" weight="11" />
+      <edge source="Mademoiselle Suzanne" target="Henry de Sampierre" id="28" weight="16" />
+      <edge source="madame Chicot" target="Maître Chicot" id="29" weight="5" />
+      <edge source="madame Chicot" target="V'" id="30" weight="2" />
+      <edge source="Maître Chicot" target="V'" id="31" weight="3" />
+      <edge source="V'" target="Jérémie" id="32" weight="5" />
+      <edge source="V'" target="Mathurin" id="33" weight="7" />
+      <edge source="V'" target="Paumelle" id="34" weight="1" />
+      <edge source="V'" target="Allons" id="35" weight="1" />
+      <edge source="Jérémie" target="Paumelle" id="36" weight="15" />
+      <edge source="Jérémie" target="Mathurin" id="37" weight="58" />
+      <edge source="Jérémie" target="Allons" id="38" weight="3" />
+      <edge source="Jérémie" target="Mélina" id="39" weight="6" />
+      <edge source="Jérémie" target="Dis - mé" id="40" weight="2" />
+      <edge source="Jérémie" target="Saverini" id="41" weight="1" />
+      <edge source="Jérémie" target="Antoine Saverini" id="42" weight="2" />
+      <edge source="Jérémie" target="Nicolas Ravolati" id="43" weight="1" />
+      <edge source="Paumelle" target="Mathurin" id="44" weight="14" />
+      <edge source="Paumelle" target="Allons" id="45" weight="1" />
+      <edge source="Paumelle" target="Mélina" id="46" weight="5" />
+      <edge source="Paumelle" target="Dis - mé" id="47" weight="3" />
+      <edge source="Mathurin" target="Allons" id="48" weight="5" />
+      <edge source="Allons" target="Chiquet" id="49" weight="3" />
+      <edge source="Mélina" target="Dis - mé" id="50" weight="14" />
+      <edge source="Mélina" target="Saverini" id="51" weight="1" />
+      <edge source="Mélina" target="Antoine Saverini" id="52" weight="2" />
+      <edge source="Mélina" target="Nicolas Ravolati" id="53" weight="1" />
+      <edge source="Saverini" target="Antoine Saverini" id="54" weight="3" />
+      <edge source="Saverini" target="Nicolas Ravolati" id="55" weight="3" />
+      <edge source="Antoine Saverini" target="Nicolas Ravolati" id="56" weight="4" />
+      <edge source="Nicolas Ravolati" target="Lucas" id="57" weight="1" />
+      <edge source="Lucas" target="Zidore" id="58" weight="8" />
+      <edge source="Lucas" target="Coco" id="59" weight="7" />
+      <edge source="Zidore" target="Coco" id="60" weight="16" />
+      <edge source="Zidore" target="M. Bermutier" id="61" weight="1" />
+      <edge source="M. Bermutier" target="John Rowell" id="62" weight="1" />
+      <edge source="M. Duretour" target="M. Lemonnier" id="63" weight="16" />
+      <edge source="M. Duretour" target="Jean flaira" id="64" weight="6" />
+      <edge source="M. Lemonnier" target="Jean flaira" id="65" weight="7" />
+    </edges>
+  </graph>
+</gexf>

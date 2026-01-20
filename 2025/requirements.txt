@@ -1,0 +1,3 @@
+renard-pipeline
+jupyter
+ipympl

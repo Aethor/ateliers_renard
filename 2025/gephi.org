@@ -1,0 +1,14 @@
+#+TITLE: Plan Exploration Gephi
+#+AUTHOR: Arthur Amalvy
+
+
+1. Onglets
+2. Layout
+3. Affichage des noms des noeuds
+4. Visualisation des propriétés du graphe
+   1. Couleur des noeuds
+   2. Taille des noeuds
+   3. Communautés
+5. Aspects dynamiques
+6. Filters
+7. Export

@@ -1,0 +1,303 @@
+#+TITLE: Atelier Analyse de Réseaux
+#+DATE: 26 Janvier 2024
+#+AUTHOR: Arthur Amalvy
+
+
+* Extraction de réseaux de personnages : présentation rapide
+
+** Réseaux de personnages
+
+[[./the_hunger_games.pdf][Réseau extrait du livre "The Hunger Games"]]
+
+Les réseaux de personnages sont des réseaux où chaque noeud est un
+personnage et chaque lien représente la relation entre deux
+personnages. Ces réseaux sont utiles pour un certain nombre
+d'applications :
+
+- Ils permettent de visualiser d'un coup d'oeil les relations entre
+  les personnages d'une oeuvre littéraire
+- Ils peuvent être utilisés comme un outil d'analyse littéraire
+- Ils permettent d'encoder un texte long en utilisant un objet
+  mathématique, le graphe. Ce graphe peut même être converti en
+  vecteur, ce qui permet de l'utiliser en entrée d'algorithmes
+  d'apprentissage pour résoudre des tâches en aval (classification,
+  recommandation...).
+
+
+*** Types d'interactions
+
+Il est possible d'extraire différents types d'interactions entre
+personnages : co-occurrences, actions directes, conversations... 
+
+*** Graphes dynamiques
+
+Un /graphe statique/ représente une oeuvre entière à lui tout seul. Un
+/graphe dynamique/ est composé d'une série de graphes ordonnés
+temporellement. Chaque graphe représente une partie de l'oeuvre, par
+exemple un chapitre. Il est également possible d'extraire un graphe
+dynamique /cumulatif/ : dans ce cas, chaque graphe incorpore non
+seulement les personnages et interactions de son unité narrative, mais
+également ceux des unités narratives précédentes.
+
+[[./dynamic_graph.svg]]
+
+*** Analyse
+
+Les réseaux de personnages peuvent être un outil d'analyse littéraire
+intéréssant. Certains auteurs s'intéressent par exemple à la
+centralité des personnages afin de mieux comprendre leurs rôles dans
+une oeuvre.
+
+** Renard
+
+[[./network_extraction_process.png]]
+
+Extraire un réseau de personnages automatiquement nécéssite de
+résoudre plusieurs tâches de traitement du langage naturel
+successives : tokénisation, reconnaissance d'entités nommées,
+unification de personnages...
+
+Renard est une librairie Python qui permet de créer des pipelines
+personnalisées qui résolvent toutes ces tâches sur des romans afin
+d'extraire un réseau facilement. Voici un exemple de pipeline :
+
+#+begin_src python
+Pipeline(
+    [
+        NLTKTokenizer(),                                                  # Tokénisation
+        NLTKNamedEntityRecognizer(),                                      # Reconnaissance d'entités nommées
+        GraphRulesCharacterUnifier(),                                     # Unification de personnages
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, "sentences")) # Extraction d'un graphe de co-occurrences
+    ]
+)
+#+end_src
+
+*** Tokénisation
+
+La tokénisation est la tâche de découpage d'un texte en unités
+discrètes qu'on appelle /tokens/. Un /token/ peut correspondre à un
+mot ou à une ponctuation, mais différents tokéniseurs peuvent avoir
+des niveaux de découpage différents. Il s'agit souvent d'une des
+premières tâches à appliquer lors du traitement d'un texte.
+
+#+begin_example
+"Emma knows I never flatter her"
+
+=> ["Emma", "knows", "I", "never", "flatter", "her"]
+#+end_example
+
+*** Reconnaissance d'entités nommées
+
+Dans notre cas, la tâche de reconnaissance d'entités nommées consiste
+en la détection dans un texte de noms propres désignant des entités
+ainsi que de leur type. Par exemple, dans le texte suivant :
+
+#+begin_example
+"Mr. Knightley, in fact, was one of the few people who could see faults in Emma Woodhouse"
+
+=> Mr. Knightley, Emma Woodhouse
+#+end_example
+
+Deux entités doivent être détectées : =Mr. Knightley= et =Emma
+Woodhouse=, toutes deux de type =Personne=. D'autres types d'entités
+existent (=Lieux=, =Organisation=...), mais dans le cadre des réseaux
+de personnages nous ne nous intéresserons ici qu'aux =Personnes=.
+
+*** Unification de personnages
+
+Une fois les entités détectées, il faut associer chaque mention d'une
+entité à un personnage unique. Par exemple, en considérant les
+mentions suivantes :
+
+#+begin_example
+Mr. Knightley, Emma, George Knightley, Emma Woodhouse
+#+end_example
+
+On s'attend à grouper les alias des personnages comme suit :
+
+#+begin_example
+{Mr. Knightley, George Knightley}
+{Emma, Emma Woodhouse}
+#+end_example
+
+*** Construction du graphe
+
+Dans le cas d'un graphe de co-occurrences, on souhaite savoir lorsque
+deux personnages apparaissent /proches/ dans le texte, le degré de
+cette proximité étant un paramètre. Si on définit une co-occurrence
+entre deux personnages comme leur apparition dans le texte à une
+distance d'une phrase maximum, l'exemple ci-dessous comporte une
+interaction entre =Mr. Knightley= et =Emma Woodhouse= :
+
+#+begin_example
+"Mr. Knightley, in fact, was one of the few people who could see faults in Emma Woodhouse"
+#+end_example
+
+Pour extraire un graphe de co-occurrence, il s'agit donc de compter le
+nombre de co-occurrences dans le texte complet. Deux personnages
+auront un lien dans le graphe si ils ont au moins une co-occurrence,
+et le poids de ce lien peut-être défini comme étant le nombre de
+co-occurrences entre ces deux personnages.
+
+* Prise en main interactive
+
+** Première extraction
+
+*** Création du pipeline
+
+#+begin_src python
+from renard.pipeline import Pipeline
+from renard.pipeline.tokenization import NLTKTokenizer
+from renard.pipeline.ner import NLTKNamedEntityRecognizer
+from renard.pipeline.character_unification import GraphRulesCharacterUnifier
+from renard.pipeline.graph_extraction import CoOccurrencesGraphExtractor
+
+pipeline = Pipeline(
+    [
+        NLTKTokenizer(),
+        NLTKNamedEntityRecognizer(),
+        GraphRulesCharacterUnifier(),
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, "sentences"))
+    ]
+)
+#+end_src
+
+*** Extraction et affichage du graphe
+
+#+begin_src python
+with open("./Emma.txt") as f:
+    text = f.read()
+out = pipeline(text)
+out.plot_graph()
+#+end_src
+
+Renard permet certes d'afficher le graphe extrait, mais ce n'est pas
+la meilleure manière de faire une visualisation ou d'explorer le
+graphe interactivement ! Le logiciel [[https://gephi.org/][Gephi]] est plus indiqué pour ce
+genre de cas d'usages. Renard permet d'exporter un graphe au format
+Gephi avec la fonction ~export_graph_to_gexf~ :
+
+#+begin_src python
+out.export_graph_to_gexf("./my_graph.gexf")
+#+end_src
+
+Le graphe extrait est un graphe NetworkX accessible via l'attribut
+~characters_graph~ :
+
+#+begin_src python
+print(out.characters_graph)
+print(out.characters_graph.nodes)
+#+end_src
+
+Voir [[https://networkx.org/documentation/stable/tutorial.html][la documentation de NetworkX]] pour plus de détails sur l'usage.
+
+** Ajustement des paramètres
+
+Renard permet d'ajuster plusieurs paramètres du pipeline d'extraction,
+ce qui peut être utile pour améliorer la qualité du graphe extrait.
+
+Dans le graphe précédent, beaucoup de noeuds ne sont pas des
+personnages : il s'agit d'erreurs de détection du pipeline. Une seule
+erreur dans la reconnaissance d'entités nommées peut causer
+l'extraction de l'un de ces noeuds ! Afin de réduire le problème, il
+est possible d'exclure les personnages qui apparaissent peu de fois
+dans l'oeuvre, en supposant qu'il s'agit de bruit :
+
+#+begin_src python
+pipeline = Pipeline(
+    [
+        NLTKTokenizer(),
+        NLTKNamedEntityRecognizer(),
+        # le paramètre "min_appearances" permet de définir le nombre
+        # minimal d'apparitions d'un personnage dans le texte. Si un
+        # personnage apparait moins de fois, il sera filtré !
+        GraphRulesCharacterUnifier(min_appearances=10),
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, "sentences"))
+    ]
+)
+
+out = pipeline(text)
+out.plot_graph()
+#+end_src
+
+Les paramètres des étapes sont consultables dans la [[https://compnet.github.io/Renard/reference.html][référence de
+Renard]].
+
+*** Exploration plus efficiente des paramètres
+
+Si on suit l'exemple ci-dessus, modifier le paramètre
+~min_appearances~ demande de relancer le pipeline en entier. Mais cela
+peut être coûteux en temps de calcul ! La fonction ~rerun_from~ permet
+de relancer le pipeline à partir d'une certaine étape, sans relancer
+le calcul des étapes précédentes :
+
+#+begin_src python
+# 1. On modifie le paramètre "min_appearances" de l'étape
+# "GraphRulesCharacterUnifier"
+pipeline.steps[2].min_appearances = 5
+
+# 2. On relance le pipeline depuis cette étape en utilisant la sortie
+# précédente pour les étapes précédentes
+out = pipeline.rerun_from(out, GraphRulesCharacterUnifier)
+out.plot_graph()
+#+end_src
+
+** Réseaux dynamiques
+
+Voici un exemple permettant d'extraire un graphe dynamique. Celui-ci
+est représenté par une liste de graphes, ici un par chapitre.
+
+#+begin_src python
+# définition du pipeline
+pipeline = Pipeline(
+    [
+        NLTKTokenizer(),
+        NLTKNamedEntityRecognizer(),
+        GraphRulesCharacterUnifier(),
+        CoOccurrencesGraphExtractor(
+            co_occurrences_dist=(3, "sentences"),
+            # Le paramètre "dynamic=True" est passé.
+            dynamic=True,
+            # Chaque bloc du graphe dynamique contiendra 50
+            # interactions
+            dynamic_window=50
+        )
+    ]
+)
+
+# éxécution du pipeline
+out = pipeline(text)
+out.plot_graph()
+#+end_src
+
+Il est possible de transformer un graphe dynamique en graphe dynamique
+cumulatif :
+
+#+begin_src python
+from renard.graph_utils import cumulative_graph
+
+cumulative_graph = cumulative_graph(out.character_graph)
+#+end_src
+
+** Changer la langue du pipeline
+
+La langue du pipeline est par défaut l'anglais. Il est possible de
+changer la langue en passant un [[https://en.wikipedia.org/wiki/ISO_639-3][code ISO 639-3]] au paramètre ~lang~ du
+pipeline.
+
+/note : toutes les étapes du pipeline doivent supporter le langage
+demandé, sinon il sera impossible de l'éxécuter !/
+
+#+begin_src python
+from renard.pipeline.ner import BertNamedEntityRecognizer
+
+Pipeline(
+    [
+        NLTKTokenizer(), 
+        BertNamedEntityRecognizer(),
+        GraphRulesCharacterUnifier(),
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, "sentences"))
+    ],
+    lang="fra"
+)
+#+end_src

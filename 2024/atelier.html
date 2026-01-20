@@ -1,0 +1,673 @@
+?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2024-01-25 Thu 22:00 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Atelier Analyse de Réseaux</title>
+<meta name="author" content="Arthur Amalvy" />
+<meta name="generator" content="Org Mode" />
+<style>
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+</head>
+<body>
+<div id="content" class="content">
+<h1 class="title">Atelier Analyse de Réseaux</h1>
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org698108b">1. Extraction de réseaux de personnages : présentation rapide</a>
+<ul>
+<li><a href="#org2592e13">1.1. Réseaux de personnages</a>
+<ul>
+<li><a href="#org0785bfa">1.1.1. Types d'interactions</a></li>
+<li><a href="#org60971f1">1.1.2. Graphes dynamiques</a></li>
+<li><a href="#org3048585">1.1.3. Analyse</a></li>
+</ul>
+</li>
+<li><a href="#org28e97c7">1.2. Renard</a>
+<ul>
+<li><a href="#org7a4db73">1.2.1. Tokénisation</a></li>
+<li><a href="#orgeecf90b">1.2.2. Reconnaissance d'entités nommées</a></li>
+<li><a href="#org75974ed">1.2.3. Unification de personnages</a></li>
+<li><a href="#org0e045de">1.2.4. Construction du graphe</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#org1ebcee2">2. Prise en main interactive</a>
+<ul>
+<li><a href="#org1f5cf86">2.1. Première extraction</a>
+<ul>
+<li><a href="#orge0ae065">2.1.1. Création du pipeline</a></li>
+<li><a href="#org338d3e3">2.1.2. Extraction et affichage du graphe</a></li>
+</ul>
+</li>
+<li><a href="#orgab11568">2.2. Ajustement des paramètres</a>
+<ul>
+<li><a href="#orgfd363a8">2.2.1. Exploration plus efficiente des paramètres</a></li>
+</ul>
+</li>
+<li><a href="#org7dfcb5f">2.3. Réseaux dynamiques</a></li>
+<li><a href="#orge7a4189">2.4. Changer la langue du pipeline</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+
+
+<div id="outline-container-org698108b" class="outline-2">
+<h2 id="org698108b"><span class="section-number-2">1.</span> Extraction de réseaux de personnages : présentation rapide</h2>
+<div class="outline-text-2" id="text-1">
+</div>
+<div id="outline-container-org2592e13" class="outline-3">
+<h3 id="org2592e13"><span class="section-number-3">1.1.</span> Réseaux de personnages</h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+<a href="./the_hunger_games.pdf">Réseau extrait du livre "The Hunger Games"</a>
+</p>
+
+<p>
+Les réseaux de personnages sont des réseaux où chaque noeud est un
+personnage et chaque lien représente la relation entre deux
+personnages. Ces réseaux sont utiles pour un certain nombre
+d'applications :
+</p>
+
+<ul class="org-ul">
+<li>Ils permettent de visualiser d'un coup d'oeil les relations entre
+les personnages d'une oeuvre littéraire</li>
+<li>Ils peuvent être utilisés comme un outil d'analyse littéraire</li>
+<li>Ils permettent d'encoder un texte long en utilisant un objet
+mathématique, le graphe. Ce graphe peut même être converti en
+vecteur, ce qui permet de l'utiliser en entrée d'algorithmes
+d'apprentissage pour résoudre des tâches en aval (classification,
+recommandation&#x2026;).</li>
+</ul>
+</div>
+
+
+<div id="outline-container-org0785bfa" class="outline-4">
+<h4 id="org0785bfa"><span class="section-number-4">1.1.1.</span> Types d'interactions</h4>
+<div class="outline-text-4" id="text-1-1-1">
+<p>
+Il est possible d'extraire différents types d'interactions entre
+personnages : co-occurrences, actions directes, conversations&#x2026; 
+</p>
+</div>
+</div>
+
+<div id="outline-container-org60971f1" class="outline-4">
+<h4 id="org60971f1"><span class="section-number-4">1.1.2.</span> Graphes dynamiques</h4>
+<div class="outline-text-4" id="text-1-1-2">
+<p>
+Un <i>graphe statique</i> représente une oeuvre entière à lui tout seul. Un
+<i>graphe dynamique</i> est composé d'une série de graphes ordonnés
+temporellement. Chaque graphe représente une partie de l'oeuvre, par
+exemple un chapitre. Il est également possible d'extraire un graphe
+dynamique <i>cumulatif</i> : dans ce cas, chaque graphe incorpore non
+seulement les personnages et interactions de son unité narrative, mais
+également ceux des unités narratives précédentes.
+</p>
+
+
+<div id="org19f96a7" class="figure">
+<p><img src="./dynamic_graph.svg" alt="dynamic_graph.svg" class="org-svg" />
+</p>
+</div>
+</div>
+</div>
+
+<div id="outline-container-org3048585" class="outline-4">
+<h4 id="org3048585"><span class="section-number-4">1.1.3.</span> Analyse</h4>
+<div class="outline-text-4" id="text-1-1-3">
+<p>
+Les réseaux de personnages peuvent être un outil d'analyse littéraire
+intéréssant. Certains auteurs s'intéressent par exemple à la
+centralité des personnages afin de mieux comprendre leurs rôles dans
+une oeuvre.
+</p>
+</div>
+</div>
+</div>
+
+<div id="outline-container-org28e97c7" class="outline-3">
+<h3 id="org28e97c7"><span class="section-number-3">1.2.</span> Renard</h3>
+<div class="outline-text-3" id="text-1-2">
+
+<div id="org785b89e" class="figure">
+<p><img src="./network_extraction_process.png" alt="network_extraction_process.png" />
+</p>
+</div>
+
+<p>
+Extraire un réseau de personnages automatiquement nécéssite de
+résoudre plusieurs tâches de traitement du langage naturel
+successives : tokénisation, reconnaissance d'entités nommées,
+unification de personnages&#x2026;
+</p>
+
+<p>
+Renard est une librairie Python qui permet de créer des pipelines
+personnalisées qui résolvent toutes ces tâches sur des romans afin
+d'extraire un réseau facilement. Voici un exemple de pipeline :
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python">Pipeline(
+    [
+        NLTKTokenizer(),                                                  <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">Tok&#233;nisation</span>
+        NLTKNamedEntityRecognizer(),                                      <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">Reconnaissance d'entit&#233;s nomm&#233;es</span>
+        GraphRulesCharacterUnifier(),                                     <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">Unification de personnages</span>
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, <span style="color: #4E9A06;">"sentences"</span>)) <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">Extraction d'un graphe de co-occurrences</span>
+    ]
+)
+</pre>
+</div>
+</div>
+
+<div id="outline-container-org7a4db73" class="outline-4">
+<h4 id="org7a4db73"><span class="section-number-4">1.2.1.</span> Tokénisation</h4>
+<div class="outline-text-4" id="text-1-2-1">
+<p>
+La tokénisation est la tâche de découpage d'un texte en unités
+discrètes qu'on appelle <i>tokens</i>. Un <i>token</i> peut correspondre à un
+mot ou à une ponctuation, mais différents tokéniseurs peuvent avoir
+des niveaux de découpage différents. Il s'agit souvent d'une des
+premières tâches à appliquer lors du traitement d'un texte.
+</p>
+
+<pre class="example" id="orge86bd26">
+"Emma knows I never flatter her"
+
+=&gt; ["Emma", "knows", "I", "never", "flatter", "her"]
+</pre>
+</div>
+</div>
+
+<div id="outline-container-orgeecf90b" class="outline-4">
+<h4 id="orgeecf90b"><span class="section-number-4">1.2.2.</span> Reconnaissance d'entités nommées</h4>
+<div class="outline-text-4" id="text-1-2-2">
+<p>
+Dans notre cas, la tâche de reconnaissance d'entités nommées consiste
+en la détection dans un texte de noms propres désignant des entités
+ainsi que de leur type. Par exemple, dans le texte suivant :
+</p>
+
+<pre class="example" id="org5c1d127">
+"Mr. Knightley, in fact, was one of the few people who could see faults in Emma Woodhouse"
+
+=&gt; Mr. Knightley, Emma Woodhouse
+</pre>
+
+<p>
+Deux entités doivent être détectées : <code>Mr. Knightley</code> et <code>Emma
+Woodhouse</code>, toutes deux de type <code>Personne</code>. D'autres types d'entités
+existent (<code>Lieux</code>, <code>Organisation</code>&#x2026;), mais dans le cadre des réseaux
+de personnages nous ne nous intéresserons ici qu'aux <code>Personnes</code>.
+</p>
+</div>
+</div>
+
+<div id="outline-container-org75974ed" class="outline-4">
+<h4 id="org75974ed"><span class="section-number-4">1.2.3.</span> Unification de personnages</h4>
+<div class="outline-text-4" id="text-1-2-3">
+<p>
+Une fois les entités détectées, il faut associer chaque mention d'une
+entité à un personnage unique. Par exemple, en considérant les
+mentions suivantes :
+</p>
+
+<pre class="example" id="orgafb270f">
+Mr. Knightley, Emma, George Knightley, Emma Woodhouse
+</pre>
+
+<p>
+On s'attend à grouper les alias des personnages comme suit :
+</p>
+
+<pre class="example" id="orgbc37add">
+{Mr. Knightley, George Knightley}
+{Emma, Emma Woodhouse}
+</pre>
+</div>
+</div>
+
+<div id="outline-container-org0e045de" class="outline-4">
+<h4 id="org0e045de"><span class="section-number-4">1.2.4.</span> Construction du graphe</h4>
+<div class="outline-text-4" id="text-1-2-4">
+<p>
+Dans le cas d'un graphe de co-occurrences, on souhaite savoir lorsque
+deux personnages apparaissent <i>proches</i> dans le texte, le degré de
+cette proximité étant un paramètre. Si on définit une co-occurrence
+entre deux personnages comme leur apparition dans le texte à une
+distance d'une phrase maximum, l'exemple ci-dessous comporte une
+interaction entre <code>Mr. Knightley</code> et <code>Emma Woodhouse</code> :
+</p>
+
+<pre class="example" id="org348b70b">
+"Mr. Knightley, in fact, was one of the few people who could see faults in Emma Woodhouse"
+</pre>
+
+<p>
+Pour extraire un graphe de co-occurrence, il s'agit donc de compter le
+nombre de co-occurrences dans le texte complet. Deux personnages
+auront un lien dans le graphe si ils ont au moins une co-occurrence,
+et le poids de ce lien peut-être défini comme étant le nombre de
+co-occurrences entre ces deux personnages.
+</p>
+</div>
+</div>
+</div>
+</div>
+
+<div id="outline-container-org1ebcee2" class="outline-2">
+<h2 id="org1ebcee2"><span class="section-number-2">2.</span> Prise en main interactive</h2>
+<div class="outline-text-2" id="text-2">
+</div>
+<div id="outline-container-org1f5cf86" class="outline-3">
+<h3 id="org1f5cf86"><span class="section-number-3">2.1.</span> Première extraction</h3>
+<div class="outline-text-3" id="text-2-1">
+</div>
+<div id="outline-container-orge0ae065" class="outline-4">
+<h4 id="orge0ae065"><span class="section-number-4">2.1.1.</span> Création du pipeline</h4>
+<div class="outline-text-4" id="text-2-1-1">
+<div class="org-src-container">
+<pre class="src src-python"><span style="color: #A52A2A; font-weight: bold;">from</span> renard.pipeline <span style="color: #A52A2A; font-weight: bold;">import</span> Pipeline
+<span style="color: #A52A2A; font-weight: bold;">from</span> renard.pipeline.tokenization <span style="color: #A52A2A; font-weight: bold;">import</span> NLTKTokenizer
+<span style="color: #A52A2A; font-weight: bold;">from</span> renard.pipeline.ner <span style="color: #A52A2A; font-weight: bold;">import</span> NLTKNamedEntityRecognizer
+<span style="color: #A52A2A; font-weight: bold;">from</span> renard.pipeline.character_unification <span style="color: #A52A2A; font-weight: bold;">import</span> GraphRulesCharacterUnifier
+<span style="color: #A52A2A; font-weight: bold;">from</span> renard.pipeline.graph_extraction <span style="color: #A52A2A; font-weight: bold;">import</span> CoOccurrencesGraphExtractor
+
+<span style="color: #0084C8; font-weight: bold;">pipeline</span> = Pipeline(
+    [
+        NLTKTokenizer(),
+        NLTKNamedEntityRecognizer(),
+        GraphRulesCharacterUnifier(),
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, <span style="color: #4E9A06;">"sentences"</span>))
+    ]
+)
+</pre>
+</div>
+</div>
+</div>
+
+<div id="outline-container-org338d3e3" class="outline-4">
+<h4 id="org338d3e3"><span class="section-number-4">2.1.2.</span> Extraction et affichage du graphe</h4>
+<div class="outline-text-4" id="text-2-1-2">
+<div class="org-src-container">
+<pre class="src src-python"><span style="color: #A52A2A; font-weight: bold;">with</span> <span style="color: #A020F0;">open</span>(<span style="color: #4E9A06;">"./Emma.txt"</span>) <span style="color: #A52A2A; font-weight: bold;">as</span> f:
+    <span style="color: #0084C8; font-weight: bold;">text</span> = f.read()
+<span style="color: #0084C8; font-weight: bold;">out</span> = pipeline(text)
+out.plot_graph()
+</pre>
+</div>
+
+<p>
+Renard permet certes d'afficher le graphe extrait, mais ce n'est pas
+la meilleure manière de faire une visualisation ou d'explorer le
+graphe interactivement ! Le logiciel <a href="https://gephi.org/">Gephi</a> est plus indiqué pour ce
+genre de cas d'usages. Renard permet d'exporter un graphe au format
+Gephi avec la fonction <code>export_graph_to_gexf</code> :
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python">out.export_graph_to_gexf(<span style="color: #4E9A06;">"./my_graph.gexf"</span>)
+</pre>
+</div>
+
+<p>
+Le graphe extrait est un graphe NetworkX accessible via l'attribut
+<code>characters_graph</code> :
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python"><span style="color: #A020F0;">print</span>(out.characters_graph)
+<span style="color: #A020F0;">print</span>(out.characters_graph.nodes)
+</pre>
+</div>
+
+<p>
+Voir <a href="https://networkx.org/documentation/stable/tutorial.html">la documentation de NetworkX</a> pour plus de détails sur l'usage.
+</p>
+</div>
+</div>
+</div>
+
+<div id="outline-container-orgab11568" class="outline-3">
+<h3 id="orgab11568"><span class="section-number-3">2.2.</span> Ajustement des paramètres</h3>
+<div class="outline-text-3" id="text-2-2">
+<p>
+Renard permet d'ajuster plusieurs paramètres du pipeline d'extraction,
+ce qui peut être utile pour améliorer la qualité du graphe extrait.
+</p>
+
+<p>
+Dans le graphe précédent, beaucoup de noeuds ne sont pas des
+personnages : il s'agit d'erreurs de détection du pipeline. Une seule
+erreur dans la reconnaissance d'entités nommées peut causer
+l'extraction de l'un de ces noeuds ! Afin de réduire le problème, il
+est possible d'exclure les personnages qui apparaissent peu de fois
+dans l'oeuvre, en supposant qu'il s'agit de bruit :
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python"><span style="color: #0084C8; font-weight: bold;">pipeline</span> = Pipeline(
+    [
+        NLTKTokenizer(),
+        NLTKNamedEntityRecognizer(),
+        <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">le param&#232;tre "min_appearances" permet de d&#233;finir le nombre</span>
+        <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">minimal d'apparitions d'un personnage dans le texte. Si un</span>
+        <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">personnage apparait moins de fois, il sera filtr&#233; !</span>
+        GraphRulesCharacterUnifier(min_appearances=10),
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, <span style="color: #4E9A06;">"sentences"</span>))
+    ]
+)
+
+<span style="color: #0084C8; font-weight: bold;">out</span> = pipeline(text)
+out.plot_graph()
+</pre>
+</div>
+
+<p>
+Les paramètres des étapes sont consultables dans la <a href="https://compnet.github.io/Renard/reference.html">référence de
+Renard</a>.
+</p>
+</div>
+
+<div id="outline-container-orgfd363a8" class="outline-4">
+<h4 id="orgfd363a8"><span class="section-number-4">2.2.1.</span> Exploration plus efficiente des paramètres</h4>
+<div class="outline-text-4" id="text-2-2-1">
+<p>
+Si on suit l'exemple ci-dessus, modifier le paramètre
+<code>min_appearances</code> demande de relancer le pipeline en entier. Mais cela
+peut être coûteux en temps de calcul ! La fonction <code>rerun_from</code> permet
+de relancer le pipeline à partir d'une certaine étape, sans relancer
+le calcul des étapes précédentes :
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python"><span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">1. On modifie le param&#232;tre "min_appearances" de l'&#233;tape</span>
+<span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">"GraphRulesCharacterUnifier"</span>
+pipeline.steps[2].min_appearances = 5
+
+<span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">2. On relance le pipeline depuis cette &#233;tape en utilisant la sortie</span>
+<span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">pr&#233;c&#233;dente pour les &#233;tapes pr&#233;c&#233;dentes</span>
+<span style="color: #0084C8; font-weight: bold;">out</span> = pipeline.rerun_from(out, GraphRulesCharacterUnifier)
+out.plot_graph()
+</pre>
+</div>
+</div>
+</div>
+</div>
+
+<div id="outline-container-org7dfcb5f" class="outline-3">
+<h3 id="org7dfcb5f"><span class="section-number-3">2.3.</span> Réseaux dynamiques</h3>
+<div class="outline-text-3" id="text-2-3">
+<p>
+Voici un exemple permettant d'extraire un graphe dynamique. Celui-ci
+est représenté par une liste de graphes, ici un par chapitre.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python"><span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">d&#233;finition du pipeline</span>
+<span style="color: #0084C8; font-weight: bold;">pipeline</span> = Pipeline(
+    [
+        NLTKTokenizer(),
+        NLTKNamedEntityRecognizer(),
+        GraphRulesCharacterUnifier(),
+        CoOccurrencesGraphExtractor(
+            co_occurrences_dist=(3, <span style="color: #4E9A06;">"sentences"</span>),
+            <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">Le param&#232;tre "dynamic=True" est pass&#233;.</span>
+            dynamic=<span style="color: #F5666D;">True</span>,
+            <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">Chaque bloc du graphe dynamique contiendra 50</span>
+            <span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">interactions</span>
+            dynamic_window=50
+        )
+    ]
+)
+
+<span style="color: #204A87; font-style: italic;"># </span><span style="color: #204A87; font-style: italic;">&#233;x&#233;cution du pipeline</span>
+<span style="color: #0084C8; font-weight: bold;">out</span> = pipeline(text)
+out.plot_graph()
+</pre>
+</div>
+
+<p>
+Il est possible de transformer un graphe dynamique en graphe dynamique
+cumulatif :
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python"><span style="color: #A52A2A; font-weight: bold;">from</span> renard.graph_utils <span style="color: #A52A2A; font-weight: bold;">import</span> cumulative_graph
+
+<span style="color: #0084C8; font-weight: bold;">cumulative_graph</span> = cumulative_graph(out.character_graph)
+</pre>
+</div>
+</div>
+</div>
+
+<div id="outline-container-orge7a4189" class="outline-3">
+<h3 id="orge7a4189"><span class="section-number-3">2.4.</span> Changer la langue du pipeline</h3>
+<div class="outline-text-3" id="text-2-4">
+<p>
+La langue du pipeline est par défaut l'anglais. Il est possible de
+changer la langue en passant un <a href="https://en.wikipedia.org/wiki/ISO_639-3">code ISO 639-3</a> au paramètre <code>lang</code> du
+pipeline.
+</p>
+
+<p>
+<i>note : toutes les étapes du pipeline doivent supporter le langage
+demandé, sinon il sera impossible de l'éxécuter !</i>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python">Pipeline(
+    [
+        NLTKTokenizer(), 
+        BertNamedEntityRecognizer(),
+        GraphRulesCharacterUnifier(),
+        CoOccurrencesGraphExtractor(co_occurrences_dist=(3, <span style="color: #4E9A06;">"sentences"</span>))
+    ],
+    lang=<span style="color: #4E9A06;">"fra"</span>
+)
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="date">Date: 26 Janvier 2024</p>
+<p class="author">Author: Arthur Amalvy</p>
+<p class="date">Created: 2024-01-25 Thu 22:00</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

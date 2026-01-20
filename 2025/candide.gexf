@@ -1,0 +1,1889 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-01-09">
+    <creator>NetworkX 3.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="entity_type" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Candide" label="Candide">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cunégonde" label="Cunégonde">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle Cunégonde" label="mademoiselle Cunégonde">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pangloss" label="Pangloss">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Camarade" label="Camarade">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle" label="mademoiselle">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Dieu" label="Dieu">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Dioscoride" label="Dioscoride">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="roi Charles-Édouard" label="roi Charles-Édouard">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="M. le baron" label="M. le baron">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jacques" label="Jacques">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="anabaptiste" label="anabaptiste">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Paquette" label="Paquette">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Christophe Colomb" label="Christophe Colomb">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Colomb" label="Colomb">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Notre-Dame d ’ Atocha" label="Notre-Dame d ’ Atocha">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="monseigneur saint Antoine de Padoue" label="monseigneur saint Antoine de Padoue">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="don Issachar" label="don Issachar">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="signor don Issachar" label="signor don Issachar">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Vestphalien" label="Vestphalien">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Sainte Vierge" label="Sainte Vierge">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Issachar" label="Issachar">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Lucena" label="Lucena">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Chillas" label="Chillas">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Lebrixa" label="Lebrixa">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="révérends" label="révérends">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="jésuites du Paraguai" label="jésuites du Paraguai">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="M. le grand-inquisiteur de Portugal" label="M. le grand-inquisiteur de Portugal">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="pape Urbain X" label="pape Urbain X">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="princesse de Palestrine" label="princesse de Palestrine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Gaïète" label="Gaïète">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Malte" label="Malte">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="madame la princesse de Palestrine" label="madame la princesse de Palestrine">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="sultan Achmet" label="sultan Achmet">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mahomet" label="Mahomet">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Azof" label="Azof">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Genevois" label="Genevois">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Robeck" label="Robeck">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Figueora" label="Figueora">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mascarenes" label="Mascarenes">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Lampourdos" label="Lampourdos">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Souza" label="Souza">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cacambo" label="Cacambo">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Allemand" label="Allemand">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="saint Ignace" label="saint Ignace">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="M. le gouverneur" label="M. le gouverneur">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="révérend" label="révérend">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="père Croust" label="père Croust">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="frère Giroflée" label="frère Giroflée">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="chevalier Raleigh" label="chevalier Raleigh">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="valet Cacambo" label="valet Cacambo">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Martin" label="Martin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="M. Vanderdendur" label="M. Vanderdendur">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Adam" label="Adam">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Buénos-Ayres" label="Buénos-Ayres">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Voltaire" label="Voltaire">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="De Maillet" label="De Maillet">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="reine Élizabeth" label="reine Élizabeth">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle Monime" label="mademoiselle Monime">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Fréron" label="Fréron">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Périgourdin" label="Périgourdin">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="mademoiselle Clairon" label="mademoiselle Clairon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="marquise de Parolignac" label="marquise de Parolignac">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="sieur Gauchat" label="sieur Gauchat">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Gauchat" label="Gauchat">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="archidiacre Trublet" label="archidiacre Trublet">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="M. l ’ abbé" label="M. l ’ abbé">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pococurante" label="Pococurante">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Raphaël" label="Raphaël">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="César" label="César">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Caton" label="Caton">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Homère" label="Homère">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Virgile" label="Virgile">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Énée" label="Énée">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cloanthe" label="Cloanthe">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Achates" label="Achates">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ascanius" label="Ascanius">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Latinus" label="Latinus">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Amata" label="Amata">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Lavinia" label="Lavinia">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Horace" label="Horace">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pupilus" label="Pupilus">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mecenas" label="Mecenas">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cicéron" label="Cicéron">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Rabirius" label="Rabirius">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Cluentius" label="Cluentius">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Sénèque" label="Sénèque">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Milton" label="Milton">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Moïse" label="Moïse">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Lucifer" label="Lucifer">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Platon" label="Platon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="grand-sultan Mahmoud" label="grand-sultan Mahmoud">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ivan" label="Ivan">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Charles-Édouard" label="Charles-Édouard">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Théodore" label="Théodore">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ragotski" label="Ragotski">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Grand-Turc" label="Grand-Turc">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Mascarenès" label="Mascarenès">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="pendre" label="pendre">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Abraham" label="Abraham">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Leibnitz" label="Leibnitz">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="amant" label="amant">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Églon" label="Églon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Aod" label="Aod">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Absalon" label="Absalon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jéroboam" label="Jéroboam">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Baasa" label="Baasa">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Zambri" label="Zambri">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Ochosias" label="Ochosias">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jéhu" label="Jéhu">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Athalie" label="Athalie">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Joïada" label="Joïada">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="rois" label="rois">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Joachim" label="Joachim">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jéchonias" label="Jéchonias">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Sédécias" label="Sédécias">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Crésus" label="Crésus">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Astyage" label="Astyage">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Darius" label="Darius">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Denys de Syracuse" label="Denys de Syracuse">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pyrrhus" label="Pyrrhus">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Persée" label="Persée">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Annibal" label="Annibal">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Jugurtha" label="Jugurtha">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Arioviste" label="Arioviste">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Pompée" label="Pompée">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Néron" label="Néron">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Othon" label="Othon">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Vitellius" label="Vitellius">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Domitien" label="Domitien">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Richard II d ’ Angleterre" label="Richard II d ’ Angleterre">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Édouard II" label="Édouard II">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Henri VI" label="Henri VI">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Marie Stuart" label="Marie Stuart">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+      <node id="Charles Ier" label="Charles Ier">
+        <attvalues>
+          <attvalue for="0" value="PER" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Candide" target="Cunégonde" id="0" weight="321" />
+      <edge source="Candide" target="mademoiselle Cunégonde" id="1" weight="167" />
+      <edge source="Candide" target="Pangloss" id="2" weight="234" />
+      <edge source="Candide" target="Camarade" id="3" weight="7" />
+      <edge source="Candide" target="mademoiselle" id="4" weight="3" />
+      <edge source="Candide" target="Dieu" id="5" weight="52" />
+      <edge source="Candide" target="Dioscoride" id="6" weight="4" />
+      <edge source="Candide" target="roi Charles-Édouard" id="7" weight="25" />
+      <edge source="Candide" target="M. le baron" id="8" weight="9" />
+      <edge source="Candide" target="Jacques" id="9" weight="15" />
+      <edge source="Candide" target="anabaptiste" id="10" weight="9" />
+      <edge source="Candide" target="Paquette" id="11" weight="60" />
+      <edge source="Candide" target="Christophe Colomb" id="12" weight="3" />
+      <edge source="Candide" target="Colomb" id="13" weight="3" />
+      <edge source="Candide" target="Notre-Dame d ’ Atocha" id="14" weight="4" />
+      <edge source="Candide" target="monseigneur saint Antoine de Padoue" id="15" weight="8" />
+      <edge source="Candide" target="don Issachar" id="16" weight="10" />
+      <edge source="Candide" target="Vestphalien" id="17" weight="1" />
+      <edge source="Candide" target="Sainte Vierge" id="18" weight="1" />
+      <edge source="Candide" target="Issachar" id="19" weight="5" />
+      <edge source="Candide" target="Lucena" id="20" weight="4" />
+      <edge source="Candide" target="Chillas" id="21" weight="4" />
+      <edge source="Candide" target="Lebrixa" id="22" weight="4" />
+      <edge source="Candide" target="révérends" id="23" weight="5" />
+      <edge source="Candide" target="jésuites du Paraguai" id="24" weight="5" />
+      <edge source="Candide" target="M. le grand-inquisiteur de Portugal" id="25" weight="5" />
+      <edge source="Candide" target="Figueora" id="26" weight="9" />
+      <edge source="Candide" target="Mascarenes" id="27" weight="7" />
+      <edge source="Candide" target="Lampourdos" id="28" weight="9" />
+      <edge source="Candide" target="Souza" id="29" weight="9" />
+      <edge source="Candide" target="Cacambo" id="30" weight="215" />
+      <edge source="Candide" target="Allemand" id="31" weight="4" />
+      <edge source="Candide" target="saint Ignace" id="32" weight="3" />
+      <edge source="Candide" target="M. le gouverneur" id="33" weight="4" />
+      <edge source="Candide" target="révérend" id="34" weight="1" />
+      <edge source="Candide" target="père Croust" id="35" weight="1" />
+      <edge source="Candide" target="frère Giroflée" id="36" weight="36" />
+      <edge source="Candide" target="chevalier Raleigh" id="37" weight="1" />
+      <edge source="Candide" target="valet Cacambo" id="38" weight="7" />
+      <edge source="Candide" target="Martin" id="39" weight="430" />
+      <edge source="Candide" target="M. Vanderdendur" id="40" weight="9" />
+      <edge source="Candide" target="Buénos-Ayres" id="41" weight="5" />
+      <edge source="Candide" target="Voltaire" id="42" weight="4" />
+      <edge source="Candide" target="De Maillet" id="43" weight="13" />
+      <edge source="Candide" target="reine Élizabeth" id="44" weight="5" />
+      <edge source="Candide" target="mademoiselle Monime" id="45" weight="4" />
+      <edge source="Candide" target="Fréron" id="46" weight="5" />
+      <edge source="Candide" target="Périgourdin" id="47" weight="5" />
+      <edge source="Candide" target="mademoiselle Clairon" id="48" weight="9" />
+      <edge source="Candide" target="marquise de Parolignac" id="49" weight="7" />
+      <edge source="Candide" target="sieur Gauchat" id="50" weight="5" />
+      <edge source="Candide" target="Gauchat" id="51" weight="4" />
+      <edge source="Candide" target="archidiacre Trublet" id="52" weight="4" />
+      <edge source="Candide" target="M. l ’ abbé" id="53" weight="6" />
+      <edge source="Candide" target="Pococurante" id="54" weight="38" />
+      <edge source="Candide" target="Raphaël" id="55" weight="4" />
+      <edge source="Candide" target="César" id="56" weight="7" />
+      <edge source="Candide" target="Caton" id="57" weight="3" />
+      <edge source="Candide" target="Homère" id="58" weight="5" />
+      <edge source="Candide" target="Virgile" id="59" weight="3" />
+      <edge source="Candide" target="Énée" id="60" weight="2" />
+      <edge source="Candide" target="Cloanthe" id="61" weight="2" />
+      <edge source="Candide" target="Achates" id="62" weight="2" />
+      <edge source="Candide" target="Ascanius" id="63" weight="2" />
+      <edge source="Candide" target="Latinus" id="64" weight="2" />
+      <edge source="Candide" target="Amata" id="65" weight="2" />
+      <edge source="Candide" target="Lavinia" id="66" weight="2" />
+      <edge source="Candide" target="Horace" id="67" weight="3" />
+      <edge source="Candide" target="Pupilus" id="68" weight="3" />
+      <edge source="Candide" target="Mecenas" id="69" weight="4" />
+      <edge source="Candide" target="Cicéron" id="70" weight="2" />
+      <edge source="Candide" target="Rabirius" id="71" weight="3" />
+      <edge source="Candide" target="Cluentius" id="72" weight="3" />
+      <edge source="Candide" target="Sénèque" id="73" weight="2" />
+      <edge source="Candide" target="Milton" id="74" weight="3" />
+      <edge source="Candide" target="Moïse" id="75" weight="1" />
+      <edge source="Candide" target="Lucifer" id="76" weight="1" />
+      <edge source="Candide" target="Platon" id="77" weight="4" />
+      <edge source="Candide" target="sultan Achmet" id="78" weight="29" />
+      <edge source="Candide" target="grand-sultan Mahmoud" id="79" weight="3" />
+      <edge source="Candide" target="Ivan" id="80" weight="2" />
+      <edge source="Candide" target="Charles-Édouard" id="81" weight="2" />
+      <edge source="Candide" target="Théodore" id="82" weight="2" />
+      <edge source="Candide" target="Ragotski" id="83" weight="1" />
+      <edge source="Candide" target="Grand-Turc" id="84" weight="1" />
+      <edge source="Candide" target="Mascarenès" id="85" weight="2" />
+      <edge source="Candide" target="pendre" id="86" weight="2" />
+      <edge source="Candide" target="Abraham" id="87" weight="3" />
+      <edge source="Candide" target="Leibnitz" id="88" weight="4" />
+      <edge source="Candide" target="amant" id="89" weight="8" />
+      <edge source="Candide" target="Églon" id="90" weight="4" />
+      <edge source="Candide" target="Aod" id="91" weight="4" />
+      <edge source="Candide" target="Absalon" id="92" weight="4" />
+      <edge source="Candide" target="Jéroboam" id="93" weight="4" />
+      <edge source="Candide" target="Baasa" id="94" weight="4" />
+      <edge source="Candide" target="Zambri" id="95" weight="4" />
+      <edge source="Candide" target="Ochosias" id="96" weight="4" />
+      <edge source="Candide" target="Jéhu" id="97" weight="4" />
+      <edge source="Candide" target="Athalie" id="98" weight="4" />
+      <edge source="Candide" target="Joïada" id="99" weight="4" />
+      <edge source="Candide" target="rois" id="100" weight="4" />
+      <edge source="Candide" target="Joachim" id="101" weight="4" />
+      <edge source="Candide" target="Jéchonias" id="102" weight="4" />
+      <edge source="Candide" target="Sédécias" id="103" weight="4" />
+      <edge source="Candide" target="Crésus" id="104" weight="4" />
+      <edge source="Candide" target="Astyage" id="105" weight="4" />
+      <edge source="Candide" target="Darius" id="106" weight="4" />
+      <edge source="Candide" target="Denys de Syracuse" id="107" weight="4" />
+      <edge source="Candide" target="Pyrrhus" id="108" weight="4" />
+      <edge source="Candide" target="Persée" id="109" weight="4" />
+      <edge source="Candide" target="Annibal" id="110" weight="4" />
+      <edge source="Candide" target="Jugurtha" id="111" weight="4" />
+      <edge source="Candide" target="Arioviste" id="112" weight="4" />
+      <edge source="Candide" target="Pompée" id="113" weight="4" />
+      <edge source="Candide" target="Néron" id="114" weight="4" />
+      <edge source="Candide" target="Othon" id="115" weight="4" />
+      <edge source="Candide" target="Vitellius" id="116" weight="4" />
+      <edge source="Candide" target="Domitien" id="117" weight="4" />
+      <edge source="Candide" target="Richard II d ’ Angleterre" id="118" weight="8" />
+      <edge source="Candide" target="Édouard II" id="119" weight="4" />
+      <edge source="Candide" target="Henri VI" id="120" weight="12" />
+      <edge source="Candide" target="Marie Stuart" id="121" weight="4" />
+      <edge source="Candide" target="Charles Ier" id="122" weight="4" />
+      <edge source="Cunégonde" target="mademoiselle Cunégonde" id="123" weight="44" />
+      <edge source="Cunégonde" target="Pangloss" id="124" weight="61" />
+      <edge source="Cunégonde" target="Camarade" id="125" weight="2" />
+      <edge source="Cunégonde" target="Vestphalien" id="126" weight="1" />
+      <edge source="Cunégonde" target="Sainte Vierge" id="127" weight="1" />
+      <edge source="Cunégonde" target="Issachar" id="128" weight="5" />
+      <edge source="Cunégonde" target="Dieu" id="129" weight="9" />
+      <edge source="Cunégonde" target="Lucena" id="130" weight="3" />
+      <edge source="Cunégonde" target="Chillas" id="131" weight="3" />
+      <edge source="Cunégonde" target="Lebrixa" id="132" weight="3" />
+      <edge source="Cunégonde" target="révérends" id="133" weight="2" />
+      <edge source="Cunégonde" target="jésuites du Paraguai" id="134" weight="2" />
+      <edge source="Cunégonde" target="M. le grand-inquisiteur de Portugal" id="135" weight="2" />
+      <edge source="Cunégonde" target="don Issachar" id="136" weight="8" />
+      <edge source="Cunégonde" target="Figueora" id="137" weight="8" />
+      <edge source="Cunégonde" target="Mascarenes" id="138" weight="5" />
+      <edge source="Cunégonde" target="Lampourdos" id="139" weight="8" />
+      <edge source="Cunégonde" target="Souza" id="140" weight="8" />
+      <edge source="Cunégonde" target="M. le baron" id="141" weight="4" />
+      <edge source="Cunégonde" target="Cacambo" id="142" weight="58" />
+      <edge source="Cunégonde" target="Jacques" id="143" weight="1" />
+      <edge source="Cunégonde" target="M. le gouverneur" id="144" weight="1" />
+      <edge source="Cunégonde" target="Martin" id="145" weight="80" />
+      <edge source="Cunégonde" target="Buénos-Ayres" id="146" weight="1" />
+      <edge source="Cunégonde" target="marquise de Parolignac" id="147" weight="1" />
+      <edge source="Cunégonde" target="sieur Gauchat" id="148" weight="1" />
+      <edge source="Cunégonde" target="Gauchat" id="149" weight="1" />
+      <edge source="Cunégonde" target="archidiacre Trublet" id="150" weight="1" />
+      <edge source="Cunégonde" target="M. l ’ abbé" id="151" weight="1" />
+      <edge source="Cunégonde" target="Paquette" id="152" weight="10" />
+      <edge source="Cunégonde" target="frère Giroflée" id="153" weight="6" />
+      <edge source="Cunégonde" target="valet Cacambo" id="154" weight="1" />
+      <edge source="Cunégonde" target="roi Charles-Édouard" id="155" weight="4" />
+      <edge source="Cunégonde" target="sultan Achmet" id="156" weight="8" />
+      <edge source="Cunégonde" target="Ragotski" id="157" weight="1" />
+      <edge source="Cunégonde" target="Grand-Turc" id="158" weight="1" />
+      <edge source="Cunégonde" target="Mascarenès" id="159" weight="3" />
+      <edge source="Cunégonde" target="pendre" id="160" weight="1" />
+      <edge source="Cunégonde" target="Leibnitz" id="161" weight="3" />
+      <edge source="Cunégonde" target="De Maillet" id="162" weight="4" />
+      <edge source="Cunégonde" target="amant" id="163" weight="4" />
+      <edge source="mademoiselle Cunégonde" target="Pangloss" id="164" weight="19" />
+      <edge source="mademoiselle Cunégonde" target="M. le baron" id="165" weight="3" />
+      <edge source="mademoiselle Cunégonde" target="Notre-Dame d ’ Atocha" id="166" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="monseigneur saint Antoine de Padoue" id="167" weight="2" />
+      <edge source="mademoiselle Cunégonde" target="Lucena" id="168" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Chillas" id="169" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Lebrixa" id="170" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="révérends" id="171" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="jésuites du Paraguai" id="172" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="M. le grand-inquisiteur de Portugal" id="173" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Dieu" id="174" weight="4" />
+      <edge source="mademoiselle Cunégonde" target="don Issachar" id="175" weight="3" />
+      <edge source="mademoiselle Cunégonde" target="Figueora" id="176" weight="3" />
+      <edge source="mademoiselle Cunégonde" target="Mascarenes" id="177" weight="2" />
+      <edge source="mademoiselle Cunégonde" target="Lampourdos" id="178" weight="3" />
+      <edge source="mademoiselle Cunégonde" target="Souza" id="179" weight="3" />
+      <edge source="mademoiselle Cunégonde" target="saint Ignace" id="180" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="M. le gouverneur" id="181" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Cacambo" id="182" weight="31" />
+      <edge source="mademoiselle Cunégonde" target="frère Giroflée" id="183" weight="4" />
+      <edge source="mademoiselle Cunégonde" target="valet Cacambo" id="184" weight="3" />
+      <edge source="mademoiselle Cunégonde" target="Martin" id="185" weight="32" />
+      <edge source="mademoiselle Cunégonde" target="Buénos-Ayres" id="186" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="reine Élizabeth" id="187" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Fréron" id="188" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Périgourdin" id="189" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="mademoiselle Clairon" id="190" weight="2" />
+      <edge source="mademoiselle Cunégonde" target="marquise de Parolignac" id="191" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="M. l ’ abbé" id="192" weight="2" />
+      <edge source="mademoiselle Cunégonde" target="Platon" id="193" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Paquette" id="194" weight="2" />
+      <edge source="mademoiselle Cunégonde" target="Ragotski" id="195" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Grand-Turc" id="196" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="Mascarenès" id="197" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="roi Charles-Édouard" id="198" weight="1" />
+      <edge source="mademoiselle Cunégonde" target="sultan Achmet" id="199" weight="2" />
+      <edge source="mademoiselle Cunégonde" target="pendre" id="200" weight="1" />
+      <edge source="Pangloss" target="Camarade" id="201" weight="1" />
+      <edge source="Pangloss" target="mademoiselle" id="202" weight="1" />
+      <edge source="Pangloss" target="Jacques" id="203" weight="16" />
+      <edge source="Pangloss" target="anabaptiste" id="204" weight="12" />
+      <edge source="Pangloss" target="Paquette" id="205" weight="16" />
+      <edge source="Pangloss" target="Christophe Colomb" id="206" weight="1" />
+      <edge source="Pangloss" target="Colomb" id="207" weight="2" />
+      <edge source="Pangloss" target="Dieu" id="208" weight="12" />
+      <edge source="Pangloss" target="don Issachar" id="209" weight="5" />
+      <edge source="Pangloss" target="Lucena" id="210" weight="1" />
+      <edge source="Pangloss" target="Chillas" id="211" weight="1" />
+      <edge source="Pangloss" target="Lebrixa" id="212" weight="1" />
+      <edge source="Pangloss" target="révérends" id="213" weight="1" />
+      <edge source="Pangloss" target="jésuites du Paraguai" id="214" weight="1" />
+      <edge source="Pangloss" target="M. le grand-inquisiteur de Portugal" id="215" weight="1" />
+      <edge source="Pangloss" target="Figueora" id="216" weight="1" />
+      <edge source="Pangloss" target="Mascarenes" id="217" weight="1" />
+      <edge source="Pangloss" target="Lampourdos" id="218" weight="1" />
+      <edge source="Pangloss" target="Souza" id="219" weight="1" />
+      <edge source="Pangloss" target="Cacambo" id="220" weight="46" />
+      <edge source="Pangloss" target="Martin" id="221" weight="55" />
+      <edge source="Pangloss" target="sultan Achmet" id="222" weight="10" />
+      <edge source="Pangloss" target="roi Charles-Édouard" id="223" weight="11" />
+      <edge source="Pangloss" target="frère Giroflée" id="224" weight="13" />
+      <edge source="Pangloss" target="pendre" id="225" weight="3" />
+      <edge source="Pangloss" target="Abraham" id="226" weight="2" />
+      <edge source="Pangloss" target="M. le baron" id="227" weight="3" />
+      <edge source="Pangloss" target="Leibnitz" id="228" weight="3" />
+      <edge source="Pangloss" target="De Maillet" id="229" weight="3" />
+      <edge source="Pangloss" target="amant" id="230" weight="2" />
+      <edge source="Pangloss" target="Églon" id="231" weight="4" />
+      <edge source="Pangloss" target="Aod" id="232" weight="4" />
+      <edge source="Pangloss" target="Absalon" id="233" weight="4" />
+      <edge source="Pangloss" target="Jéroboam" id="234" weight="4" />
+      <edge source="Pangloss" target="Baasa" id="235" weight="4" />
+      <edge source="Pangloss" target="Zambri" id="236" weight="4" />
+      <edge source="Pangloss" target="Ochosias" id="237" weight="4" />
+      <edge source="Pangloss" target="Jéhu" id="238" weight="4" />
+      <edge source="Pangloss" target="Athalie" id="239" weight="4" />
+      <edge source="Pangloss" target="Joïada" id="240" weight="4" />
+      <edge source="Pangloss" target="rois" id="241" weight="4" />
+      <edge source="Pangloss" target="Joachim" id="242" weight="4" />
+      <edge source="Pangloss" target="Jéchonias" id="243" weight="4" />
+      <edge source="Pangloss" target="Sédécias" id="244" weight="4" />
+      <edge source="Pangloss" target="Crésus" id="245" weight="4" />
+      <edge source="Pangloss" target="Astyage" id="246" weight="4" />
+      <edge source="Pangloss" target="Darius" id="247" weight="4" />
+      <edge source="Pangloss" target="Denys de Syracuse" id="248" weight="4" />
+      <edge source="Pangloss" target="Pyrrhus" id="249" weight="4" />
+      <edge source="Pangloss" target="Persée" id="250" weight="4" />
+      <edge source="Pangloss" target="Annibal" id="251" weight="4" />
+      <edge source="Pangloss" target="Jugurtha" id="252" weight="4" />
+      <edge source="Pangloss" target="Arioviste" id="253" weight="4" />
+      <edge source="Pangloss" target="César" id="254" weight="4" />
+      <edge source="Pangloss" target="Pompée" id="255" weight="4" />
+      <edge source="Pangloss" target="Néron" id="256" weight="4" />
+      <edge source="Pangloss" target="Othon" id="257" weight="4" />
+      <edge source="Pangloss" target="Vitellius" id="258" weight="4" />
+      <edge source="Pangloss" target="Domitien" id="259" weight="4" />
+      <edge source="Pangloss" target="Richard II d ’ Angleterre" id="260" weight="8" />
+      <edge source="Pangloss" target="Édouard II" id="261" weight="4" />
+      <edge source="Pangloss" target="Henri VI" id="262" weight="12" />
+      <edge source="Pangloss" target="Marie Stuart" id="263" weight="4" />
+      <edge source="Pangloss" target="Charles Ier" id="264" weight="4" />
+      <edge source="Camarade" target="mademoiselle" id="265" weight="1" />
+      <edge source="Dieu" target="Dioscoride" id="266" weight="1" />
+      <edge source="Dieu" target="roi Charles-Édouard" id="267" weight="2" />
+      <edge source="Dieu" target="anabaptiste" id="268" weight="1" />
+      <edge source="Dieu" target="Jacques" id="269" weight="2" />
+      <edge source="Dieu" target="don Issachar" id="270" weight="1" />
+      <edge source="Dieu" target="M. le grand-inquisiteur de Portugal" id="271" weight="1" />
+      <edge source="Dieu" target="Cacambo" id="272" weight="20" />
+      <edge source="Dieu" target="saint Ignace" id="273" weight="1" />
+      <edge source="Dieu" target="M. le gouverneur" id="274" weight="1" />
+      <edge source="Dieu" target="M. Vanderdendur" id="275" weight="2" />
+      <edge source="Dieu" target="Martin" id="276" weight="12" />
+      <edge source="Dieu" target="Paquette" id="277" weight="3" />
+      <edge source="Dieu" target="frère Giroflée" id="278" weight="3" />
+      <edge source="Dieu" target="sultan Achmet" id="279" weight="4" />
+      <edge source="Dieu" target="grand-sultan Mahmoud" id="280" weight="1" />
+      <edge source="Dieu" target="Ivan" id="281" weight="1" />
+      <edge source="Dieu" target="Charles-Édouard" id="282" weight="1" />
+      <edge source="Dioscoride" target="roi Charles-Édouard" id="283" weight="1" />
+      <edge source="roi Charles-Édouard" target="Pococurante" id="284" weight="3" />
+      <edge source="roi Charles-Édouard" target="Virgile" id="285" weight="1" />
+      <edge source="roi Charles-Édouard" target="Énée" id="286" weight="1" />
+      <edge source="roi Charles-Édouard" target="Cloanthe" id="287" weight="1" />
+      <edge source="roi Charles-Édouard" target="Achates" id="288" weight="1" />
+      <edge source="roi Charles-Édouard" target="Ascanius" id="289" weight="1" />
+      <edge source="roi Charles-Édouard" target="Latinus" id="290" weight="1" />
+      <edge source="roi Charles-Édouard" target="Amata" id="291" weight="1" />
+      <edge source="roi Charles-Édouard" target="Lavinia" id="292" weight="1" />
+      <edge source="roi Charles-Édouard" target="Horace" id="293" weight="1" />
+      <edge source="roi Charles-Édouard" target="Pupilus" id="294" weight="1" />
+      <edge source="roi Charles-Édouard" target="Mecenas" id="295" weight="1" />
+      <edge source="roi Charles-Édouard" target="Martin" id="296" weight="13" />
+      <edge source="roi Charles-Édouard" target="Cacambo" id="297" weight="2" />
+      <edge source="roi Charles-Édouard" target="sultan Achmet" id="298" weight="14" />
+      <edge source="roi Charles-Édouard" target="grand-sultan Mahmoud" id="299" weight="1" />
+      <edge source="roi Charles-Édouard" target="Ivan" id="300" weight="1" />
+      <edge source="roi Charles-Édouard" target="Charles-Édouard" id="301" weight="1" />
+      <edge source="roi Charles-Édouard" target="Théodore" id="302" weight="1" />
+      <edge source="roi Charles-Édouard" target="frère Giroflée" id="303" weight="1" />
+      <edge source="roi Charles-Édouard" target="Églon" id="304" weight="2" />
+      <edge source="roi Charles-Édouard" target="Aod" id="305" weight="2" />
+      <edge source="roi Charles-Édouard" target="Absalon" id="306" weight="2" />
+      <edge source="roi Charles-Édouard" target="Jéroboam" id="307" weight="2" />
+      <edge source="roi Charles-Édouard" target="Baasa" id="308" weight="2" />
+      <edge source="roi Charles-Édouard" target="Zambri" id="309" weight="2" />
+      <edge source="roi Charles-Édouard" target="Ochosias" id="310" weight="2" />
+      <edge source="roi Charles-Édouard" target="Jéhu" id="311" weight="2" />
+      <edge source="roi Charles-Édouard" target="Athalie" id="312" weight="2" />
+      <edge source="roi Charles-Édouard" target="Joïada" id="313" weight="2" />
+      <edge source="roi Charles-Édouard" target="rois" id="314" weight="2" />
+      <edge source="roi Charles-Édouard" target="Joachim" id="315" weight="2" />
+      <edge source="roi Charles-Édouard" target="Jéchonias" id="316" weight="2" />
+      <edge source="roi Charles-Édouard" target="Sédécias" id="317" weight="2" />
+      <edge source="roi Charles-Édouard" target="Crésus" id="318" weight="2" />
+      <edge source="roi Charles-Édouard" target="Astyage" id="319" weight="2" />
+      <edge source="roi Charles-Édouard" target="Darius" id="320" weight="2" />
+      <edge source="roi Charles-Édouard" target="Denys de Syracuse" id="321" weight="2" />
+      <edge source="roi Charles-Édouard" target="Pyrrhus" id="322" weight="2" />
+      <edge source="roi Charles-Édouard" target="Persée" id="323" weight="2" />
+      <edge source="roi Charles-Édouard" target="Annibal" id="324" weight="2" />
+      <edge source="roi Charles-Édouard" target="Jugurtha" id="325" weight="2" />
+      <edge source="roi Charles-Édouard" target="Arioviste" id="326" weight="2" />
+      <edge source="roi Charles-Édouard" target="César" id="327" weight="2" />
+      <edge source="roi Charles-Édouard" target="Pompée" id="328" weight="2" />
+      <edge source="roi Charles-Édouard" target="Néron" id="329" weight="2" />
+      <edge source="roi Charles-Édouard" target="Othon" id="330" weight="2" />
+      <edge source="roi Charles-Édouard" target="Vitellius" id="331" weight="2" />
+      <edge source="roi Charles-Édouard" target="Domitien" id="332" weight="2" />
+      <edge source="roi Charles-Édouard" target="Richard II d ’ Angleterre" id="333" weight="4" />
+      <edge source="roi Charles-Édouard" target="Édouard II" id="334" weight="2" />
+      <edge source="roi Charles-Édouard" target="Henri VI" id="335" weight="6" />
+      <edge source="roi Charles-Édouard" target="Marie Stuart" id="336" weight="2" />
+      <edge source="roi Charles-Édouard" target="Charles Ier" id="337" weight="2" />
+      <edge source="M. le baron" target="don Issachar" id="338" weight="1" />
+      <edge source="M. le baron" target="Figueora" id="339" weight="1" />
+      <edge source="M. le baron" target="Mascarenes" id="340" weight="1" />
+      <edge source="M. le baron" target="Lampourdos" id="341" weight="1" />
+      <edge source="M. le baron" target="Souza" id="342" weight="1" />
+      <edge source="M. le baron" target="Leibnitz" id="343" weight="1" />
+      <edge source="Jacques" target="anabaptiste" id="344" weight="6" />
+      <edge source="Jacques" target="Colomb" id="345" weight="1" />
+      <edge source="Jacques" target="Cacambo" id="346" weight="3" />
+      <edge source="anabaptiste" target="Colomb" id="347" weight="1" />
+      <edge source="Paquette" target="Christophe Colomb" id="348" weight="2" />
+      <edge source="Paquette" target="Colomb" id="349" weight="1" />
+      <edge source="Paquette" target="Martin" id="350" weight="32" />
+      <edge source="Paquette" target="Cacambo" id="351" weight="9" />
+      <edge source="Paquette" target="frère Giroflée" id="352" weight="23" />
+      <edge source="Christophe Colomb" target="Colomb" id="353" weight="1" />
+      <edge source="Notre-Dame d ’ Atocha" target="monseigneur saint Antoine de Padoue" id="354" weight="2" />
+      <edge source="don Issachar" target="Figueora" id="355" weight="3" />
+      <edge source="don Issachar" target="Mascarenes" id="356" weight="2" />
+      <edge source="don Issachar" target="Lampourdos" id="357" weight="3" />
+      <edge source="don Issachar" target="Souza" id="358" weight="3" />
+      <edge source="don Issachar" target="Cacambo" id="359" weight="2" />
+      <edge source="don Issachar" target="Ragotski" id="360" weight="1" />
+      <edge source="don Issachar" target="Grand-Turc" id="361" weight="1" />
+      <edge source="don Issachar" target="Mascarenès" id="362" weight="1" />
+      <edge source="Vestphalien" target="Sainte Vierge" id="363" weight="1" />
+      <edge source="Lucena" target="Chillas" id="364" weight="1" />
+      <edge source="Lucena" target="Lebrixa" id="365" weight="1" />
+      <edge source="Lucena" target="révérends" id="366" weight="1" />
+      <edge source="Lucena" target="jésuites du Paraguai" id="367" weight="1" />
+      <edge source="Lucena" target="M. le grand-inquisiteur de Portugal" id="368" weight="1" />
+      <edge source="Chillas" target="Lebrixa" id="369" weight="1" />
+      <edge source="Chillas" target="révérends" id="370" weight="1" />
+      <edge source="Chillas" target="jésuites du Paraguai" id="371" weight="1" />
+      <edge source="Chillas" target="M. le grand-inquisiteur de Portugal" id="372" weight="1" />
+      <edge source="Lebrixa" target="révérends" id="373" weight="1" />
+      <edge source="Lebrixa" target="jésuites du Paraguai" id="374" weight="1" />
+      <edge source="Lebrixa" target="M. le grand-inquisiteur de Portugal" id="375" weight="1" />
+      <edge source="révérends" target="jésuites du Paraguai" id="376" weight="1" />
+      <edge source="révérends" target="M. le grand-inquisiteur de Portugal" id="377" weight="1" />
+      <edge source="jésuites du Paraguai" target="M. le grand-inquisiteur de Portugal" id="378" weight="1" />
+      <edge source="pape Urbain X" target="princesse de Palestrine" id="379" weight="1" />
+      <edge source="Malte" target="madame la princesse de Palestrine" id="380" weight="1" />
+      <edge source="Malte" target="sultan Achmet" id="381" weight="1" />
+      <edge source="madame la princesse de Palestrine" target="sultan Achmet" id="382" weight="1" />
+      <edge source="sultan Achmet" target="Martin" id="383" weight="23" />
+      <edge source="sultan Achmet" target="Cacambo" id="384" weight="7" />
+      <edge source="sultan Achmet" target="grand-sultan Mahmoud" id="385" weight="4" />
+      <edge source="sultan Achmet" target="Ivan" id="386" weight="4" />
+      <edge source="sultan Achmet" target="Charles-Édouard" id="387" weight="4" />
+      <edge source="sultan Achmet" target="frère Giroflée" id="388" weight="2" />
+      <edge source="sultan Achmet" target="Églon" id="389" weight="1" />
+      <edge source="sultan Achmet" target="Aod" id="390" weight="1" />
+      <edge source="sultan Achmet" target="Absalon" id="391" weight="1" />
+      <edge source="sultan Achmet" target="Jéroboam" id="392" weight="1" />
+      <edge source="sultan Achmet" target="Baasa" id="393" weight="1" />
+      <edge source="sultan Achmet" target="Zambri" id="394" weight="1" />
+      <edge source="sultan Achmet" target="Ochosias" id="395" weight="1" />
+      <edge source="sultan Achmet" target="Jéhu" id="396" weight="1" />
+      <edge source="sultan Achmet" target="Athalie" id="397" weight="1" />
+      <edge source="sultan Achmet" target="Joïada" id="398" weight="1" />
+      <edge source="sultan Achmet" target="rois" id="399" weight="1" />
+      <edge source="sultan Achmet" target="Joachim" id="400" weight="1" />
+      <edge source="sultan Achmet" target="Jéchonias" id="401" weight="1" />
+      <edge source="sultan Achmet" target="Sédécias" id="402" weight="1" />
+      <edge source="sultan Achmet" target="Crésus" id="403" weight="1" />
+      <edge source="sultan Achmet" target="Astyage" id="404" weight="1" />
+      <edge source="sultan Achmet" target="Darius" id="405" weight="1" />
+      <edge source="sultan Achmet" target="Denys de Syracuse" id="406" weight="1" />
+      <edge source="sultan Achmet" target="Pyrrhus" id="407" weight="1" />
+      <edge source="sultan Achmet" target="Persée" id="408" weight="1" />
+      <edge source="sultan Achmet" target="Annibal" id="409" weight="1" />
+      <edge source="sultan Achmet" target="Jugurtha" id="410" weight="1" />
+      <edge source="sultan Achmet" target="Arioviste" id="411" weight="1" />
+      <edge source="sultan Achmet" target="César" id="412" weight="1" />
+      <edge source="sultan Achmet" target="Pompée" id="413" weight="1" />
+      <edge source="sultan Achmet" target="Néron" id="414" weight="1" />
+      <edge source="sultan Achmet" target="Othon" id="415" weight="1" />
+      <edge source="sultan Achmet" target="Vitellius" id="416" weight="1" />
+      <edge source="sultan Achmet" target="Domitien" id="417" weight="1" />
+      <edge source="sultan Achmet" target="Richard II d ’ Angleterre" id="418" weight="2" />
+      <edge source="sultan Achmet" target="Édouard II" id="419" weight="1" />
+      <edge source="sultan Achmet" target="Henri VI" id="420" weight="3" />
+      <edge source="sultan Achmet" target="Marie Stuart" id="421" weight="1" />
+      <edge source="sultan Achmet" target="Charles Ier" id="422" weight="1" />
+      <edge source="Genevois" target="Robeck" id="423" weight="1" />
+      <edge source="Figueora" target="Mascarenes" id="424" weight="2" />
+      <edge source="Figueora" target="Lampourdos" id="425" weight="3" />
+      <edge source="Figueora" target="Souza" id="426" weight="3" />
+      <edge source="Figueora" target="Cacambo" id="427" weight="2" />
+      <edge source="Figueora" target="Ragotski" id="428" weight="1" />
+      <edge source="Figueora" target="Grand-Turc" id="429" weight="1" />
+      <edge source="Figueora" target="Mascarenès" id="430" weight="1" />
+      <edge source="Mascarenes" target="Lampourdos" id="431" weight="2" />
+      <edge source="Mascarenes" target="Souza" id="432" weight="2" />
+      <edge source="Lampourdos" target="Souza" id="433" weight="3" />
+      <edge source="Lampourdos" target="Cacambo" id="434" weight="2" />
+      <edge source="Lampourdos" target="Ragotski" id="435" weight="1" />
+      <edge source="Lampourdos" target="Grand-Turc" id="436" weight="1" />
+      <edge source="Lampourdos" target="Mascarenès" id="437" weight="1" />
+      <edge source="Souza" target="Cacambo" id="438" weight="2" />
+      <edge source="Souza" target="Ragotski" id="439" weight="1" />
+      <edge source="Souza" target="Grand-Turc" id="440" weight="1" />
+      <edge source="Souza" target="Mascarenès" id="441" weight="1" />
+      <edge source="Cacambo" target="Allemand" id="442" weight="2" />
+      <edge source="Cacambo" target="frère Giroflée" id="443" weight="11" />
+      <edge source="Cacambo" target="chevalier Raleigh" id="444" weight="1" />
+      <edge source="Cacambo" target="valet Cacambo" id="445" weight="3" />
+      <edge source="Cacambo" target="Martin" id="446" weight="50" />
+      <edge source="Cacambo" target="Buénos-Ayres" id="447" weight="3" />
+      <edge source="Cacambo" target="M. Vanderdendur" id="448" weight="3" />
+      <edge source="Cacambo" target="grand-sultan Mahmoud" id="449" weight="1" />
+      <edge source="Cacambo" target="Ivan" id="450" weight="1" />
+      <edge source="Cacambo" target="Charles-Édouard" id="451" weight="1" />
+      <edge source="Cacambo" target="Ragotski" id="452" weight="2" />
+      <edge source="Cacambo" target="Grand-Turc" id="453" weight="2" />
+      <edge source="Cacambo" target="Mascarenès" id="454" weight="2" />
+      <edge source="Cacambo" target="pendre" id="455" weight="2" />
+      <edge source="Cacambo" target="Abraham" id="456" weight="2" />
+      <edge source="Cacambo" target="Leibnitz" id="457" weight="1" />
+      <edge source="Cacambo" target="De Maillet" id="458" weight="1" />
+      <edge source="Cacambo" target="amant" id="459" weight="1" />
+      <edge source="saint Ignace" target="M. le gouverneur" id="460" weight="1" />
+      <edge source="révérend" target="père Croust" id="461" weight="1" />
+      <edge source="frère Giroflée" target="Martin" id="462" weight="23" />
+      <edge source="frère Giroflée" target="pendre" id="463" weight="1" />
+      <edge source="valet Cacambo" target="Martin" id="464" weight="5" />
+      <edge source="Martin" target="Voltaire" id="465" weight="3" />
+      <edge source="Martin" target="De Maillet" id="466" weight="4" />
+      <edge source="Martin" target="reine Élizabeth" id="467" weight="2" />
+      <edge source="Martin" target="mademoiselle Monime" id="468" weight="2" />
+      <edge source="Martin" target="Fréron" id="469" weight="1" />
+      <edge source="Martin" target="Périgourdin" id="470" weight="1" />
+      <edge source="Martin" target="mademoiselle Clairon" id="471" weight="2" />
+      <edge source="Martin" target="marquise de Parolignac" id="472" weight="2" />
+      <edge source="Martin" target="sieur Gauchat" id="473" weight="2" />
+      <edge source="Martin" target="Gauchat" id="474" weight="1" />
+      <edge source="Martin" target="archidiacre Trublet" id="475" weight="1" />
+      <edge source="Martin" target="Pococurante" id="476" weight="20" />
+      <edge source="Martin" target="Raphaël" id="477" weight="1" />
+      <edge source="Martin" target="César" id="478" weight="4" />
+      <edge source="Martin" target="Caton" id="479" weight="1" />
+      <edge source="Martin" target="Homère" id="480" weight="3" />
+      <edge source="Martin" target="Horace" id="481" weight="1" />
+      <edge source="Martin" target="Pupilus" id="482" weight="1" />
+      <edge source="Martin" target="Mecenas" id="483" weight="1" />
+      <edge source="Martin" target="Cicéron" id="484" weight="2" />
+      <edge source="Martin" target="Rabirius" id="485" weight="2" />
+      <edge source="Martin" target="Cluentius" id="486" weight="2" />
+      <edge source="Martin" target="Sénèque" id="487" weight="2" />
+      <edge source="Martin" target="Milton" id="488" weight="3" />
+      <edge source="Martin" target="Platon" id="489" weight="4" />
+      <edge source="Martin" target="grand-sultan Mahmoud" id="490" weight="2" />
+      <edge source="Martin" target="Ivan" id="491" weight="2" />
+      <edge source="Martin" target="Charles-Édouard" id="492" weight="2" />
+      <edge source="Martin" target="Abraham" id="493" weight="1" />
+      <edge source="Martin" target="Leibnitz" id="494" weight="1" />
+      <edge source="Martin" target="amant" id="495" weight="1" />
+      <edge source="Martin" target="Églon" id="496" weight="3" />
+      <edge source="Martin" target="Aod" id="497" weight="3" />
+      <edge source="Martin" target="Absalon" id="498" weight="3" />
+      <edge source="Martin" target="Jéroboam" id="499" weight="3" />
+      <edge source="Martin" target="Baasa" id="500" weight="3" />
+      <edge source="Martin" target="Zambri" id="501" weight="3" />
+      <edge source="Martin" target="Ochosias" id="502" weight="3" />
+      <edge source="Martin" target="Jéhu" id="503" weight="3" />
+      <edge source="Martin" target="Athalie" id="504" weight="3" />
+      <edge source="Martin" target="Joïada" id="505" weight="3" />
+      <edge source="Martin" target="rois" id="506" weight="3" />
+      <edge source="Martin" target="Joachim" id="507" weight="3" />
+      <edge source="Martin" target="Jéchonias" id="508" weight="3" />
+      <edge source="Martin" target="Sédécias" id="509" weight="3" />
+      <edge source="Martin" target="Crésus" id="510" weight="3" />
+      <edge source="Martin" target="Astyage" id="511" weight="3" />
+      <edge source="Martin" target="Darius" id="512" weight="3" />
+      <edge source="Martin" target="Denys de Syracuse" id="513" weight="3" />
+      <edge source="Martin" target="Pyrrhus" id="514" weight="3" />
+      <edge source="Martin" target="Persée" id="515" weight="3" />
+      <edge source="Martin" target="Annibal" id="516" weight="3" />
+      <edge source="Martin" target="Jugurtha" id="517" weight="3" />
+      <edge source="Martin" target="Arioviste" id="518" weight="3" />
+      <edge source="Martin" target="Pompée" id="519" weight="3" />
+      <edge source="Martin" target="Néron" id="520" weight="3" />
+      <edge source="Martin" target="Othon" id="521" weight="3" />
+      <edge source="Martin" target="Vitellius" id="522" weight="3" />
+      <edge source="Martin" target="Domitien" id="523" weight="3" />
+      <edge source="Martin" target="Richard II d ’ Angleterre" id="524" weight="6" />
+      <edge source="Martin" target="Édouard II" id="525" weight="3" />
+      <edge source="Martin" target="Henri VI" id="526" weight="9" />
+      <edge source="Martin" target="Marie Stuart" id="527" weight="3" />
+      <edge source="Martin" target="Charles Ier" id="528" weight="3" />
+      <edge source="Voltaire" target="De Maillet" id="529" weight="1" />
+      <edge source="De Maillet" target="Leibnitz" id="530" weight="1" />
+      <edge source="De Maillet" target="amant" id="531" weight="1" />
+      <edge source="Fréron" target="Périgourdin" id="532" weight="1" />
+      <edge source="Fréron" target="mademoiselle Clairon" id="533" weight="2" />
+      <edge source="Périgourdin" target="mademoiselle Clairon" id="534" weight="2" />
+      <edge source="mademoiselle Clairon" target="marquise de Parolignac" id="535" weight="2" />
+      <edge source="marquise de Parolignac" target="sieur Gauchat" id="536" weight="2" />
+      <edge source="marquise de Parolignac" target="Gauchat" id="537" weight="1" />
+      <edge source="marquise de Parolignac" target="archidiacre Trublet" id="538" weight="1" />
+      <edge source="sieur Gauchat" target="Gauchat" id="539" weight="1" />
+      <edge source="sieur Gauchat" target="archidiacre Trublet" id="540" weight="1" />
+      <edge source="Gauchat" target="archidiacre Trublet" id="541" weight="1" />
+      <edge source="Pococurante" target="Raphaël" id="542" weight="3" />
+      <edge source="Pococurante" target="César" id="543" weight="2" />
+      <edge source="Pococurante" target="Caton" id="544" weight="2" />
+      <edge source="Pococurante" target="Homère" id="545" weight="1" />
+      <edge source="Pococurante" target="Virgile" id="546" weight="3" />
+      <edge source="Pococurante" target="Énée" id="547" weight="3" />
+      <edge source="Pococurante" target="Cloanthe" id="548" weight="3" />
+      <edge source="Pococurante" target="Achates" id="549" weight="3" />
+      <edge source="Pococurante" target="Ascanius" id="550" weight="3" />
+      <edge source="Pococurante" target="Latinus" id="551" weight="3" />
+      <edge source="Pococurante" target="Amata" id="552" weight="3" />
+      <edge source="Pococurante" target="Lavinia" id="553" weight="3" />
+      <edge source="Pococurante" target="Horace" id="554" weight="4" />
+      <edge source="Pococurante" target="Pupilus" id="555" weight="3" />
+      <edge source="Pococurante" target="Mecenas" id="556" weight="3" />
+      <edge source="Pococurante" target="Cicéron" id="557" weight="1" />
+      <edge source="Pococurante" target="Rabirius" id="558" weight="2" />
+      <edge source="Pococurante" target="Cluentius" id="559" weight="2" />
+      <edge source="Pococurante" target="Sénèque" id="560" weight="2" />
+      <edge source="Pococurante" target="Milton" id="561" weight="2" />
+      <edge source="Pococurante" target="Moïse" id="562" weight="2" />
+      <edge source="Pococurante" target="Lucifer" id="563" weight="1" />
+      <edge source="César" target="Caton" id="564" weight="1" />
+      <edge source="César" target="Homère" id="565" weight="1" />
+      <edge source="César" target="Églon" id="566" weight="1" />
+      <edge source="César" target="Aod" id="567" weight="1" />
+      <edge source="César" target="Absalon" id="568" weight="1" />
+      <edge source="César" target="Jéroboam" id="569" weight="1" />
+      <edge source="César" target="Baasa" id="570" weight="1" />
+      <edge source="César" target="Zambri" id="571" weight="1" />
+      <edge source="César" target="Ochosias" id="572" weight="1" />
+      <edge source="César" target="Jéhu" id="573" weight="1" />
+      <edge source="César" target="Athalie" id="574" weight="1" />
+      <edge source="César" target="Joïada" id="575" weight="1" />
+      <edge source="César" target="rois" id="576" weight="1" />
+      <edge source="César" target="Joachim" id="577" weight="1" />
+      <edge source="César" target="Jéchonias" id="578" weight="1" />
+      <edge source="César" target="Sédécias" id="579" weight="1" />
+      <edge source="César" target="Crésus" id="580" weight="1" />
+      <edge source="César" target="Astyage" id="581" weight="1" />
+      <edge source="César" target="Darius" id="582" weight="1" />
+      <edge source="César" target="Denys de Syracuse" id="583" weight="1" />
+      <edge source="César" target="Pyrrhus" id="584" weight="1" />
+      <edge source="César" target="Persée" id="585" weight="1" />
+      <edge source="César" target="Annibal" id="586" weight="1" />
+      <edge source="César" target="Jugurtha" id="587" weight="1" />
+      <edge source="César" target="Arioviste" id="588" weight="1" />
+      <edge source="César" target="Pompée" id="589" weight="1" />
+      <edge source="César" target="Néron" id="590" weight="1" />
+      <edge source="César" target="Othon" id="591" weight="1" />
+      <edge source="César" target="Vitellius" id="592" weight="1" />
+      <edge source="César" target="Domitien" id="593" weight="1" />
+      <edge source="César" target="Richard II d ’ Angleterre" id="594" weight="2" />
+      <edge source="César" target="Édouard II" id="595" weight="1" />
+      <edge source="César" target="Henri VI" id="596" weight="3" />
+      <edge source="César" target="Marie Stuart" id="597" weight="1" />
+      <edge source="César" target="Charles Ier" id="598" weight="1" />
+      <edge source="Caton" target="Homère" id="599" weight="1" />
+      <edge source="Homère" target="Virgile" id="600" weight="1" />
+      <edge source="Homère" target="Milton" id="601" weight="1" />
+      <edge source="Virgile" target="Énée" id="602" weight="1" />
+      <edge source="Virgile" target="Cloanthe" id="603" weight="1" />
+      <edge source="Virgile" target="Achates" id="604" weight="1" />
+      <edge source="Virgile" target="Ascanius" id="605" weight="1" />
+      <edge source="Virgile" target="Latinus" id="606" weight="1" />
+      <edge source="Virgile" target="Amata" id="607" weight="1" />
+      <edge source="Virgile" target="Lavinia" id="608" weight="1" />
+      <edge source="Virgile" target="Horace" id="609" weight="1" />
+      <edge source="Virgile" target="Pupilus" id="610" weight="1" />
+      <edge source="Énée" target="Cloanthe" id="611" weight="1" />
+      <edge source="Énée" target="Achates" id="612" weight="1" />
+      <edge source="Énée" target="Ascanius" id="613" weight="1" />
+      <edge source="Énée" target="Latinus" id="614" weight="1" />
+      <edge source="Énée" target="Amata" id="615" weight="1" />
+      <edge source="Énée" target="Lavinia" id="616" weight="1" />
+      <edge source="Énée" target="Horace" id="617" weight="1" />
+      <edge source="Énée" target="Pupilus" id="618" weight="1" />
+      <edge source="Énée" target="Mecenas" id="619" weight="1" />
+      <edge source="Cloanthe" target="Achates" id="620" weight="1" />
+      <edge source="Cloanthe" target="Ascanius" id="621" weight="1" />
+      <edge source="Cloanthe" target="Latinus" id="622" weight="1" />
+      <edge source="Cloanthe" target="Amata" id="623" weight="1" />
+      <edge source="Cloanthe" target="Lavinia" id="624" weight="1" />
+      <edge source="Cloanthe" target="Horace" id="625" weight="1" />
+      <edge source="Cloanthe" target="Pupilus" id="626" weight="1" />
+      <edge source="Cloanthe" target="Mecenas" id="627" weight="1" />
+      <edge source="Achates" target="Ascanius" id="628" weight="1" />
+      <edge source="Achates" target="Latinus" id="629" weight="1" />
+      <edge source="Achates" target="Amata" id="630" weight="1" />
+      <edge source="Achates" target="Lavinia" id="631" weight="1" />
+      <edge source="Achates" target="Horace" id="632" weight="1" />
+      <edge source="Achates" target="Pupilus" id="633" weight="1" />
+      <edge source="Achates" target="Mecenas" id="634" weight="1" />
+      <edge source="Ascanius" target="Latinus" id="635" weight="1" />
+      <edge source="Ascanius" target="Amata" id="636" weight="1" />
+      <edge source="Ascanius" target="Lavinia" id="637" weight="1" />
+      <edge source="Ascanius" target="Horace" id="638" weight="1" />
+      <edge source="Ascanius" target="Pupilus" id="639" weight="1" />
+      <edge source="Ascanius" target="Mecenas" id="640" weight="1" />
+      <edge source="Latinus" target="Amata" id="641" weight="1" />
+      <edge source="Latinus" target="Lavinia" id="642" weight="1" />
+      <edge source="Latinus" target="Horace" id="643" weight="1" />
+      <edge source="Latinus" target="Pupilus" id="644" weight="1" />
+      <edge source="Latinus" target="Mecenas" id="645" weight="1" />
+      <edge source="Amata" target="Lavinia" id="646" weight="1" />
+      <edge source="Amata" target="Horace" id="647" weight="1" />
+      <edge source="Amata" target="Pupilus" id="648" weight="1" />
+      <edge source="Amata" target="Mecenas" id="649" weight="1" />
+      <edge source="Lavinia" target="Horace" id="650" weight="1" />
+      <edge source="Lavinia" target="Pupilus" id="651" weight="1" />
+      <edge source="Lavinia" target="Mecenas" id="652" weight="1" />
+      <edge source="Horace" target="Pupilus" id="653" weight="1" />
+      <edge source="Horace" target="Mecenas" id="654" weight="1" />
+      <edge source="Pupilus" target="Mecenas" id="655" weight="1" />
+      <edge source="Mecenas" target="Cicéron" id="656" weight="1" />
+      <edge source="Cicéron" target="Rabirius" id="657" weight="1" />
+      <edge source="Cicéron" target="Cluentius" id="658" weight="1" />
+      <edge source="Rabirius" target="Cluentius" id="659" weight="1" />
+      <edge source="Sénèque" target="Milton" id="660" weight="1" />
+      <edge source="Milton" target="Moïse" id="661" weight="1" />
+      <edge source="Milton" target="Lucifer" id="662" weight="1" />
+      <edge source="Moïse" target="Lucifer" id="663" weight="1" />
+      <edge source="grand-sultan Mahmoud" target="Ivan" id="664" weight="1" />
+      <edge source="grand-sultan Mahmoud" target="Charles-Édouard" id="665" weight="1" />
+      <edge source="Ivan" target="Charles-Édouard" id="666" weight="1" />
+      <edge source="Ragotski" target="Grand-Turc" id="667" weight="1" />
+      <edge source="Ragotski" target="Mascarenès" id="668" weight="1" />
+      <edge source="Grand-Turc" target="Mascarenès" id="669" weight="1" />
+      <edge source="Leibnitz" target="amant" id="670" weight="1" />
+      <edge source="Églon" target="Aod" id="671" weight="1" />
+      <edge source="Églon" target="Absalon" id="672" weight="1" />
+      <edge source="Églon" target="Jéroboam" id="673" weight="1" />
+      <edge source="Églon" target="Baasa" id="674" weight="1" />
+      <edge source="Églon" target="Zambri" id="675" weight="1" />
+      <edge source="Églon" target="Ochosias" id="676" weight="1" />
+      <edge source="Églon" target="Jéhu" id="677" weight="1" />
+      <edge source="Églon" target="Athalie" id="678" weight="1" />
+      <edge source="Églon" target="Joïada" id="679" weight="1" />
+      <edge source="Églon" target="rois" id="680" weight="1" />
+      <edge source="Églon" target="Joachim" id="681" weight="1" />
+      <edge source="Églon" target="Jéchonias" id="682" weight="1" />
+      <edge source="Églon" target="Sédécias" id="683" weight="1" />
+      <edge source="Églon" target="Crésus" id="684" weight="1" />
+      <edge source="Églon" target="Astyage" id="685" weight="1" />
+      <edge source="Églon" target="Darius" id="686" weight="1" />
+      <edge source="Églon" target="Denys de Syracuse" id="687" weight="1" />
+      <edge source="Églon" target="Pyrrhus" id="688" weight="1" />
+      <edge source="Églon" target="Persée" id="689" weight="1" />
+      <edge source="Églon" target="Annibal" id="690" weight="1" />
+      <edge source="Églon" target="Jugurtha" id="691" weight="1" />
+      <edge source="Églon" target="Arioviste" id="692" weight="1" />
+      <edge source="Églon" target="Pompée" id="693" weight="1" />
+      <edge source="Églon" target="Néron" id="694" weight="1" />
+      <edge source="Églon" target="Othon" id="695" weight="1" />
+      <edge source="Églon" target="Vitellius" id="696" weight="1" />
+      <edge source="Églon" target="Domitien" id="697" weight="1" />
+      <edge source="Églon" target="Richard II d ’ Angleterre" id="698" weight="2" />
+      <edge source="Églon" target="Édouard II" id="699" weight="1" />
+      <edge source="Églon" target="Henri VI" id="700" weight="3" />
+      <edge source="Églon" target="Marie Stuart" id="701" weight="1" />
+      <edge source="Églon" target="Charles Ier" id="702" weight="1" />
+      <edge source="Aod" target="Absalon" id="703" weight="1" />
+      <edge source="Aod" target="Jéroboam" id="704" weight="1" />
+      <edge source="Aod" target="Baasa" id="705" weight="1" />
+      <edge source="Aod" target="Zambri" id="706" weight="1" />
+      <edge source="Aod" target="Ochosias" id="707" weight="1" />
+      <edge source="Aod" target="Jéhu" id="708" weight="1" />
+      <edge source="Aod" target="Athalie" id="709" weight="1" />
+      <edge source="Aod" target="Joïada" id="710" weight="1" />
+      <edge source="Aod" target="rois" id="711" weight="1" />
+      <edge source="Aod" target="Joachim" id="712" weight="1" />
+      <edge source="Aod" target="Jéchonias" id="713" weight="1" />
+      <edge source="Aod" target="Sédécias" id="714" weight="1" />
+      <edge source="Aod" target="Crésus" id="715" weight="1" />
+      <edge source="Aod" target="Astyage" id="716" weight="1" />
+      <edge source="Aod" target="Darius" id="717" weight="1" />
+      <edge source="Aod" target="Denys de Syracuse" id="718" weight="1" />
+      <edge source="Aod" target="Pyrrhus" id="719" weight="1" />
+      <edge source="Aod" target="Persée" id="720" weight="1" />
+      <edge source="Aod" target="Annibal" id="721" weight="1" />
+      <edge source="Aod" target="Jugurtha" id="722" weight="1" />
+      <edge source="Aod" target="Arioviste" id="723" weight="1" />
+      <edge source="Aod" target="Pompée" id="724" weight="1" />
+      <edge source="Aod" target="Néron" id="725" weight="1" />
+      <edge source="Aod" target="Othon" id="726" weight="1" />
+      <edge source="Aod" target="Vitellius" id="727" weight="1" />
+      <edge source="Aod" target="Domitien" id="728" weight="1" />
+      <edge source="Aod" target="Richard II d ’ Angleterre" id="729" weight="2" />
+      <edge source="Aod" target="Édouard II" id="730" weight="1" />
+      <edge source="Aod" target="Henri VI" id="731" weight="3" />
+      <edge source="Aod" target="Marie Stuart" id="732" weight="1" />
+      <edge source="Aod" target="Charles Ier" id="733" weight="1" />
+      <edge source="Absalon" target="Jéroboam" id="734" weight="1" />
+      <edge source="Absalon" target="Baasa" id="735" weight="1" />
+      <edge source="Absalon" target="Zambri" id="736" weight="1" />
+      <edge source="Absalon" target="Ochosias" id="737" weight="1" />
+      <edge source="Absalon" target="Jéhu" id="738" weight="1" />
+      <edge source="Absalon" target="Athalie" id="739" weight="1" />
+      <edge source="Absalon" target="Joïada" id="740" weight="1" />
+      <edge source="Absalon" target="rois" id="741" weight="1" />
+      <edge source="Absalon" target="Joachim" id="742" weight="1" />
+      <edge source="Absalon" target="Jéchonias" id="743" weight="1" />
+      <edge source="Absalon" target="Sédécias" id="744" weight="1" />
+      <edge source="Absalon" target="Crésus" id="745" weight="1" />
+      <edge source="Absalon" target="Astyage" id="746" weight="1" />
+      <edge source="Absalon" target="Darius" id="747" weight="1" />
+      <edge source="Absalon" target="Denys de Syracuse" id="748" weight="1" />
+      <edge source="Absalon" target="Pyrrhus" id="749" weight="1" />
+      <edge source="Absalon" target="Persée" id="750" weight="1" />
+      <edge source="Absalon" target="Annibal" id="751" weight="1" />
+      <edge source="Absalon" target="Jugurtha" id="752" weight="1" />
+      <edge source="Absalon" target="Arioviste" id="753" weight="1" />
+      <edge source="Absalon" target="Pompée" id="754" weight="1" />
+      <edge source="Absalon" target="Néron" id="755" weight="1" />
+      <edge source="Absalon" target="Othon" id="756" weight="1" />
+      <edge source="Absalon" target="Vitellius" id="757" weight="1" />
+      <edge source="Absalon" target="Domitien" id="758" weight="1" />
+      <edge source="Absalon" target="Richard II d ’ Angleterre" id="759" weight="2" />
+      <edge source="Absalon" target="Édouard II" id="760" weight="1" />
+      <edge source="Absalon" target="Henri VI" id="761" weight="3" />
+      <edge source="Absalon" target="Marie Stuart" id="762" weight="1" />
+      <edge source="Absalon" target="Charles Ier" id="763" weight="1" />
+      <edge source="Jéroboam" target="Baasa" id="764" weight="1" />
+      <edge source="Jéroboam" target="Zambri" id="765" weight="1" />
+      <edge source="Jéroboam" target="Ochosias" id="766" weight="1" />
+      <edge source="Jéroboam" target="Jéhu" id="767" weight="1" />
+      <edge source="Jéroboam" target="Athalie" id="768" weight="1" />
+      <edge source="Jéroboam" target="Joïada" id="769" weight="1" />
+      <edge source="Jéroboam" target="rois" id="770" weight="1" />
+      <edge source="Jéroboam" target="Joachim" id="771" weight="1" />
+      <edge source="Jéroboam" target="Jéchonias" id="772" weight="1" />
+      <edge source="Jéroboam" target="Sédécias" id="773" weight="1" />
+      <edge source="Jéroboam" target="Crésus" id="774" weight="1" />
+      <edge source="Jéroboam" target="Astyage" id="775" weight="1" />
+      <edge source="Jéroboam" target="Darius" id="776" weight="1" />
+      <edge source="Jéroboam" target="Denys de Syracuse" id="777" weight="1" />
+      <edge source="Jéroboam" target="Pyrrhus" id="778" weight="1" />
+      <edge source="Jéroboam" target="Persée" id="779" weight="1" />
+      <edge source="Jéroboam" target="Annibal" id="780" weight="1" />
+      <edge source="Jéroboam" target="Jugurtha" id="781" weight="1" />
+      <edge source="Jéroboam" target="Arioviste" id="782" weight="1" />
+      <edge source="Jéroboam" target="Pompée" id="783" weight="1" />
+      <edge source="Jéroboam" target="Néron" id="784" weight="1" />
+      <edge source="Jéroboam" target="Othon" id="785" weight="1" />
+      <edge source="Jéroboam" target="Vitellius" id="786" weight="1" />
+      <edge source="Jéroboam" target="Domitien" id="787" weight="1" />
+      <edge source="Jéroboam" target="Richard II d ’ Angleterre" id="788" weight="2" />
+      <edge source="Jéroboam" target="Édouard II" id="789" weight="1" />
+      <edge source="Jéroboam" target="Henri VI" id="790" weight="3" />
+      <edge source="Jéroboam" target="Marie Stuart" id="791" weight="1" />
+      <edge source="Jéroboam" target="Charles Ier" id="792" weight="1" />
+      <edge source="Baasa" target="Zambri" id="793" weight="1" />
+      <edge source="Baasa" target="Ochosias" id="794" weight="1" />
+      <edge source="Baasa" target="Jéhu" id="795" weight="1" />
+      <edge source="Baasa" target="Athalie" id="796" weight="1" />
+      <edge source="Baasa" target="Joïada" id="797" weight="1" />
+      <edge source="Baasa" target="rois" id="798" weight="1" />
+      <edge source="Baasa" target="Joachim" id="799" weight="1" />
+      <edge source="Baasa" target="Jéchonias" id="800" weight="1" />
+      <edge source="Baasa" target="Sédécias" id="801" weight="1" />
+      <edge source="Baasa" target="Crésus" id="802" weight="1" />
+      <edge source="Baasa" target="Astyage" id="803" weight="1" />
+      <edge source="Baasa" target="Darius" id="804" weight="1" />
+      <edge source="Baasa" target="Denys de Syracuse" id="805" weight="1" />
+      <edge source="Baasa" target="Pyrrhus" id="806" weight="1" />
+      <edge source="Baasa" target="Persée" id="807" weight="1" />
+      <edge source="Baasa" target="Annibal" id="808" weight="1" />
+      <edge source="Baasa" target="Jugurtha" id="809" weight="1" />
+      <edge source="Baasa" target="Arioviste" id="810" weight="1" />
+      <edge source="Baasa" target="Pompée" id="811" weight="1" />
+      <edge source="Baasa" target="Néron" id="812" weight="1" />
+      <edge source="Baasa" target="Othon" id="813" weight="1" />
+      <edge source="Baasa" target="Vitellius" id="814" weight="1" />
+      <edge source="Baasa" target="Domitien" id="815" weight="1" />
+      <edge source="Baasa" target="Richard II d ’ Angleterre" id="816" weight="2" />
+      <edge source="Baasa" target="Édouard II" id="817" weight="1" />
+      <edge source="Baasa" target="Henri VI" id="818" weight="3" />
+      <edge source="Baasa" target="Marie Stuart" id="819" weight="1" />
+      <edge source="Baasa" target="Charles Ier" id="820" weight="1" />
+      <edge source="Zambri" target="Ochosias" id="821" weight="1" />
+      <edge source="Zambri" target="Jéhu" id="822" weight="1" />
+      <edge source="Zambri" target="Athalie" id="823" weight="1" />
+      <edge source="Zambri" target="Joïada" id="824" weight="1" />
+      <edge source="Zambri" target="rois" id="825" weight="1" />
+      <edge source="Zambri" target="Joachim" id="826" weight="1" />
+      <edge source="Zambri" target="Jéchonias" id="827" weight="1" />
+      <edge source="Zambri" target="Sédécias" id="828" weight="1" />
+      <edge source="Zambri" target="Crésus" id="829" weight="1" />
+      <edge source="Zambri" target="Astyage" id="830" weight="1" />
+      <edge source="Zambri" target="Darius" id="831" weight="1" />
+      <edge source="Zambri" target="Denys de Syracuse" id="832" weight="1" />
+      <edge source="Zambri" target="Pyrrhus" id="833" weight="1" />
+      <edge source="Zambri" target="Persée" id="834" weight="1" />
+      <edge source="Zambri" target="Annibal" id="835" weight="1" />
+      <edge source="Zambri" target="Jugurtha" id="836" weight="1" />
+      <edge source="Zambri" target="Arioviste" id="837" weight="1" />
+      <edge source="Zambri" target="Pompée" id="838" weight="1" />
+      <edge source="Zambri" target="Néron" id="839" weight="1" />
+      <edge source="Zambri" target="Othon" id="840" weight="1" />
+      <edge source="Zambri" target="Vitellius" id="841" weight="1" />
+      <edge source="Zambri" target="Domitien" id="842" weight="1" />
+      <edge source="Zambri" target="Richard II d ’ Angleterre" id="843" weight="2" />
+      <edge source="Zambri" target="Édouard II" id="844" weight="1" />
+      <edge source="Zambri" target="Henri VI" id="845" weight="3" />
+      <edge source="Zambri" target="Marie Stuart" id="846" weight="1" />
+      <edge source="Zambri" target="Charles Ier" id="847" weight="1" />
+      <edge source="Ochosias" target="Jéhu" id="848" weight="1" />
+      <edge source="Ochosias" target="Athalie" id="849" weight="1" />
+      <edge source="Ochosias" target="Joïada" id="850" weight="1" />
+      <edge source="Ochosias" target="rois" id="851" weight="1" />
+      <edge source="Ochosias" target="Joachim" id="852" weight="1" />
+      <edge source="Ochosias" target="Jéchonias" id="853" weight="1" />
+      <edge source="Ochosias" target="Sédécias" id="854" weight="1" />
+      <edge source="Ochosias" target="Crésus" id="855" weight="1" />
+      <edge source="Ochosias" target="Astyage" id="856" weight="1" />
+      <edge source="Ochosias" target="Darius" id="857" weight="1" />
+      <edge source="Ochosias" target="Denys de Syracuse" id="858" weight="1" />
+      <edge source="Ochosias" target="Pyrrhus" id="859" weight="1" />
+      <edge source="Ochosias" target="Persée" id="860" weight="1" />
+      <edge source="Ochosias" target="Annibal" id="861" weight="1" />
+      <edge source="Ochosias" target="Jugurtha" id="862" weight="1" />
+      <edge source="Ochosias" target="Arioviste" id="863" weight="1" />
+      <edge source="Ochosias" target="Pompée" id="864" weight="1" />
+      <edge source="Ochosias" target="Néron" id="865" weight="1" />
+      <edge source="Ochosias" target="Othon" id="866" weight="1" />
+      <edge source="Ochosias" target="Vitellius" id="867" weight="1" />
+      <edge source="Ochosias" target="Domitien" id="868" weight="1" />
+      <edge source="Ochosias" target="Richard II d ’ Angleterre" id="869" weight="2" />
+      <edge source="Ochosias" target="Édouard II" id="870" weight="1" />
+      <edge source="Ochosias" target="Henri VI" id="871" weight="3" />
+      <edge source="Ochosias" target="Marie Stuart" id="872" weight="1" />
+      <edge source="Ochosias" target="Charles Ier" id="873" weight="1" />
+      <edge source="Jéhu" target="Athalie" id="874" weight="1" />
+      <edge source="Jéhu" target="Joïada" id="875" weight="1" />
+      <edge source="Jéhu" target="rois" id="876" weight="1" />
+      <edge source="Jéhu" target="Joachim" id="877" weight="1" />
+      <edge source="Jéhu" target="Jéchonias" id="878" weight="1" />
+      <edge source="Jéhu" target="Sédécias" id="879" weight="1" />
+      <edge source="Jéhu" target="Crésus" id="880" weight="1" />
+      <edge source="Jéhu" target="Astyage" id="881" weight="1" />
+      <edge source="Jéhu" target="Darius" id="882" weight="1" />
+      <edge source="Jéhu" target="Denys de Syracuse" id="883" weight="1" />
+      <edge source="Jéhu" target="Pyrrhus" id="884" weight="1" />
+      <edge source="Jéhu" target="Persée" id="885" weight="1" />
+      <edge source="Jéhu" target="Annibal" id="886" weight="1" />
+      <edge source="Jéhu" target="Jugurtha" id="887" weight="1" />
+      <edge source="Jéhu" target="Arioviste" id="888" weight="1" />
+      <edge source="Jéhu" target="Pompée" id="889" weight="1" />
+      <edge source="Jéhu" target="Néron" id="890" weight="1" />
+      <edge source="Jéhu" target="Othon" id="891" weight="1" />
+      <edge source="Jéhu" target="Vitellius" id="892" weight="1" />
+      <edge source="Jéhu" target="Domitien" id="893" weight="1" />
+      <edge source="Jéhu" target="Richard II d ’ Angleterre" id="894" weight="2" />
+      <edge source="Jéhu" target="Édouard II" id="895" weight="1" />
+      <edge source="Jéhu" target="Henri VI" id="896" weight="3" />
+      <edge source="Jéhu" target="Marie Stuart" id="897" weight="1" />
+      <edge source="Jéhu" target="Charles Ier" id="898" weight="1" />
+      <edge source="Athalie" target="Joïada" id="899" weight="1" />
+      <edge source="Athalie" target="rois" id="900" weight="1" />
+      <edge source="Athalie" target="Joachim" id="901" weight="1" />
+      <edge source="Athalie" target="Jéchonias" id="902" weight="1" />
+      <edge source="Athalie" target="Sédécias" id="903" weight="1" />
+      <edge source="Athalie" target="Crésus" id="904" weight="1" />
+      <edge source="Athalie" target="Astyage" id="905" weight="1" />
+      <edge source="Athalie" target="Darius" id="906" weight="1" />
+      <edge source="Athalie" target="Denys de Syracuse" id="907" weight="1" />
+      <edge source="Athalie" target="Pyrrhus" id="908" weight="1" />
+      <edge source="Athalie" target="Persée" id="909" weight="1" />
+      <edge source="Athalie" target="Annibal" id="910" weight="1" />
+      <edge source="Athalie" target="Jugurtha" id="911" weight="1" />
+      <edge source="Athalie" target="Arioviste" id="912" weight="1" />
+      <edge source="Athalie" target="Pompée" id="913" weight="1" />
+      <edge source="Athalie" target="Néron" id="914" weight="1" />
+      <edge source="Athalie" target="Othon" id="915" weight="1" />
+      <edge source="Athalie" target="Vitellius" id="916" weight="1" />
+      <edge source="Athalie" target="Domitien" id="917" weight="1" />
+      <edge source="Athalie" target="Richard II d ’ Angleterre" id="918" weight="2" />
+      <edge source="Athalie" target="Édouard II" id="919" weight="1" />
+      <edge source="Athalie" target="Henri VI" id="920" weight="3" />
+      <edge source="Athalie" target="Marie Stuart" id="921" weight="1" />
+      <edge source="Athalie" target="Charles Ier" id="922" weight="1" />
+      <edge source="Joïada" target="rois" id="923" weight="1" />
+      <edge source="Joïada" target="Joachim" id="924" weight="1" />
+      <edge source="Joïada" target="Jéchonias" id="925" weight="1" />
+      <edge source="Joïada" target="Sédécias" id="926" weight="1" />
+      <edge source="Joïada" target="Crésus" id="927" weight="1" />
+      <edge source="Joïada" target="Astyage" id="928" weight="1" />
+      <edge source="Joïada" target="Darius" id="929" weight="1" />
+      <edge source="Joïada" target="Denys de Syracuse" id="930" weight="1" />
+      <edge source="Joïada" target="Pyrrhus" id="931" weight="1" />
+      <edge source="Joïada" target="Persée" id="932" weight="1" />
+      <edge source="Joïada" target="Annibal" id="933" weight="1" />
+      <edge source="Joïada" target="Jugurtha" id="934" weight="1" />
+      <edge source="Joïada" target="Arioviste" id="935" weight="1" />
+      <edge source="Joïada" target="Pompée" id="936" weight="1" />
+      <edge source="Joïada" target="Néron" id="937" weight="1" />
+      <edge source="Joïada" target="Othon" id="938" weight="1" />
+      <edge source="Joïada" target="Vitellius" id="939" weight="1" />
+      <edge source="Joïada" target="Domitien" id="940" weight="1" />
+      <edge source="Joïada" target="Richard II d ’ Angleterre" id="941" weight="2" />
+      <edge source="Joïada" target="Édouard II" id="942" weight="1" />
+      <edge source="Joïada" target="Henri VI" id="943" weight="3" />
+      <edge source="Joïada" target="Marie Stuart" id="944" weight="1" />
+      <edge source="Joïada" target="Charles Ier" id="945" weight="1" />
+      <edge source="rois" target="Joachim" id="946" weight="1" />
+      <edge source="rois" target="Jéchonias" id="947" weight="1" />
+      <edge source="rois" target="Sédécias" id="948" weight="1" />
+      <edge source="rois" target="Crésus" id="949" weight="1" />
+      <edge source="rois" target="Astyage" id="950" weight="1" />
+      <edge source="rois" target="Darius" id="951" weight="1" />
+      <edge source="rois" target="Denys de Syracuse" id="952" weight="1" />
+      <edge source="rois" target="Pyrrhus" id="953" weight="1" />
+      <edge source="rois" target="Persée" id="954" weight="1" />
+      <edge source="rois" target="Annibal" id="955" weight="1" />
+      <edge source="rois" target="Jugurtha" id="956" weight="1" />
+      <edge source="rois" target="Arioviste" id="957" weight="1" />
+      <edge source="rois" target="Pompée" id="958" weight="1" />
+      <edge source="rois" target="Néron" id="959" weight="1" />
+      <edge source="rois" target="Othon" id="960" weight="1" />
+      <edge source="rois" target="Vitellius" id="961" weight="1" />
+      <edge source="rois" target="Domitien" id="962" weight="1" />
+      <edge source="rois" target="Richard II d ’ Angleterre" id="963" weight="2" />
+      <edge source="rois" target="Édouard II" id="964" weight="1" />
+      <edge source="rois" target="Henri VI" id="965" weight="3" />
+      <edge source="rois" target="Marie Stuart" id="966" weight="1" />
+      <edge source="rois" target="Charles Ier" id="967" weight="1" />
+      <edge source="Joachim" target="Jéchonias" id="968" weight="1" />
+      <edge source="Joachim" target="Sédécias" id="969" weight="1" />
+      <edge source="Joachim" target="Crésus" id="970" weight="1" />
+      <edge source="Joachim" target="Astyage" id="971" weight="1" />
+      <edge source="Joachim" target="Darius" id="972" weight="1" />
+      <edge source="Joachim" target="Denys de Syracuse" id="973" weight="1" />
+      <edge source="Joachim" target="Pyrrhus" id="974" weight="1" />
+      <edge source="Joachim" target="Persée" id="975" weight="1" />
+      <edge source="Joachim" target="Annibal" id="976" weight="1" />
+      <edge source="Joachim" target="Jugurtha" id="977" weight="1" />
+      <edge source="Joachim" target="Arioviste" id="978" weight="1" />
+      <edge source="Joachim" target="Pompée" id="979" weight="1" />
+      <edge source="Joachim" target="Néron" id="980" weight="1" />
+      <edge source="Joachim" target="Othon" id="981" weight="1" />
+      <edge source="Joachim" target="Vitellius" id="982" weight="1" />
+      <edge source="Joachim" target="Domitien" id="983" weight="1" />
+      <edge source="Joachim" target="Richard II d ’ Angleterre" id="984" weight="2" />
+      <edge source="Joachim" target="Édouard II" id="985" weight="1" />
+      <edge source="Joachim" target="Henri VI" id="986" weight="3" />
+      <edge source="Joachim" target="Marie Stuart" id="987" weight="1" />
+      <edge source="Joachim" target="Charles Ier" id="988" weight="1" />
+      <edge source="Jéchonias" target="Sédécias" id="989" weight="1" />
+      <edge source="Jéchonias" target="Crésus" id="990" weight="1" />
+      <edge source="Jéchonias" target="Astyage" id="991" weight="1" />
+      <edge source="Jéchonias" target="Darius" id="992" weight="1" />
+      <edge source="Jéchonias" target="Denys de Syracuse" id="993" weight="1" />
+      <edge source="Jéchonias" target="Pyrrhus" id="994" weight="1" />
+      <edge source="Jéchonias" target="Persée" id="995" weight="1" />
+      <edge source="Jéchonias" target="Annibal" id="996" weight="1" />
+      <edge source="Jéchonias" target="Jugurtha" id="997" weight="1" />
+      <edge source="Jéchonias" target="Arioviste" id="998" weight="1" />
+      <edge source="Jéchonias" target="Pompée" id="999" weight="1" />
+      <edge source="Jéchonias" target="Néron" id="1000" weight="1" />
+      <edge source="Jéchonias" target="Othon" id="1001" weight="1" />
+      <edge source="Jéchonias" target="Vitellius" id="1002" weight="1" />
+      <edge source="Jéchonias" target="Domitien" id="1003" weight="1" />
+      <edge source="Jéchonias" target="Richard II d ’ Angleterre" id="1004" weight="2" />
+      <edge source="Jéchonias" target="Édouard II" id="1005" weight="1" />
+      <edge source="Jéchonias" target="Henri VI" id="1006" weight="3" />
+      <edge source="Jéchonias" target="Marie Stuart" id="1007" weight="1" />
+      <edge source="Jéchonias" target="Charles Ier" id="1008" weight="1" />
+      <edge source="Sédécias" target="Crésus" id="1009" weight="1" />
+      <edge source="Sédécias" target="Astyage" id="1010" weight="1" />
+      <edge source="Sédécias" target="Darius" id="1011" weight="1" />
+      <edge source="Sédécias" target="Denys de Syracuse" id="1012" weight="1" />
+      <edge source="Sédécias" target="Pyrrhus" id="1013" weight="1" />
+      <edge source="Sédécias" target="Persée" id="1014" weight="1" />
+      <edge source="Sédécias" target="Annibal" id="1015" weight="1" />
+      <edge source="Sédécias" target="Jugurtha" id="1016" weight="1" />
+      <edge source="Sédécias" target="Arioviste" id="1017" weight="1" />
+      <edge source="Sédécias" target="Pompée" id="1018" weight="1" />
+      <edge source="Sédécias" target="Néron" id="1019" weight="1" />
+      <edge source="Sédécias" target="Othon" id="1020" weight="1" />
+      <edge source="Sédécias" target="Vitellius" id="1021" weight="1" />
+      <edge source="Sédécias" target="Domitien" id="1022" weight="1" />
+      <edge source="Sédécias" target="Richard II d ’ Angleterre" id="1023" weight="2" />
+      <edge source="Sédécias" target="Édouard II" id="1024" weight="1" />
+      <edge source="Sédécias" target="Henri VI" id="1025" weight="3" />
+      <edge source="Sédécias" target="Marie Stuart" id="1026" weight="1" />
+      <edge source="Sédécias" target="Charles Ier" id="1027" weight="1" />
+      <edge source="Crésus" target="Astyage" id="1028" weight="1" />
+      <edge source="Crésus" target="Darius" id="1029" weight="1" />
+      <edge source="Crésus" target="Denys de Syracuse" id="1030" weight="1" />
+      <edge source="Crésus" target="Pyrrhus" id="1031" weight="1" />
+      <edge source="Crésus" target="Persée" id="1032" weight="1" />
+      <edge source="Crésus" target="Annibal" id="1033" weight="1" />
+      <edge source="Crésus" target="Jugurtha" id="1034" weight="1" />
+      <edge source="Crésus" target="Arioviste" id="1035" weight="1" />
+      <edge source="Crésus" target="Pompée" id="1036" weight="1" />
+      <edge source="Crésus" target="Néron" id="1037" weight="1" />
+      <edge source="Crésus" target="Othon" id="1038" weight="1" />
+      <edge source="Crésus" target="Vitellius" id="1039" weight="1" />
+      <edge source="Crésus" target="Domitien" id="1040" weight="1" />
+      <edge source="Crésus" target="Richard II d ’ Angleterre" id="1041" weight="2" />
+      <edge source="Crésus" target="Édouard II" id="1042" weight="1" />
+      <edge source="Crésus" target="Henri VI" id="1043" weight="3" />
+      <edge source="Crésus" target="Marie Stuart" id="1044" weight="1" />
+      <edge source="Crésus" target="Charles Ier" id="1045" weight="1" />
+      <edge source="Astyage" target="Darius" id="1046" weight="1" />
+      <edge source="Astyage" target="Denys de Syracuse" id="1047" weight="1" />
+      <edge source="Astyage" target="Pyrrhus" id="1048" weight="1" />
+      <edge source="Astyage" target="Persée" id="1049" weight="1" />
+      <edge source="Astyage" target="Annibal" id="1050" weight="1" />
+      <edge source="Astyage" target="Jugurtha" id="1051" weight="1" />
+      <edge source="Astyage" target="Arioviste" id="1052" weight="1" />
+      <edge source="Astyage" target="Pompée" id="1053" weight="1" />
+      <edge source="Astyage" target="Néron" id="1054" weight="1" />
+      <edge source="Astyage" target="Othon" id="1055" weight="1" />
+      <edge source="Astyage" target="Vitellius" id="1056" weight="1" />
+      <edge source="Astyage" target="Domitien" id="1057" weight="1" />
+      <edge source="Astyage" target="Richard II d ’ Angleterre" id="1058" weight="2" />
+      <edge source="Astyage" target="Édouard II" id="1059" weight="1" />
+      <edge source="Astyage" target="Henri VI" id="1060" weight="3" />
+      <edge source="Astyage" target="Marie Stuart" id="1061" weight="1" />
+      <edge source="Astyage" target="Charles Ier" id="1062" weight="1" />
+      <edge source="Darius" target="Denys de Syracuse" id="1063" weight="1" />
+      <edge source="Darius" target="Pyrrhus" id="1064" weight="1" />
+      <edge source="Darius" target="Persée" id="1065" weight="1" />
+      <edge source="Darius" target="Annibal" id="1066" weight="1" />
+      <edge source="Darius" target="Jugurtha" id="1067" weight="1" />
+      <edge source="Darius" target="Arioviste" id="1068" weight="1" />
+      <edge source="Darius" target="Pompée" id="1069" weight="1" />
+      <edge source="Darius" target="Néron" id="1070" weight="1" />
+      <edge source="Darius" target="Othon" id="1071" weight="1" />
+      <edge source="Darius" target="Vitellius" id="1072" weight="1" />
+      <edge source="Darius" target="Domitien" id="1073" weight="1" />
+      <edge source="Darius" target="Richard II d ’ Angleterre" id="1074" weight="2" />
+      <edge source="Darius" target="Édouard II" id="1075" weight="1" />
+      <edge source="Darius" target="Henri VI" id="1076" weight="3" />
+      <edge source="Darius" target="Marie Stuart" id="1077" weight="1" />
+      <edge source="Darius" target="Charles Ier" id="1078" weight="1" />
+      <edge source="Denys de Syracuse" target="Pyrrhus" id="1079" weight="1" />
+      <edge source="Denys de Syracuse" target="Persée" id="1080" weight="1" />
+      <edge source="Denys de Syracuse" target="Annibal" id="1081" weight="1" />
+      <edge source="Denys de Syracuse" target="Jugurtha" id="1082" weight="1" />
+      <edge source="Denys de Syracuse" target="Arioviste" id="1083" weight="1" />
+      <edge source="Denys de Syracuse" target="Pompée" id="1084" weight="1" />
+      <edge source="Denys de Syracuse" target="Néron" id="1085" weight="1" />
+      <edge source="Denys de Syracuse" target="Othon" id="1086" weight="1" />
+      <edge source="Denys de Syracuse" target="Vitellius" id="1087" weight="1" />
+      <edge source="Denys de Syracuse" target="Domitien" id="1088" weight="1" />
+      <edge source="Denys de Syracuse" target="Richard II d ’ Angleterre" id="1089" weight="2" />
+      <edge source="Denys de Syracuse" target="Édouard II" id="1090" weight="1" />
+      <edge source="Denys de Syracuse" target="Henri VI" id="1091" weight="3" />
+      <edge source="Denys de Syracuse" target="Marie Stuart" id="1092" weight="1" />
+      <edge source="Denys de Syracuse" target="Charles Ier" id="1093" weight="1" />
+      <edge source="Pyrrhus" target="Persée" id="1094" weight="1" />
+      <edge source="Pyrrhus" target="Annibal" id="1095" weight="1" />
+      <edge source="Pyrrhus" target="Jugurtha" id="1096" weight="1" />
+      <edge source="Pyrrhus" target="Arioviste" id="1097" weight="1" />
+      <edge source="Pyrrhus" target="Pompée" id="1098" weight="1" />
+      <edge source="Pyrrhus" target="Néron" id="1099" weight="1" />
+      <edge source="Pyrrhus" target="Othon" id="1100" weight="1" />
+      <edge source="Pyrrhus" target="Vitellius" id="1101" weight="1" />
+      <edge source="Pyrrhus" target="Domitien" id="1102" weight="1" />
+      <edge source="Pyrrhus" target="Richard II d ’ Angleterre" id="1103" weight="2" />
+      <edge source="Pyrrhus" target="Édouard II" id="1104" weight="1" />
+      <edge source="Pyrrhus" target="Henri VI" id="1105" weight="3" />
+      <edge source="Pyrrhus" target="Marie Stuart" id="1106" weight="1" />
+      <edge source="Pyrrhus" target="Charles Ier" id="1107" weight="1" />
+      <edge source="Persée" target="Annibal" id="1108" weight="1" />
+      <edge source="Persée" target="Jugurtha" id="1109" weight="1" />
+      <edge source="Persée" target="Arioviste" id="1110" weight="1" />
+      <edge source="Persée" target="Pompée" id="1111" weight="1" />
+      <edge source="Persée" target="Néron" id="1112" weight="1" />
+      <edge source="Persée" target="Othon" id="1113" weight="1" />
+      <edge source="Persée" target="Vitellius" id="1114" weight="1" />
+      <edge source="Persée" target="Domitien" id="1115" weight="1" />
+      <edge source="Persée" target="Richard II d ’ Angleterre" id="1116" weight="2" />
+      <edge source="Persée" target="Édouard II" id="1117" weight="1" />
+      <edge source="Persée" target="Henri VI" id="1118" weight="3" />
+      <edge source="Persée" target="Marie Stuart" id="1119" weight="1" />
+      <edge source="Persée" target="Charles Ier" id="1120" weight="1" />
+      <edge source="Annibal" target="Jugurtha" id="1121" weight="1" />
+      <edge source="Annibal" target="Arioviste" id="1122" weight="1" />
+      <edge source="Annibal" target="Pompée" id="1123" weight="1" />
+      <edge source="Annibal" target="Néron" id="1124" weight="1" />
+      <edge source="Annibal" target="Othon" id="1125" weight="1" />
+      <edge source="Annibal" target="Vitellius" id="1126" weight="1" />
+      <edge source="Annibal" target="Domitien" id="1127" weight="1" />
+      <edge source="Annibal" target="Richard II d ’ Angleterre" id="1128" weight="2" />
+      <edge source="Annibal" target="Édouard II" id="1129" weight="1" />
+      <edge source="Annibal" target="Henri VI" id="1130" weight="3" />
+      <edge source="Annibal" target="Marie Stuart" id="1131" weight="1" />
+      <edge source="Annibal" target="Charles Ier" id="1132" weight="1" />
+      <edge source="Jugurtha" target="Arioviste" id="1133" weight="1" />
+      <edge source="Jugurtha" target="Pompée" id="1134" weight="1" />
+      <edge source="Jugurtha" target="Néron" id="1135" weight="1" />
+      <edge source="Jugurtha" target="Othon" id="1136" weight="1" />
+      <edge source="Jugurtha" target="Vitellius" id="1137" weight="1" />
+      <edge source="Jugurtha" target="Domitien" id="1138" weight="1" />
+      <edge source="Jugurtha" target="Richard II d ’ Angleterre" id="1139" weight="2" />
+      <edge source="Jugurtha" target="Édouard II" id="1140" weight="1" />
+      <edge source="Jugurtha" target="Henri VI" id="1141" weight="3" />
+      <edge source="Jugurtha" target="Marie Stuart" id="1142" weight="1" />
+      <edge source="Jugurtha" target="Charles Ier" id="1143" weight="1" />
+      <edge source="Arioviste" target="Pompée" id="1144" weight="1" />
+      <edge source="Arioviste" target="Néron" id="1145" weight="1" />
+      <edge source="Arioviste" target="Othon" id="1146" weight="1" />
+      <edge source="Arioviste" target="Vitellius" id="1147" weight="1" />
+      <edge source="Arioviste" target="Domitien" id="1148" weight="1" />
+      <edge source="Arioviste" target="Richard II d ’ Angleterre" id="1149" weight="2" />
+      <edge source="Arioviste" target="Édouard II" id="1150" weight="1" />
+      <edge source="Arioviste" target="Henri VI" id="1151" weight="3" />
+      <edge source="Arioviste" target="Marie Stuart" id="1152" weight="1" />
+      <edge source="Arioviste" target="Charles Ier" id="1153" weight="1" />
+      <edge source="Pompée" target="Néron" id="1154" weight="1" />
+      <edge source="Pompée" target="Othon" id="1155" weight="1" />
+      <edge source="Pompée" target="Vitellius" id="1156" weight="1" />
+      <edge source="Pompée" target="Domitien" id="1157" weight="1" />
+      <edge source="Pompée" target="Richard II d ’ Angleterre" id="1158" weight="2" />
+      <edge source="Pompée" target="Édouard II" id="1159" weight="1" />
+      <edge source="Pompée" target="Henri VI" id="1160" weight="3" />
+      <edge source="Pompée" target="Marie Stuart" id="1161" weight="1" />
+      <edge source="Pompée" target="Charles Ier" id="1162" weight="1" />
+      <edge source="Néron" target="Othon" id="1163" weight="1" />
+      <edge source="Néron" target="Vitellius" id="1164" weight="1" />
+      <edge source="Néron" target="Domitien" id="1165" weight="1" />
+      <edge source="Néron" target="Richard II d ’ Angleterre" id="1166" weight="2" />
+      <edge source="Néron" target="Édouard II" id="1167" weight="1" />
+      <edge source="Néron" target="Henri VI" id="1168" weight="3" />
+      <edge source="Néron" target="Marie Stuart" id="1169" weight="1" />
+      <edge source="Néron" target="Charles Ier" id="1170" weight="1" />
+      <edge source="Othon" target="Vitellius" id="1171" weight="1" />
+      <edge source="Othon" target="Domitien" id="1172" weight="1" />
+      <edge source="Othon" target="Richard II d ’ Angleterre" id="1173" weight="2" />
+      <edge source="Othon" target="Édouard II" id="1174" weight="1" />
+      <edge source="Othon" target="Henri VI" id="1175" weight="3" />
+      <edge source="Othon" target="Marie Stuart" id="1176" weight="1" />
+      <edge source="Othon" target="Charles Ier" id="1177" weight="1" />
+      <edge source="Vitellius" target="Domitien" id="1178" weight="1" />
+      <edge source="Vitellius" target="Richard II d ’ Angleterre" id="1179" weight="2" />
+      <edge source="Vitellius" target="Édouard II" id="1180" weight="1" />
+      <edge source="Vitellius" target="Henri VI" id="1181" weight="3" />
+      <edge source="Vitellius" target="Marie Stuart" id="1182" weight="1" />
+      <edge source="Vitellius" target="Charles Ier" id="1183" weight="1" />
+      <edge source="Domitien" target="Richard II d ’ Angleterre" id="1184" weight="2" />
+      <edge source="Domitien" target="Édouard II" id="1185" weight="1" />
+      <edge source="Domitien" target="Henri VI" id="1186" weight="3" />
+      <edge source="Domitien" target="Marie Stuart" id="1187" weight="1" />
+      <edge source="Domitien" target="Charles Ier" id="1188" weight="1" />
+      <edge source="Richard II d ’ Angleterre" target="Édouard II" id="1189" weight="2" />
+      <edge source="Richard II d ’ Angleterre" target="Henri VI" id="1190" weight="6" />
+      <edge source="Richard II d ’ Angleterre" target="Marie Stuart" id="1191" weight="2" />
+      <edge source="Richard II d ’ Angleterre" target="Charles Ier" id="1192" weight="2" />
+      <edge source="Édouard II" target="Henri VI" id="1193" weight="3" />
+      <edge source="Édouard II" target="Marie Stuart" id="1194" weight="1" />
+      <edge source="Édouard II" target="Charles Ier" id="1195" weight="1" />
+      <edge source="Henri VI" target="Marie Stuart" id="1196" weight="3" />
+      <edge source="Henri VI" target="Charles Ier" id="1197" weight="3" />
+      <edge source="Marie Stuart" target="Charles Ier" id="1198" weight="1" />
+    </edges>
+  </graph>
+</gexf>

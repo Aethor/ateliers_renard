@@ -1,0 +1,604 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2023-06-13">
+    <creator>NetworkX 2.8.8</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <nodes>
+      <node id="duc de Buckingham" label="duc de Buckingham" />
+      <node id="Artagnan" label="Artagnan" />
+      <node id="Henri IV" label="Henri IV" />
+      <node id="M . de Tréville" label="M . de Tréville" />
+      <node id="Gascon" label="Gascon" />
+      <node id=". de Tréville" label=". de Tréville" />
+      <node id="Louis XIII" label="Louis XIII" />
+      <node id="Dieu" label="Dieu" />
+      <node id="Tréville" label="Tréville" />
+      <node id="Milady" label="Milady" />
+      <node id="Richelieu" label="Richelieu" />
+      <node id="Lord de Winter" label="Lord de Winter" />
+      <node id="Aiguillon" label="Aiguillon" />
+      <node id="Porthos" label="Porthos" />
+      <node id="Aramis" label="Aramis" />
+      <node id="Rochefort" label="Rochefort" />
+      <node id="Buckingham" label="Buckingham" />
+      <node id="Athos" label="Athos" />
+      <node id="Chevreuse" label="Chevreuse" />
+      <node id="Le Gascon" label="Le Gascon" />
+      <node id="Pardieu" label="Pardieu" />
+      <node id="Jussac" label="Jussac" />
+      <node id="Cahusac" label="Cahusac" />
+      <node id="Biscarat" label="Biscarat" />
+      <node id="roi" label="roi" />
+      <node id="Sire" label="Sire" />
+      <node id="Bernajoux" label="Bernajoux" />
+      <node id="Sa Majesté" label="Sa Majesté" />
+      <node id="La Porte" label="La Porte" />
+      <node id="Lord" label="Lord" />
+      <node id="Planchet" label="Planchet" />
+      <node id="Grimaud" label="Grimaud" />
+      <node id="Mousqueton" label="Mousqueton" />
+      <node id="Bazin" label="Bazin" />
+      <node id="Bonacieux" label="Bonacieux" />
+      <node id="Constance" label="Constance" />
+      <node id="Milord" label="Milord" />
+      <node id="Charles Ier" label="Charles Ier" />
+      <node id="Georges Villiers" label="Georges Villiers" />
+      <node id="Anne d ' Autriche" label="Anne d ' Autriche" />
+      <node id="Jacques Clément" label="Jacques Clément" />
+      <node id="Monseigneur" label="Monseigneur" />
+      <node id="Lubin" label="Lubin" />
+      <node id="Wardes" label="Wardes" />
+      <node id="Patrice" label="Patrice" />
+      <node id="Winter" label="Winter" />
+      <node id="O ' Reilly" label="O ' Reilly" />
+      <node id="Coquenard" label="Coquenard" />
+      <node id="Judith" label="Judith" />
+      <node id="Ketty" label="Ketty" />
+      <node id="Bassompierre" label="Bassompierre" />
+      <node id="Schomberg" label="Schomberg" />
+      <node id="Fourreau" label="Fourreau" />
+      <node id="Montaigu" label="Montaigu" />
+      <node id="Marie Michon" label="Marie Michon" />
+      <node id="Felton" label="Felton" />
+      <node id="John" label="John" />
+      <node id="Charlotte Backson" label="Charlotte Backson" />
+      <node id="Patrick" label="Patrick" />
+    </nodes>
+    <edges>
+      <edge source="duc de Buckingham" target="Aramis" id="0" weight="7" />
+      <edge source="duc de Buckingham" target="Rochefort" id="1" weight="1" />
+      <edge source="duc de Buckingham" target="Porthos" id="2" weight="7" />
+      <edge source="duc de Buckingham" target="M . de Tréville" id="3" weight="22" />
+      <edge source="duc de Buckingham" target=". de Tréville" id="4" weight="13" />
+      <edge source="duc de Buckingham" target="Athos" id="5" weight="5" />
+      <edge source="duc de Buckingham" target="Bernajoux" id="6" weight="1" />
+      <edge source="duc de Buckingham" target="La Porte" id="7" weight="2" />
+      <edge source="duc de Buckingham" target="roi" id="8" weight="2" />
+      <edge source="duc de Buckingham" target="Tréville" id="9" weight="2" />
+      <edge source="duc de Buckingham" target="Artagnan" id="10" weight="25" />
+      <edge source="duc de Buckingham" target="Georges Villiers" id="11" weight="3" />
+      <edge source="duc de Buckingham" target="Bonacieux" id="12" weight="6" />
+      <edge source="duc de Buckingham" target="Milord" id="13" weight="2" />
+      <edge source="duc de Buckingham" target="Anne d ' Autriche" id="14" weight="3" />
+      <edge source="duc de Buckingham" target="Chevreuse" id="15" weight="4" />
+      <edge source="duc de Buckingham" target="Monseigneur" id="16" weight="2" />
+      <edge source="duc de Buckingham" target="Dieu" id="17" weight="3" />
+      <edge source="duc de Buckingham" target="Milady" id="18" weight="10" />
+      <edge source="duc de Buckingham" target="Louis XIII" id="19" weight="2" />
+      <edge source="duc de Buckingham" target="Lord de Winter" id="20" weight="2" />
+      <edge source="duc de Buckingham" target="O ' Reilly" id="21" weight="1" />
+      <edge source="duc de Buckingham" target="Bassompierre" id="22" weight="15" />
+      <edge source="duc de Buckingham" target="Schomberg" id="23" weight="9" />
+      <edge source="duc de Buckingham" target="Buckingham" id="24" weight="4" />
+      <edge source="duc de Buckingham" target="Montaigu" id="25" weight="2" />
+      <edge source="duc de Buckingham" target="Wardes" id="26" weight="4" />
+      <edge source="duc de Buckingham" target="Richelieu" id="27" weight="2" />
+      <edge source="duc de Buckingham" target="Felton" id="28" weight="3" />
+      <edge source="Artagnan" target="Henri IV" id="29" weight="4" />
+      <edge source="Artagnan" target="M . de Tréville" id="30" weight="460" />
+      <edge source="Artagnan" target="Lord de Winter" id="31" weight="81" />
+      <edge source="Artagnan" target="Gascon" id="32" weight="34" />
+      <edge source="Artagnan" target="Tréville" id="33" weight="22" />
+      <edge source="Artagnan" target="Aiguillon" id="34" weight="6" />
+      <edge source="Artagnan" target=". de Tréville" id="35" weight="132" />
+      <edge source="Artagnan" target="Athos" id="36" weight="851" />
+      <edge source="Artagnan" target="Aramis" id="37" weight="525" />
+      <edge source="Artagnan" target="Porthos" id="38" weight="342" />
+      <edge source="Artagnan" target="Pardieu" id="39" weight="8" />
+      <edge source="Artagnan" target="Jussac" id="40" weight="19" />
+      <edge source="Artagnan" target="Cahusac" id="41" weight="30" />
+      <edge source="Artagnan" target="Biscarat" id="42" weight="11" />
+      <edge source="Artagnan" target="Dieu" id="43" weight="57" />
+      <edge source="Artagnan" target="Bernajoux" id="44" weight="35" />
+      <edge source="Artagnan" target="Sa Majesté" id="45" weight="4" />
+      <edge source="Artagnan" target="Louis XIII" id="46" weight="9" />
+      <edge source="Artagnan" target="Lord" id="47" weight="6" />
+      <edge source="Artagnan" target="La Porte" id="48" weight="12" />
+      <edge source="Artagnan" target="Planchet" id="49" weight="335" />
+      <edge source="Artagnan" target="Grimaud" id="50" weight="100" />
+      <edge source="Artagnan" target="Mousqueton" id="51" weight="60" />
+      <edge source="Artagnan" target="Chevreuse" id="52" weight="4" />
+      <edge source="Artagnan" target="Bazin" id="53" weight="76" />
+      <edge source="Artagnan" target="roi" id="54" weight="7" />
+      <edge source="Artagnan" target="Bonacieux" id="55" weight="294" />
+      <edge source="Artagnan" target="Le Gascon" id="56" weight="5" />
+      <edge source="Artagnan" target="Buckingham" id="57" weight="51" />
+      <edge source="Artagnan" target="Milord" id="58" weight="36" />
+      <edge source="Artagnan" target="Charles Ier" id="59" weight="3" />
+      <edge source="Artagnan" target="Sire" id="60" weight="2" />
+      <edge source="Artagnan" target="Constance" id="61" weight="20" />
+      <edge source="Artagnan" target="Lubin" id="62" weight="22" />
+      <edge source="Artagnan" target="Wardes" id="63" weight="64" />
+      <edge source="Artagnan" target="Patrice" id="64" weight="9" />
+      <edge source="Artagnan" target="Anne d ' Autriche" id="65" weight="6" />
+      <edge source="Artagnan" target="O ' Reilly" id="66" weight="4" />
+      <edge source="Artagnan" target="Milady" id="67" weight="418" />
+      <edge source="Artagnan" target="Coquenard" id="68" weight="10" />
+      <edge source="Artagnan" target="Monseigneur" id="69" weight="31" />
+      <edge source="Artagnan" target="Winter" id="70" weight="9" />
+      <edge source="Artagnan" target="Ketty" id="71" weight="186" />
+      <edge source="Artagnan" target="Richelieu" id="72" weight="27" />
+      <edge source="Artagnan" target="Bassompierre" id="73" weight="1" />
+      <edge source="Artagnan" target="Schomberg" id="74" weight="2" />
+      <edge source="Artagnan" target="Fourreau" id="75" weight="15" />
+      <edge source="Artagnan" target="Felton" id="76" weight="4" />
+      <edge source="Artagnan" target="Patrick" id="77" weight="1" />
+      <edge source="Artagnan" target="Marie Michon" id="78" weight="2" />
+      <edge source="Artagnan" target="Rochefort" id="79" weight="34" />
+      <edge source="Henri IV" target="M . de Tréville" id="80" weight="4" />
+      <edge source="Henri IV" target=". de Tréville" id="81" weight="2" />
+      <edge source="Henri IV" target="Louis XIII" id="82" weight="7" />
+      <edge source="Henri IV" target="Tréville" id="83" weight="2" />
+      <edge source="Henri IV" target="Athos" id="84" weight="3" />
+      <edge source="Henri IV" target="Milady" id="85" weight="1" />
+      <edge source="Henri IV" target="Richelieu" id="86" weight="1" />
+      <edge source="M . de Tréville" target=". de Tréville" id="87" weight="290" />
+      <edge source="M . de Tréville" target="Louis XIII" id="88" weight="13" />
+      <edge source="M . de Tréville" target="Dieu" id="89" weight="13" />
+      <edge source="M . de Tréville" target="Tréville" id="90" weight="23" />
+      <edge source="M . de Tréville" target="Lord de Winter" id="91" weight="20" />
+      <edge source="M . de Tréville" target="Aiguillon" id="92" weight="2" />
+      <edge source="M . de Tréville" target="Porthos" id="93" weight="39" />
+      <edge source="M . de Tréville" target="Buckingham" id="94" weight="5" />
+      <edge source="M . de Tréville" target="Aramis" id="95" weight="58" />
+      <edge source="M . de Tréville" target="Gascon" id="96" weight="5" />
+      <edge source="M . de Tréville" target="Athos" id="97" weight="123" />
+      <edge source="M . de Tréville" target="Jussac" id="98" weight="3" />
+      <edge source="M . de Tréville" target="roi" id="99" weight="18" />
+      <edge source="M . de Tréville" target="Cahusac" id="100" weight="1" />
+      <edge source="M . de Tréville" target="Biscarat" id="101" weight="1" />
+      <edge source="M . de Tréville" target="Sire" id="102" weight="6" />
+      <edge source="M . de Tréville" target="Bernajoux" id="103" weight="15" />
+      <edge source="M . de Tréville" target="Sa Majesté" id="104" weight="3" />
+      <edge source="M . de Tréville" target="La Porte" id="105" weight="9" />
+      <edge source="M . de Tréville" target="Lord" id="106" weight="3" />
+      <edge source="M . de Tréville" target="Grimaud" id="107" weight="2" />
+      <edge source="M . de Tréville" target="Planchet" id="108" weight="22" />
+      <edge source="M . de Tréville" target="Le Gascon" id="109" weight="3" />
+      <edge source="M . de Tréville" target="Bonacieux" id="110" weight="42" />
+      <edge source="M . de Tréville" target="Anne d ' Autriche" id="111" weight="2" />
+      <edge source="M . de Tréville" target="Chevreuse" id="112" weight="3" />
+      <edge source="M . de Tréville" target="Monseigneur" id="113" weight="12" />
+      <edge source="M . de Tréville" target="Richelieu" id="114" weight="1" />
+      <edge source="M . de Tréville" target="Wardes" id="115" weight="5" />
+      <edge source="M . de Tréville" target="Milord" id="116" weight="4" />
+      <edge source="M . de Tréville" target="Rochefort" id="117" weight="7" />
+      <edge source="M . de Tréville" target="Bazin" id="118" weight="3" />
+      <edge source="M . de Tréville" target="Milady" id="119" weight="52" />
+      <edge source="M . de Tréville" target="Winter" id="120" weight="2" />
+      <edge source="M . de Tréville" target="Coquenard" id="121" weight="5" />
+      <edge source="M . de Tréville" target="Ketty" id="122" weight="21" />
+      <edge source="M . de Tréville" target="Constance" id="123" weight="1" />
+      <edge source="M . de Tréville" target="Bassompierre" id="124" weight="3" />
+      <edge source="M . de Tréville" target="Schomberg" id="125" weight="2" />
+      <edge source="M . de Tréville" target="Felton" id="126" weight="3" />
+      <edge source="M . de Tréville" target="Marie Michon" id="127" weight="1" />
+      <edge source="Gascon" target="Tréville" id="128" weight="1" />
+      <edge source="Gascon" target="Lord de Winter" id="129" weight="2" />
+      <edge source="Gascon" target=". de Tréville" id="130" weight="1" />
+      <edge source="Gascon" target="Aramis" id="131" weight="4" />
+      <edge source="Gascon" target="Porthos" id="132" weight="2" />
+      <edge source="Gascon" target="Athos" id="133" weight="10" />
+      <edge source="Gascon" target="Cahusac" id="134" weight="1" />
+      <edge source="Gascon" target="Biscarat" id="135" weight="1" />
+      <edge source="Gascon" target="Jussac" id="136" weight="3" />
+      <edge source="Gascon" target="Dieu" id="137" weight="2" />
+      <edge source="Gascon" target="Milady" id="138" weight="10" />
+      <edge source="Gascon" target="Ketty" id="139" weight="13" />
+      <edge source="Gascon" target="Wardes" id="140" weight="2" />
+      <edge source="Gascon" target="Planchet" id="141" weight="1" />
+      <edge source=". de Tréville" target="Louis XIII" id="142" weight="5" />
+      <edge source=". de Tréville" target="Dieu" id="143" weight="4" />
+      <edge source=". de Tréville" target="Lord de Winter" id="144" weight="10" />
+      <edge source=". de Tréville" target="Tréville" id="145" weight="8" />
+      <edge source=". de Tréville" target="Aiguillon" id="146" weight="1" />
+      <edge source=". de Tréville" target="Rochefort" id="147" weight="6" />
+      <edge source=". de Tréville" target="Porthos" id="148" weight="23" />
+      <edge source=". de Tréville" target="Athos" id="149" weight="49" />
+      <edge source=". de Tréville" target="Aramis" id="150" weight="23" />
+      <edge source=". de Tréville" target="roi" id="151" weight="9" />
+      <edge source=". de Tréville" target="Cahusac" id="152" weight="1" />
+      <edge source=". de Tréville" target="Biscarat" id="153" weight="1" />
+      <edge source=". de Tréville" target="Bernajoux" id="154" weight="4" />
+      <edge source=". de Tréville" target="La Porte" id="155" weight="9" />
+      <edge source=". de Tréville" target="Grimaud" id="156" weight="4" />
+      <edge source=". de Tréville" target="Planchet" id="157" weight="12" />
+      <edge source=". de Tréville" target="Bonacieux" id="158" weight="27" />
+      <edge source=". de Tréville" target="Georges Villiers" id="159" weight="1" />
+      <edge source=". de Tréville" target="Anne d ' Autriche" id="160" weight="1" />
+      <edge source=". de Tréville" target="Chevreuse" id="161" weight="2" />
+      <edge source=". de Tréville" target="Sire" id="162" weight="6" />
+      <edge source=". de Tréville" target="Le Gascon" id="163" weight="4" />
+      <edge source=". de Tréville" target="Monseigneur" id="164" weight="3" />
+      <edge source=". de Tréville" target="Mousqueton" id="165" weight="1" />
+      <edge source=". de Tréville" target="Bazin" id="166" weight="3" />
+      <edge source=". de Tréville" target="Lord" id="167" weight="1" />
+      <edge source=". de Tréville" target="Winter" id="168" weight="1" />
+      <edge source=". de Tréville" target="Coquenard" id="169" weight="5" />
+      <edge source=". de Tréville" target="Ketty" id="170" weight="3" />
+      <edge source=". de Tréville" target="Milady" id="171" weight="9" />
+      <edge source=". de Tréville" target="Constance" id="172" weight="1" />
+      <edge source=". de Tréville" target="Marie Michon" id="173" weight="1" />
+      <edge source="Louis XIII" target="Dieu" id="174" weight="2" />
+      <edge source="Louis XIII" target="Tréville" id="175" weight="9" />
+      <edge source="Louis XIII" target="Richelieu" id="176" weight="5" />
+      <edge source="Louis XIII" target="Lord de Winter" id="177" weight="3" />
+      <edge source="Louis XIII" target="La Porte" id="178" weight="2" />
+      <edge source="Louis XIII" target="Athos" id="179" weight="5" />
+      <edge source="Louis XIII" target="Porthos" id="180" weight="5" />
+      <edge source="Louis XIII" target="Aramis" id="181" weight="6" />
+      <edge source="Louis XIII" target="Planchet" id="182" weight="2" />
+      <edge source="Louis XIII" target="Grimaud" id="183" weight="1" />
+      <edge source="Louis XIII" target="Mousqueton" id="184" weight="1" />
+      <edge source="Louis XIII" target="Bazin" id="185" weight="1" />
+      <edge source="Louis XIII" target="Chevreuse" id="186" weight="7" />
+      <edge source="Louis XIII" target="roi" id="187" weight="2" />
+      <edge source="Louis XIII" target="Anne d ' Autriche" id="188" weight="11" />
+      <edge source="Louis XIII" target="Milady" id="189" weight="2" />
+      <edge source="Louis XIII" target="Constance" id="190" weight="1" />
+      <edge source="Louis XIII" target="Charles Ier" id="191" weight="1" />
+      <edge source="Louis XIII" target="Buckingham" id="192" weight="1" />
+      <edge source="Louis XIII" target="Rochefort" id="193" weight="1" />
+      <edge source="Dieu" target="Porthos" id="194" weight="5" />
+      <edge source="Dieu" target="Buckingham" id="195" weight="12" />
+      <edge source="Dieu" target="Aramis" id="196" weight="12" />
+      <edge source="Dieu" target="Cahusac" id="197" weight="1" />
+      <edge source="Dieu" target="Biscarat" id="198" weight="1" />
+      <edge source="Dieu" target="Jussac" id="199" weight="2" />
+      <edge source="Dieu" target="roi" id="200" weight="1" />
+      <edge source="Dieu" target="Milord" id="201" weight="16" />
+      <edge source="Dieu" target="Bonacieux" id="202" weight="4" />
+      <edge source="Dieu" target="Tréville" id="203" weight="1" />
+      <edge source="Dieu" target="Planchet" id="204" weight="2" />
+      <edge source="Dieu" target="Coquenard" id="205" weight="2" />
+      <edge source="Dieu" target="Athos" id="206" weight="11" />
+      <edge source="Dieu" target="Ketty" id="207" weight="1" />
+      <edge source="Dieu" target="Milady" id="208" weight="34" />
+      <edge source="Dieu" target="Montaigu" id="209" weight="1" />
+      <edge source="Dieu" target="Chevreuse" id="210" weight="1" />
+      <edge source="Dieu" target="Lord de Winter" id="211" weight="8" />
+      <edge source="Dieu" target="John" id="212" weight="1" />
+      <edge source="Dieu" target="Lord" id="213" weight="2" />
+      <edge source="Dieu" target="Winter" id="214" weight="2" />
+      <edge source="Dieu" target="Felton" id="215" weight="37" />
+      <edge source="Dieu" target="Bassompierre" id="216" weight="1" />
+      <edge source="Dieu" target="Schomberg" id="217" weight="1" />
+      <edge source="Dieu" target="Constance" id="218" weight="1" />
+      <edge source="Dieu" target="Anne d ' Autriche" id="219" weight="1" />
+      <edge source="Tréville" target="Aiguillon" id="220" weight="1" />
+      <edge source="Tréville" target="Lord de Winter" id="221" weight="4" />
+      <edge source="Tréville" target="Jussac" id="222" weight="3" />
+      <edge source="Tréville" target="Sire" id="223" weight="6" />
+      <edge source="Tréville" target="La Porte" id="224" weight="2" />
+      <edge source="Tréville" target="roi" id="225" weight="1" />
+      <edge source="Tréville" target="Bernajoux" id="226" weight="2" />
+      <edge source="Tréville" target="Le Gascon" id="227" weight="1" />
+      <edge source="Tréville" target="Athos" id="228" weight="1" />
+      <edge source="Tréville" target="Richelieu" id="229" weight="1" />
+      <edge source="Milady" target="Porthos" id="230" weight="12" />
+      <edge source="Milady" target="Athos" id="231" weight="95" />
+      <edge source="Milady" target="Constance" id="232" weight="4" />
+      <edge source="Milady" target="Bonacieux" id="233" weight="68" />
+      <edge source="Milady" target="Planchet" id="234" weight="13" />
+      <edge source="Milady" target="Lubin" id="235" weight="2" />
+      <edge source="Milady" target="Wardes" id="236" weight="39" />
+      <edge source="Milady" target="Lord de Winter" id="237" weight="117" />
+      <edge source="Milady" target="Ketty" id="238" weight="120" />
+      <edge source="Milady" target="Grimaud" id="239" weight="5" />
+      <edge source="Milady" target="Montaigu" id="240" weight="2" />
+      <edge source="Milady" target="Chevreuse" id="241" weight="4" />
+      <edge source="Milady" target="Richelieu" id="242" weight="8" />
+      <edge source="Milady" target="Jacques Clément" id="243" weight="4" />
+      <edge source="Milady" target="Monseigneur" id="244" weight="2" />
+      <edge source="Milady" target="Buckingham" id="245" weight="20" />
+      <edge source="Milady" target="La Porte" id="246" weight="8" />
+      <edge source="Milady" target="Anne d ' Autriche" id="247" weight="4" />
+      <edge source="Milady" target="Mousqueton" id="248" weight="5" />
+      <edge source="Milady" target="Aramis" id="249" weight="11" />
+      <edge source="Milady" target="Bazin" id="250" weight="10" />
+      <edge source="Milady" target="Judith" id="251" weight="3" />
+      <edge source="Milady" target="Felton" id="252" weight="344" />
+      <edge source="Milady" target="Milord" id="253" weight="17" />
+      <edge source="Milady" target="Winter" id="254" weight="21" />
+      <edge source="Milady" target="John" id="255" weight="6" />
+      <edge source="Milady" target="Lord" id="256" weight="7" />
+      <edge source="Milady" target="Pardieu" id="257" weight="1" />
+      <edge source="Milady" target="Georges Villiers" id="258" weight="2" />
+      <edge source="Milady" target="Charlotte Backson" id="259" weight="3" />
+      <edge source="Milady" target="Charles Ier" id="260" weight="1" />
+      <edge source="Milady" target="Patrick" id="261" weight="2" />
+      <edge source="Milady" target="Marie Michon" id="262" weight="1" />
+      <edge source="Milady" target="Aiguillon" id="263" weight="2" />
+      <edge source="Milady" target="Rochefort" id="264" weight="19" />
+      <edge source="Richelieu" target="Buckingham" id="265" weight="24" />
+      <edge source="Richelieu" target="Anne d ' Autriche" id="266" weight="6" />
+      <edge source="Richelieu" target="Bonacieux" id="267" weight="2" />
+      <edge source="Richelieu" target="Monseigneur" id="268" weight="4" />
+      <edge source="Richelieu" target="Bassompierre" id="269" weight="1" />
+      <edge source="Richelieu" target="Chevreuse" id="270" weight="1" />
+      <edge source="Richelieu" target="Wardes" id="271" weight="3" />
+      <edge source="Richelieu" target="Athos" id="272" weight="4" />
+      <edge source="Richelieu" target="Winter" id="273" weight="1" />
+      <edge source="Richelieu" target="Charles Ier" id="274" weight="2" />
+      <edge source="Richelieu" target="Rochefort" id="275" weight="4" />
+      <edge source="Lord de Winter" target="Aiguillon" id="276" weight="1" />
+      <edge source="Lord de Winter" target="Athos" id="277" weight="36" />
+      <edge source="Lord de Winter" target="roi" id="278" weight="1" />
+      <edge source="Lord de Winter" target="Chevreuse" id="279" weight="2" />
+      <edge source="Lord de Winter" target="Anne d ' Autriche" id="280" weight="4" />
+      <edge source="Lord de Winter" target="Bonacieux" id="281" weight="7" />
+      <edge source="Lord de Winter" target="Planchet" id="282" weight="11" />
+      <edge source="Lord de Winter" target="Milord" id="283" weight="14" />
+      <edge source="Lord de Winter" target="Porthos" id="284" weight="14" />
+      <edge source="Lord de Winter" target="Aramis" id="285" weight="15" />
+      <edge source="Lord de Winter" target="Grimaud" id="286" weight="4" />
+      <edge source="Lord de Winter" target="Mousqueton" id="287" weight="4" />
+      <edge source="Lord de Winter" target="Bazin" id="288" weight="5" />
+      <edge source="Lord de Winter" target="Ketty" id="289" weight="5" />
+      <edge source="Lord de Winter" target="Wardes" id="290" weight="2" />
+      <edge source="Lord de Winter" target="Buckingham" id="291" weight="27" />
+      <edge source="Lord de Winter" target="Felton" id="292" weight="105" />
+      <edge source="Lord de Winter" target="John" id="293" weight="6" />
+      <edge source="Lord de Winter" target="Winter" id="294" weight="5" />
+      <edge source="Lord de Winter" target="Charlotte Backson" id="295" weight="3" />
+      <edge source="Lord de Winter" target="Lord" id="296" weight="1" />
+      <edge source="Lord de Winter" target="Charles Ier" id="297" weight="2" />
+      <edge source="Lord de Winter" target="Jacques Clément" id="298" weight="1" />
+      <edge source="Lord de Winter" target="Patrick" id="299" weight="6" />
+      <edge source="Lord de Winter" target="Rochefort" id="300" weight="1" />
+      <edge source="Lord de Winter" target="La Porte" id="301" weight="1" />
+      <edge source="Aiguillon" target="Chevreuse" id="302" weight="3" />
+      <edge source="Aiguillon" target="Athos" id="303" weight="1" />
+      <edge source="Aiguillon" target="Aramis" id="304" weight="2" />
+      <edge source="Porthos" target="Aramis" id="305" weight="170" />
+      <edge source="Porthos" target="Rochefort" id="306" weight="4" />
+      <edge source="Porthos" target="Buckingham" id="307" weight="7" />
+      <edge source="Porthos" target="Athos" id="308" weight="204" />
+      <edge source="Porthos" target="Jussac" id="309" weight="3" />
+      <edge source="Porthos" target="Cahusac" id="310" weight="4" />
+      <edge source="Porthos" target="Biscarat" id="311" weight="8" />
+      <edge source="Porthos" target="Bernajoux" id="312" weight="6" />
+      <edge source="Porthos" target="Planchet" id="313" weight="28" />
+      <edge source="Porthos" target="Grimaud" id="314" weight="23" />
+      <edge source="Porthos" target="Mousqueton" id="315" weight="44" />
+      <edge source="Porthos" target="Bazin" id="316" weight="12" />
+      <edge source="Porthos" target="Le Gascon" id="317" weight="2" />
+      <edge source="Porthos" target="Bonacieux" id="318" weight="9" />
+      <edge source="Porthos" target="Charles Ier" id="319" weight="1" />
+      <edge source="Porthos" target="Lord" id="320" weight="3" />
+      <edge source="Porthos" target="Coquenard" id="321" weight="79" />
+      <edge source="Porthos" target="Wardes" id="322" weight="2" />
+      <edge source="Porthos" target="Pardieu" id="323" weight="1" />
+      <edge source="Porthos" target="Ketty" id="324" weight="1" />
+      <edge source="Porthos" target="Constance" id="325" weight="1" />
+      <edge source="Porthos" target="Fourreau" id="326" weight="1" />
+      <edge source="Porthos" target="Monseigneur" id="327" weight="1" />
+      <edge source="Porthos" target="Anne d ' Autriche" id="328" weight="1" />
+      <edge source="Porthos" target="Marie Michon" id="329" weight="1" />
+      <edge source="Porthos" target="roi" id="330" weight="2" />
+      <edge source="Porthos" target="Chevreuse" id="331" weight="1" />
+      <edge source="Porthos" target="Winter" id="332" weight="3" />
+      <edge source="Porthos" target="Milord" id="333" weight="1" />
+      <edge source="Aramis" target="Rochefort" id="334" weight="3" />
+      <edge source="Aramis" target="Buckingham" id="335" weight="6" />
+      <edge source="Aramis" target="Athos" id="336" weight="222" />
+      <edge source="Aramis" target="Jussac" id="337" weight="7" />
+      <edge source="Aramis" target="Cahusac" id="338" weight="7" />
+      <edge source="Aramis" target="Biscarat" id="339" weight="9" />
+      <edge source="Aramis" target="Bernajoux" id="340" weight="6" />
+      <edge source="Aramis" target="Mousqueton" id="341" weight="23" />
+      <edge source="Aramis" target="Bazin" id="342" weight="63" />
+      <edge source="Aramis" target="Planchet" id="343" weight="38" />
+      <edge source="Aramis" target="Chevreuse" id="344" weight="5" />
+      <edge source="Aramis" target="Grimaud" id="345" weight="17" />
+      <edge source="Aramis" target="Bonacieux" id="346" weight="25" />
+      <edge source="Aramis" target="Le Gascon" id="347" weight="6" />
+      <edge source="Aramis" target="Charles Ier" id="348" weight="1" />
+      <edge source="Aramis" target="Wardes" id="349" weight="1" />
+      <edge source="Aramis" target="Anne d ' Autriche" id="350" weight="3" />
+      <edge source="Aramis" target="Ketty" id="351" weight="6" />
+      <edge source="Aramis" target="Coquenard" id="352" weight="3" />
+      <edge source="Aramis" target="Fourreau" id="353" weight="1" />
+      <edge source="Aramis" target="Monseigneur" id="354" weight="3" />
+      <edge source="Aramis" target="Lord" id="355" weight="3" />
+      <edge source="Aramis" target="Milord" id="356" weight="2" />
+      <edge source="Aramis" target="Marie Michon" id="357" weight="7" />
+      <edge source="Aramis" target="Constance" id="358" weight="1" />
+      <edge source="Aramis" target="roi" id="359" weight="2" />
+      <edge source="Aramis" target="Winter" id="360" weight="3" />
+      <edge source="Rochefort" target="Bonacieux" id="361" weight="20" />
+      <edge source="Rochefort" target="Anne d ' Autriche" id="362" weight="1" />
+      <edge source="Rochefort" target="roi" id="363" weight="1" />
+      <edge source="Rochefort" target="Wardes" id="364" weight="2" />
+      <edge source="Rochefort" target="Athos" id="365" weight="6" />
+      <edge source="Rochefort" target="Chevreuse" id="366" weight="1" />
+      <edge source="Rochefort" target="Planchet" id="367" weight="3" />
+      <edge source="Rochefort" target="Grimaud" id="368" weight="2" />
+      <edge source="Rochefort" target="Mousqueton" id="369" weight="1" />
+      <edge source="Rochefort" target="Bazin" id="370" weight="1" />
+      <edge source="Buckingham" target="Athos" id="371" weight="11" />
+      <edge source="Buckingham" target="Milord" id="372" weight="28" />
+      <edge source="Buckingham" target="Bonacieux" id="373" weight="5" />
+      <edge source="Buckingham" target="Charles Ier" id="374" weight="8" />
+      <edge source="Buckingham" target="La Porte" id="375" weight="4" />
+      <edge source="Buckingham" target="Georges Villiers" id="376" weight="1" />
+      <edge source="Buckingham" target="Anne d ' Autriche" id="377" weight="23" />
+      <edge source="Buckingham" target="Chevreuse" id="378" weight="2" />
+      <edge source="Buckingham" target="Planchet" id="379" weight="6" />
+      <edge source="Buckingham" target="Patrice" id="380" weight="5" />
+      <edge source="Buckingham" target="Wardes" id="381" weight="1" />
+      <edge source="Buckingham" target="O ' Reilly" id="382" weight="1" />
+      <edge source="Buckingham" target="Bassompierre" id="383" weight="3" />
+      <edge source="Buckingham" target="Schomberg" id="384" weight="2" />
+      <edge source="Buckingham" target="roi" id="385" weight="1" />
+      <edge source="Buckingham" target="Felton" id="386" weight="45" />
+      <edge source="Buckingham" target="Winter" id="387" weight="7" />
+      <edge source="Buckingham" target="Jacques Clément" id="388" weight="1" />
+      <edge source="Buckingham" target="Patrick" id="389" weight="15" />
+      <edge source="Buckingham" target="Charlotte Backson" id="390" weight="1" />
+      <edge source="Buckingham" target="Lord" id="391" weight="1" />
+      <edge source="Athos" target="Pardieu" id="392" weight="2" />
+      <edge source="Athos" target="Jussac" id="393" weight="7" />
+      <edge source="Athos" target="Biscarat" id="394" weight="4" />
+      <edge source="Athos" target="Cahusac" id="395" weight="10" />
+      <edge source="Athos" target="Bernajoux" id="396" weight="6" />
+      <edge source="Athos" target="Sa Majesté" id="397" weight="1" />
+      <edge source="Athos" target="Planchet" id="398" weight="98" />
+      <edge source="Athos" target="Grimaud" id="399" weight="128" />
+      <edge source="Athos" target="Mousqueton" id="400" weight="28" />
+      <edge source="Athos" target="Chevreuse" id="401" weight="3" />
+      <edge source="Athos" target="Bazin" id="402" weight="22" />
+      <edge source="Athos" target="Bonacieux" id="403" weight="47" />
+      <edge source="Athos" target="Le Gascon" id="404" weight="6" />
+      <edge source="Athos" target="roi" id="405" weight="3" />
+      <edge source="Athos" target="Sire" id="406" weight="2" />
+      <edge source="Athos" target="Wardes" id="407" weight="3" />
+      <edge source="Athos" target="Anne d ' Autriche" id="408" weight="4" />
+      <edge source="Athos" target="Constance" id="409" weight="2" />
+      <edge source="Athos" target="Milord" id="410" weight="10" />
+      <edge source="Athos" target="Ketty" id="411" weight="12" />
+      <edge source="Athos" target="La Porte" id="412" weight="6" />
+      <edge source="Athos" target="Coquenard" id="413" weight="2" />
+      <edge source="Athos" target="Fourreau" id="414" weight="1" />
+      <edge source="Athos" target="Monseigneur" id="415" weight="4" />
+      <edge source="Athos" target="Winter" id="416" weight="7" />
+      <edge source="Athos" target="Lord" id="417" weight="1" />
+      <edge source="Athos" target="Charlotte Backson" id="418" weight="1" />
+      <edge source="Chevreuse" target="Milord" id="419" weight="2" />
+      <edge source="Chevreuse" target="Anne d ' Autriche" id="420" weight="7" />
+      <edge source="Chevreuse" target="roi" id="421" weight="4" />
+      <edge source="Chevreuse" target="La Porte" id="422" weight="1" />
+      <edge source="Chevreuse" target="Montaigu" id="423" weight="6" />
+      <edge source="Chevreuse" target="Bonacieux" id="424" weight="1" />
+      <edge source="Chevreuse" target="Mousqueton" id="425" weight="1" />
+      <edge source="Chevreuse" target="Bazin" id="426" weight="1" />
+      <edge source="Le Gascon" target="Sire" id="427" weight="1" />
+      <edge source="Pardieu" target="Bonacieux" id="428" weight="2" />
+      <edge source="Pardieu" target="Planchet" id="429" weight="1" />
+      <edge source="Pardieu" target="Grimaud" id="430" weight="1" />
+      <edge source="Pardieu" target="Mousqueton" id="431" weight="1" />
+      <edge source="Pardieu" target="Bazin" id="432" weight="1" />
+      <edge source="Pardieu" target="Felton" id="433" weight="3" />
+      <edge source="Pardieu" target="Milord" id="434" weight="1" />
+      <edge source="Jussac" target="Cahusac" id="435" weight="1" />
+      <edge source="Jussac" target="Biscarat" id="436" weight="5" />
+      <edge source="Jussac" target="Bernajoux" id="437" weight="2" />
+      <edge source="Jussac" target="Sire" id="438" weight="1" />
+      <edge source="Cahusac" target="Biscarat" id="439" weight="4" />
+      <edge source="Cahusac" target="La Porte" id="440" weight="2" />
+      <edge source="roi" target="La Porte" id="441" weight="2" />
+      <edge source="roi" target="Anne d ' Autriche" id="442" weight="1" />
+      <edge source="roi" target="Sa Majesté" id="443" weight="1" />
+      <edge source="roi" target="Bonacieux" id="444" weight="4" />
+      <edge source="roi" target="Mousqueton" id="445" weight="1" />
+      <edge source="roi" target="Bazin" id="446" weight="1" />
+      <edge source="roi" target="Planchet" id="447" weight="1" />
+      <edge source="roi" target="Grimaud" id="448" weight="1" />
+      <edge source="roi" target="Marie Michon" id="449" weight="1" />
+      <edge source="Sire" target="Charles Ier" id="450" weight="1" />
+      <edge source="Bernajoux" target="Lord" id="451" weight="1" />
+      <edge source="Sa Majesté" target="Bonacieux" id="452" weight="1" />
+      <edge source="La Porte" target="Bonacieux" id="453" weight="1" />
+      <edge source="La Porte" target="Anne d ' Autriche" id="454" weight="5" />
+      <edge source="La Porte" target="Felton" id="455" weight="2" />
+      <edge source="La Porte" target="Patrick" id="456" weight="3" />
+      <edge source="La Porte" target="Winter" id="457" weight="1" />
+      <edge source="La Porte" target="Milord" id="458" weight="1" />
+      <edge source="La Porte" target="Charlotte Backson" id="459" weight="1" />
+      <edge source="La Porte" target="Charles Ier" id="460" weight="1" />
+      <edge source="Lord" target="Winter" id="461" weight="6" />
+      <edge source="Lord" target="Felton" id="462" weight="9" />
+      <edge source="Lord" target="Jacques Clément" id="463" weight="1" />
+      <edge source="Lord" target="Milord" id="464" weight="2" />
+      <edge source="Lord" target="Planchet" id="465" weight="1" />
+      <edge source="Planchet" target="Grimaud" id="466" weight="33" />
+      <edge source="Planchet" target="Mousqueton" id="467" weight="22" />
+      <edge source="Planchet" target="Bazin" id="468" weight="33" />
+      <edge source="Planchet" target="Bonacieux" id="469" weight="11" />
+      <edge source="Planchet" target="Lubin" id="470" weight="14" />
+      <edge source="Planchet" target="Wardes" id="471" weight="3" />
+      <edge source="Planchet" target="Patrice" id="472" weight="1" />
+      <edge source="Planchet" target="Anne d ' Autriche" id="473" weight="1" />
+      <edge source="Planchet" target="Ketty" id="474" weight="2" />
+      <edge source="Planchet" target="Coquenard" id="475" weight="1" />
+      <edge source="Planchet" target="Fourreau" id="476" weight="9" />
+      <edge source="Planchet" target="Winter" id="477" weight="1" />
+      <edge source="Grimaud" target="Mousqueton" id="478" weight="14" />
+      <edge source="Grimaud" target="Bazin" id="479" weight="13" />
+      <edge source="Grimaud" target="Anne d ' Autriche" id="480" weight="1" />
+      <edge source="Grimaud" target="Bonacieux" id="481" weight="3" />
+      <edge source="Grimaud" target="Coquenard" id="482" weight="1" />
+      <edge source="Mousqueton" target="Bazin" id="483" weight="15" />
+      <edge source="Mousqueton" target="Wardes" id="484" weight="2" />
+      <edge source="Mousqueton" target="Bonacieux" id="485" weight="1" />
+      <edge source="Mousqueton" target="Coquenard" id="486" weight="6" />
+      <edge source="Bazin" target="Bonacieux" id="487" weight="1" />
+      <edge source="Bazin" target="Marie Michon" id="488" weight="2" />
+      <edge source="Bonacieux" target="Milord" id="489" weight="15" />
+      <edge source="Bonacieux" target="Charles Ier" id="490" weight="1" />
+      <edge source="Bonacieux" target="Georges Villiers" id="491" weight="5" />
+      <edge source="Bonacieux" target="Anne d ' Autriche" id="492" weight="5" />
+      <edge source="Bonacieux" target="Jacques Clément" id="493" weight="1" />
+      <edge source="Bonacieux" target="Monseigneur" id="494" weight="2" />
+      <edge source="Bonacieux" target="Constance" id="495" weight="7" />
+      <edge source="Bonacieux" target="Ketty" id="496" weight="4" />
+      <edge source="Bonacieux" target="Wardes" id="497" weight="3" />
+      <edge source="Bonacieux" target="Marie Michon" id="498" weight="3" />
+      <edge source="Bonacieux" target="Winter" id="499" weight="3" />
+      <edge source="Milord" target="Charles Ier" id="500" weight="3" />
+      <edge source="Milord" target="Anne d ' Autriche" id="501" weight="5" />
+      <edge source="Milord" target="Monseigneur" id="502" weight="1" />
+      <edge source="Milord" target="Patrice" id="503" weight="2" />
+      <edge source="Milord" target="O ' Reilly" id="504" weight="4" />
+      <edge source="Milord" target="Ketty" id="505" weight="1" />
+      <edge source="Milord" target="Felton" id="506" weight="42" />
+      <edge source="Milord" target="John" id="507" weight="7" />
+      <edge source="Milord" target="Winter" id="508" weight="5" />
+      <edge source="Milord" target="Patrick" id="509" weight="6" />
+      <edge source="Milord" target="Charlotte Backson" id="510" weight="3" />
+      <edge source="Charles Ier" target="Felton" id="511" weight="3" />
+      <edge source="Charles Ier" target="Jacques Clément" id="512" weight="1" />
+      <edge source="Charles Ier" target="Winter" id="513" weight="1" />
+      <edge source="Georges Villiers" target="Anne d ' Autriche" id="514" weight="2" />
+      <edge source="Georges Villiers" target="Felton" id="515" weight="2" />
+      <edge source="Anne d ' Autriche" target="Bassompierre" id="516" weight="1" />
+      <edge source="Anne d ' Autriche" target="Patrick" id="517" weight="2" />
+      <edge source="Anne d ' Autriche" target="Marie Michon" id="518" weight="1" />
+      <edge source="Jacques Clément" target="Felton" id="519" weight="5" />
+      <edge source="Jacques Clément" target="Winter" id="520" weight="1" />
+      <edge source="Lubin" target="Wardes" id="521" weight="1" />
+      <edge source="Wardes" target="Ketty" id="522" weight="24" />
+      <edge source="Patrice" target="O ' Reilly" id="523" weight="1" />
+      <edge source="Winter" target="Felton" id="524" weight="17" />
+      <edge source="Winter" target="Charlotte Backson" id="525" weight="1" />
+      <edge source="Winter" target="Patrick" id="526" weight="1" />
+      <edge source="Judith" target="Felton" id="527" weight="2" />
+      <edge source="Bassompierre" target="Schomberg" id="528" weight="11" />
+      <edge source="Felton" target="John" id="529" weight="12" />
+      <edge source="Felton" target="Patrick" id="530" weight="12" />
+      <edge source="Felton" target="Charlotte Backson" id="531" weight="3" />
+      <edge source="Charlotte Backson" target="Patrick" id="532" weight="1" />
+    </edges>
+  </graph>
+</gexf>
